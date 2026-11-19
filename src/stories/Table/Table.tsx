@@ -182,6 +182,7 @@ export const Table: React.FC<TableProps> = ({
                         <Select
                           key={col.cellName}
                           name={col.cellName}
+                          label={col.cellText}
                           options={col.options}
                           disabled={col.disabledEdit}
                           initialValue={selectedOption}
