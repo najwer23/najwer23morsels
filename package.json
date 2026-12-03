@@ -11,7 +11,7 @@
   "homepage": "https://najwer23.github.io/najwer23morsels",
   "type": "module",
   "scripts": {
-    "deploy": "yarn build-storybook && gh-pages -d storybook-static && rimraf ./storybook-static",
+    "deploy": "yarn build-storybook && touch storybook-static/.nojekyll && gh-pages -d storybook-static --dotfiles && rimraf ./storybook-static",
     "start": "storybook dev -p 6006 --open",
     "build": "rimraf ./lib && rollup -c --silent",
     "build-storybook": "storybook build",
