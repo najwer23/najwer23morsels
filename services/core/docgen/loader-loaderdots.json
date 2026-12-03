@@ -1,0 +1,303 @@
+{
+  "components": {
+    "loader-loaderdots": {
+      "id": "loader-loaderdots",
+      "path": "./src/stories/LoaderDots/LoaderDots.stories.tsx",
+      "name": "LoaderDots",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LoaderDots",
+        "exportName": "LoaderDots",
+        "filePath": "src/stories/LoaderDots/index.ts",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"loaderForm\" | \"loaderPage\"",
+              "value": [
+                {
+                  "value": "\"loaderForm\""
+                },
+                {
+                  "value": "\"loaderPage\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'loaderPage'"
+            },
+            "parent": {
+              "name": "LoaderDotsProps",
+              "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderDotsProps",
+                "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderDotsProps",
+              "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderDotsProps",
+                "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderDotsProps",
+              "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderDotsProps",
+                "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+              }
+            ]
+          },
+          "fontWeight": {
+            "name": "fontWeight",
+            "required": false,
+            "type": {
+              "name": "FontWeight | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderDotsProps",
+              "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderDotsProps",
+                "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+              }
+            ]
+          },
+          "text": {
+            "name": "text",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Loading'"
+            },
+            "parent": {
+              "name": "LoaderDotsProps",
+              "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderDotsProps",
+                "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+              }
+            ]
+          },
+          "mobileSize": {
+            "name": "mobileSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderDotsProps",
+              "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderDotsProps",
+                "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+              }
+            ]
+          },
+          "desktopSize": {
+            "name": "desktopSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderDotsProps",
+              "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderDotsProps",
+                "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+              }
+            ]
+          },
+          "margin": {
+            "name": "margin",
+            "required": false,
+            "type": {
+              "name": "Margin<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderDotsProps",
+              "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderDotsProps",
+                "fileName": "src/stories/LoaderDots/LoaderDots.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"loaderForm\" | \"loaderPage\"",
+            "name": "enum",
+            "value": [
+              "loaderForm",
+              "loaderPage"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"loaderForm\" | \"loaderPage\""
+            },
+            "defaultValue": {
+              "summary": "'loaderPage'"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            }
+          }
+        },
+        "fontWeight": {
+          "name": "fontWeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FontWeight | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "FontWeight | undefined"
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Loading'"
+            }
+          }
+        },
+        "mobileSize": {
+          "name": "mobileSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "desktopSize": {
+          "name": "desktopSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "margin": {
+          "name": "margin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Margin<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Margin<string | number> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

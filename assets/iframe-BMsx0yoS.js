@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-lKMoT_jX.js";e();

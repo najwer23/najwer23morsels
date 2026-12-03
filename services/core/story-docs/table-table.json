@@ -1,0 +1,1002 @@
+{
+  "components": {
+    "table-table": {
+      "id": "table-table",
+      "name": "Table",
+      "path": "./src/stories/Table/Table.stories.tsx",
+      "import": "import { Table } from 'najwer23morsels';",
+      "stories": {
+        "table-table--default": {
+          "id": "table-table--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--numbers-and-booleans": {
+          "id": "table-table--numbers-and-booleans",
+          "name": "Numbers And Booleans",
+          "snippet": "const NumbersAndBooleans = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'title', cellText: 'Task', cellType: 'text' },\n        { cellName: 'done', cellText: 'Completed', cellType: 'text' },\n        {\n          cellName: 'hours',\n          cellText: 'Hours',\n          cellType: 'number',\n          thAlign: 'right',\n          tdAlign: 'right',\n        },\n        {\n          cellName: 'cost',\n          cellText: 'Cost',\n          cellType: 'number',\n          thAlign: 'right',\n          tdAlign: 'right',\n        },\n      ],\n    }}\n    jsonData={{\n      rows: [\n        { id: 1, title: 'Design', done: true, hours: 4, cost: 200 },\n        { id: 2, title: 'Development', done: false, hours: 12, cost: 600 },\n        { id: 3, title: 'Testing', done: true, hours: 3, cost: 150 },\n      ],\n    }}\n  />\n);",
+          "template": [
+            "const NumbersAndBooleans = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'title', cellText: 'Task', cellType: 'text' },\n        { cellName: 'done', cellText: 'Completed', cellType: 'text' },\n        {\n          cellName: 'hours',\n          cellText: 'Hours',\n          cellType: 'number',\n          thAlign: 'right',\n          tdAlign: 'right',\n        },\n        {\n          cellName: 'cost',\n          cellText: 'Cost',\n          cellType: 'number',\n          thAlign: 'right',\n          tdAlign: 'right',\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{\n      rows: [\n        { id: 1, title: 'Design', done: true, hours: 4, cost: 200 },\n        { id: 2, title: 'Development', done: false, hours: 12, cost: 600 },\n        { id: 3, title: 'Testing', done: true, hours: 3, cost: 150 },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "table-table--missing-cells": {
+          "id": "table-table--missing-cells",
+          "name": "Missing Cells",
+          "snippet": "const MissingCells = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'name', cellText: 'Name', cellType: 'text' },\n        { cellName: 'email', cellText: 'Email', cellType: 'text' },\n        { cellName: 'role', cellText: 'Role', cellType: 'text' },\n      ],\n    }}\n    jsonData={{\n      rows: [\n        { id: 1, name: 'Anna', email: 'anna@example.com', role: 'Admin' },\n        { id: 2, name: 'Piotr', role: 'Editor' },\n        { id: 3, email: 'maria@example.com', role: 'Viewer' },\n      ],\n    }}\n  />\n);",
+          "template": [
+            "const MissingCells = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'name', cellText: 'Name', cellType: 'text' },\n        { cellName: 'email', cellText: 'Email', cellType: 'text' },\n        { cellName: 'role', cellText: 'Role', cellType: 'text' },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{\n      rows: [\n        { id: 1, name: 'Anna', email: 'anna@example.com', role: 'Admin' },\n        { id: 2, name: 'Piotr', role: 'Editor' },\n        { id: 3, email: 'maria@example.com', role: 'Viewer' },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "table-table--empty": {
+          "id": "table-table--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: [] }}\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns` could not be resolved statically."
+        },
+        "table-table--custom-style": {
+          "id": "table-table--custom-style",
+          "name": "Custom Style",
+          "snippet": "const CustomStyle = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n    style={{\n      '--table-cell-padding': '16px',\n      '--table-border-color': '#b8c7d9',\n      '--table-header-color': '#eaf1f8',\n    }}\n  />\n);",
+          "template": [
+            "const CustomStyle = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      '--table-cell-padding': '16px',\n      '--table-border-color': '#b8c7d9',\n      '--table-header-color': '#eaf1f8',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData",
+                "style"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--many-rows": {
+          "id": "table-table--many-rows",
+          "name": "Many Rows",
+          "snippet": "const ManyRows = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{\n      rows: Array.from({ length: 30 }, (_, index) => ({\n        id: index + 1,\n        title: `Task ${index + 1}`,\n        owner: ['Anna', 'Piotr', 'Maria', 'Tomasz'][index % 4],\n        hours: ((index + 1) % 8) + 1,\n        dueDate: `2026-11-${String((index % 28) + 1).padStart(2, '0')}`,\n        status: statusOptions[index % statusOptions.length].value,\n        priority: priorityOptions[index % priorityOptions.length].value,\n      })),\n    }}\n  />\n);",
+          "template": [
+            "const ManyRows = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{\n      rows: Array.from({ length: 30 }, (_, index) => ({\n        id: index + 1,\n        title: `Task ${index + 1}`,\n        owner: ['Anna', 'Piotr', 'Maria', 'Tomasz'][index % 4],\n        hours: ((index + 1) % 8) + 1,\n        dueDate: `2026-11-${String((index % 28) + 1).padStart(2, '0')}`,\n        status: statusOptions[index % statusOptions.length].value,\n        priority: priorityOptions[index % priorityOptions.length].value,\n      })),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `statusOptions`, `priorityOptions` could not be resolved statically."
+        },
+        "table-table--narrow": {
+          "id": "table-table--narrow",
+          "name": "Narrow",
+          "snippet": "const Narrow = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'title', cellText: 'Task', cellType: 'text' },\n        { cellName: 'owner', cellText: 'Owner', cellType: 'text' },\n        { cellName: 'hours', cellText: 'Hours', cellType: 'number' },\n        {\n          cellName: 'status',\n          cellText: 'Status',\n          cellType: 'select',\n          options: statusOptions,\n          initialValue: statusOptions[0],\n        },\n        {\n          cellName: 'priority',\n          cellText: 'Priority',\n          cellType: 'select',\n          options: priorityOptions,\n          initialValue: priorityOptions[1],\n        },\n      ],\n    }}\n    jsonData={{\n      rows: Array.from({ length: 5 }, (_, index) => ({\n        id: index + 1,\n        title: `Task ${index + 1}`,\n        owner: ['Anna', 'Piotr', 'Maria', 'Tomasz', 'Jan'][index],\n        hours: index + 2,\n        status: statusOptions[index % statusOptions.length].value,\n        priority: priorityOptions[index % priorityOptions.length].value,\n      })),\n    }}\n  />\n);",
+          "template": [
+            "const Narrow = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'title', cellText: 'Task', cellType: 'text' },\n        { cellName: 'owner', cellText: 'Owner', cellType: 'text' },\n        { cellName: 'hours', cellText: 'Hours', cellType: 'number' },\n        {\n          cellName: 'status',\n          cellText: 'Status',\n          cellType: 'select',\n          options: statusOptions,\n          initialValue: statusOptions[0],\n        },\n        {\n          cellName: 'priority',\n          cellText: 'Priority',\n          cellType: 'select',\n          options: priorityOptions,\n          initialValue: priorityOptions[1],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{\n      rows: Array.from({ length: 5 }, (_, index) => ({\n        id: index + 1,\n        title: `Task ${index + 1}`,\n        owner: ['Anna', 'Piotr', 'Maria', 'Tomasz', 'Jan'][index],\n        hours: index + 2,\n        status: statusOptions[index % statusOptions.length].value,\n        priority: priorityOptions[index % priorityOptions.length].value,\n      })),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `statusOptions`, `priorityOptions` could not be resolved statically."
+        },
+        "table-table--read-only": {
+          "id": "table-table--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => (\n  <Table\n    rowEdit={undefined}\n    rowDelete={undefined}\n    onRowReset={undefined}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const ReadOnly = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--edit-without-delete": {
+          "id": "table-table--edit-without-delete",
+          "name": "Edit Without Delete",
+          "snippet": "const EditWithoutDelete = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={undefined}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const EditWithoutDelete = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--delete-confirmation": {
+          "id": "table-table--delete-confirmation",
+          "name": "Delete Confirmation",
+          "snippet": "const DeleteConfirmation = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const DeleteConfirmation = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--delete-pending": {
+          "id": "table-table--delete-pending",
+          "name": "Delete Pending",
+          "snippet": "const DeletePending = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: true,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const DeletePending = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: true,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--delete-error": {
+          "id": "table-table--delete-error",
+          "name": "Delete Error",
+          "snippet": "const DeleteError = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: true,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: 'Could not delete this row. Try again.',\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const DeleteError = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: true,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: 'Could not delete this row. Try again.',\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--delete-success": {
+          "id": "table-table--delete-success",
+          "name": "Delete Success",
+          "snippet": "const DeleteSuccess = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: true,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: 'Row deleted successfully',\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const DeleteSuccess = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: true,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: 'Row deleted successfully',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--edit-error": {
+          "id": "table-table--edit-error",
+          "name": "Edit Error",
+          "snippet": "const EditError = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: true,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: 'Could not save changes.',\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const EditError = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: true,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: 'Could not save changes.',\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--edit-success": {
+          "id": "table-table--edit-success",
+          "name": "Edit Success",
+          "snippet": "const EditSuccess = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: true,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: 'Changes saved',\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n  />\n);",
+          "template": [
+            "const EditSuccess = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: true,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: 'Changes saved',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        },
+        "table-table--text-inputs": {
+          "id": "table-table--text-inputs",
+          "name": "Text Inputs",
+          "snippet": "const TextInputs = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'title', cellText: 'Task', cellType: 'text' },\n        { cellName: 'owner', cellText: 'Owner', cellType: 'text' },\n      ],\n    }}\n    jsonData={{\n      rows: [\n        { id: 1, title: 'Design', owner: 'Anna' },\n        { id: 2, title: 'Development', owner: 'Piotr' },\n      ],\n    }}\n  />\n);",
+          "template": [
+            "const TextInputs = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'title', cellText: 'Task', cellType: 'text' },\n        { cellName: 'owner', cellText: 'Owner', cellType: 'text' },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{\n      rows: [\n        { id: 1, title: 'Design', owner: 'Anna' },\n        { id: 2, title: 'Development', owner: 'Piotr' },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "table-table--number-inputs": {
+          "id": "table-table--number-inputs",
+          "name": "Number Inputs",
+          "snippet": "const NumberInputs = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'hours', cellText: 'Hours', cellType: 'number', thAlign: 'right', tdAlign: 'right' },\n        { cellName: 'cost', cellText: 'Cost', cellType: 'number', thAlign: 'right', tdAlign: 'right' },\n      ],\n    }}\n    jsonData={{\n      rows: [\n        { id: 1, hours: 4, cost: 200.5 },\n        { id: 2, hours: 12, cost: 600 },\n        { id: 3, hours: 0, cost: 0 },\n      ],\n    }}\n  />\n);",
+          "template": [
+            "const NumberInputs = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{\n      cols: [\n        { cellName: 'id', cellText: 'ID', cellType: 'text' },\n        { cellName: 'hours', cellText: 'Hours', cellType: 'number', thAlign: 'right', tdAlign: 'right' },\n        { cellName: 'cost', cellText: 'Cost', cellType: 'number', thAlign: 'right', tdAlign: 'right' },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{\n      rows: [\n        { id: 1, hours: 4, cost: 200.5 },\n        { id: 2, hours: 12, cost: 600 },\n        { id: 3, hours: 0, cost: 0 },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "table-table--loading": {
+          "id": "table-table--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <Table\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}\n    jsonSchema={{ cols: taskColumns }}\n    jsonData={{ rows: taskRows }}\n    isLoading\n    tableLoadingHeight=\"500px\"\n  />\n);",
+          "template": [
+            "const Loading = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "rowEdit",
+              "text": "\n    rowEdit={{\n      onRowEdit: (form) => {\n        console.log('Edited row:', form);\n      },\n      isRowEditError: false,\n      isRowEditPending: false,\n      isRowEditSuccess: false,\n      rowEditErrorMsg: undefined,\n      rowEditSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rowDelete",
+              "text": "\n    rowDelete={{\n      onRowDelete: (id) => {\n        console.log('Deleted row:', id);\n      },\n      isRowDeleteError: false,\n      isRowDeletePending: false,\n      isRowDeleteSuccess: false,\n      rowDeleteErrorMsg: undefined,\n      rowDeleteSuccessMsg: undefined,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowReset",
+              "text": "\n    onRowReset={() => {\n      console.log('Reset row edit and delete queries');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonSchema",
+              "text": "\n    jsonSchema={{ cols: taskColumns }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "jsonData",
+              "text": "\n    jsonData={{ rows: taskRows }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tableLoadingHeight",
+              "text": "\n    tableLoadingHeight=\"500px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rowEdit",
+                "rowDelete",
+                "onRowReset",
+                "jsonSchema",
+                "jsonData",
+                "isLoading",
+                "tableLoadingHeight"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `taskColumns`, `taskRows` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

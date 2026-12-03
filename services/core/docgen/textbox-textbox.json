@@ -1,0 +1,545 @@
+{
+  "components": {
+    "textbox-textbox": {
+      "id": "textbox-textbox",
+      "path": "./src/stories/TextBox/TextBox.stories.tsx",
+      "name": "TextBox",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TextBox",
+        "exportName": "TextBox",
+        "filePath": "src/stories/TextBox/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "mobileSize": {
+            "name": "mobileSize",
+            "required": true,
+            "type": {
+              "name": "number | \"inherit\""
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "desktopSize": {
+            "name": "desktopSize",
+            "required": true,
+            "type": {
+              "name": "number | \"inherit\""
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "lineHeight": {
+            "name": "lineHeight",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "colorHover": {
+            "name": "colorHover",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "margin": {
+            "name": "margin",
+            "required": false,
+            "type": {
+              "name": "Margin<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "fontWeight": {
+            "name": "fontWeight",
+            "required": false,
+            "type": {
+              "name": "FontWeight | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "fontWeightHover": {
+            "name": "fontWeightHover",
+            "required": false,
+            "type": {
+              "name": "FontWeight | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "textAlign": {
+            "name": "textAlign",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"-khtml-center\" | \"-khtml-left\" | \"-khtml-right\" | \"-moz-center\" | \"-moz-initial\" | \"-moz-left\" | \"-moz-right\" | \"-webkit-center\" | \"-webkit-left\" | \"-webkit-match-parent\" | \"-webkit-right\" | \"center\" | \"end\" | \"inherit\" | \"initial\" | \"justify\" | \"left\" | \"match-parent\" | \"revert\" | \"revert-layer\" | \"right\" | \"start\" | \"unset\"",
+              "value": [
+                {
+                  "value": "\"-khtml-center\""
+                },
+                {
+                  "value": "\"-khtml-left\""
+                },
+                {
+                  "value": "\"-khtml-right\""
+                },
+                {
+                  "value": "\"-moz-center\""
+                },
+                {
+                  "value": "\"-moz-initial\""
+                },
+                {
+                  "value": "\"-moz-left\""
+                },
+                {
+                  "value": "\"-moz-right\""
+                },
+                {
+                  "value": "\"-webkit-center\""
+                },
+                {
+                  "value": "\"-webkit-left\""
+                },
+                {
+                  "value": "\"-webkit-match-parent\""
+                },
+                {
+                  "value": "\"-webkit-right\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"inherit\""
+                },
+                {
+                  "value": "\"initial\""
+                },
+                {
+                  "value": "\"justify\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"match-parent\""
+                },
+                {
+                  "value": "\"revert\""
+                },
+                {
+                  "value": "\"revert-layer\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"unset\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "textWrap": {
+            "name": "textWrap",
+            "required": false,
+            "type": {
+              "name": "TextWrap | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxOwnProps",
+              "fileName": "src/stories/TextBox/TextBox.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.types.ts"
+              }
+            ]
+          },
+          "tag": {
+            "name": "tag",
+            "required": false,
+            "type": {
+              "name": "\"symbol\" | \"object\" | ComponentClass<any, any> | FunctionComponent<any> | \"search\" | \"big\" | \"link\" | \"small\" | \"sub\" | \"sup\" | \"map\" | \"filter\" | ... 168 more ... | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextBoxProps",
+              "fileName": "src/stories/TextBox/TextBox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/TextBox/TextBox.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "mobileSize": {
+          "name": "mobileSize",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "number | \"inherit\""
+          },
+          "table": {
+            "type": {
+              "summary": "number | \"inherit\""
+            }
+          }
+        },
+        "desktopSize": {
+          "name": "desktopSize",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "number | \"inherit\""
+          },
+          "table": {
+            "type": {
+              "summary": "number | \"inherit\""
+            }
+          }
+        },
+        "lineHeight": {
+          "name": "lineHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            }
+          }
+        },
+        "colorHover": {
+          "name": "colorHover",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            }
+          }
+        },
+        "margin": {
+          "name": "margin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Margin<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Margin<string | number> | undefined"
+            }
+          }
+        },
+        "fontWeight": {
+          "name": "fontWeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FontWeight | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "FontWeight | undefined"
+            }
+          }
+        },
+        "fontWeightHover": {
+          "name": "fontWeightHover",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FontWeight | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "FontWeight | undefined"
+            }
+          }
+        },
+        "textAlign": {
+          "name": "textAlign",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"-khtml-center\" | \"-khtml-left\" | \"-khtml-right\" | \"-moz-center\" | \"-moz-initial\" | \"-moz-left\" | \"-moz-right\" | \"-webkit-center\" | \"-webkit-left\" | \"-webkit-match-parent\" | \"-webkit-right\" | \"center\" | \"end\" | \"inherit\" | \"initial\" | \"justify\" | \"left\" | \"match-parent\" | \"revert\" | \"revert-layer\" | \"right\" | \"start\" | \"unset\"",
+            "name": "enum",
+            "value": [
+              "-khtml-center",
+              "-khtml-left",
+              "-khtml-right",
+              "-moz-center",
+              "-moz-initial",
+              "-moz-left",
+              "-moz-right",
+              "-webkit-center",
+              "-webkit-left",
+              "-webkit-match-parent",
+              "-webkit-right",
+              "center",
+              "end",
+              "inherit",
+              "initial",
+              "justify",
+              "left",
+              "match-parent",
+              "revert",
+              "revert-layer",
+              "right",
+              "start",
+              "unset"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"-khtml-center\" | \"-khtml-left\" | \"-khtml-right\" | \"-moz-center\" | \"-moz-initial\" | \"-moz-left\" | \"-moz-right\" | \"-webkit-center\" | \"-webkit-left\" | \"-webkit-match-parent\" | \"-webkit-right\" | \"center\" | \"end\" | \"inherit\" | \"initial\" | \"justify\" | \"left\" | \"match-parent\" | \"revert\" | \"revert-layer\" | \"right\" | \"start\" | \"unset\""
+            }
+          }
+        },
+        "textWrap": {
+          "name": "textWrap",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TextWrap | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "TextWrap | undefined"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "tag": {
+          "name": "tag",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"symbol\" | \"object\" | ComponentClass<any, any> | FunctionComponent<any> | \"search\" | \"big\" | \"link\" | \"small\" | \"sub\" | \"sup\" | \"map\" | \"filter\" | ... 168 more ... | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"symbol\" | \"object\" | ComponentClass<any, any> | FunctionComponent<any> | \"search\" | \"big\" | \"link\" | \"small\" | \"sub\" | \"sup\" | \"map\" | \"filter\" | ... 168 more ... | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

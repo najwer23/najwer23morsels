@@ -1,0 +1,58 @@
+{
+  "v": 1,
+  "docs": {
+    "documentation-readme--docs": {
+      "id": "documentation-readme--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/documentation-readme--docs.json#/components/documentation-readme--docs/docs/documentation-readme--docs"
+      },
+      "title": "Documentation/README",
+      "summary": "export const typography = ;"
+    },
+    "documentation-changelog--docs": {
+      "id": "documentation-changelog--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/documentation-changelog--docs.json#/components/documentation-changelog--docs/docs/documentation-changelog--docs"
+      },
+      "title": "Documentation/CHANGELOG"
+    },
+    "documentation-theme-schema--docs": {
+      "id": "documentation-theme-schema--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/documentation-theme-schema--docs.json#/components/documentation-theme-schema--docs/docs/documentation-theme-schema--docs"
+      },
+      "title": "Documentation/Theme/Schema",
+      "summary": "# Theme Schema The theme system provides a centralized way to customize the visual appeara..."
+    },
+    "documentation-theme-playground--docs": {
+      "id": "documentation-theme-playground--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/documentation-theme-playground--docs.json#/components/documentation-theme-playground--docs/docs/documentation-theme-playground--docs"
+      },
+      "title": "Documentation/Theme/Playground",
+      "summary": "# Playground Pick a base theme, change any color, and copy the resulting `schema`."
+    },
+    "documentation-theme-css-variables--docs": {
+      "id": "documentation-theme-css-variables--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/documentation-theme-css-variables--docs.json#/components/documentation-theme-css-variables--docs/docs/documentation-theme-css-variables--docs"
+      },
+      "title": "Documentation/Theme/CSS Variables",
+      "summary": "# CSS Variables Every theme is applied as CSS variables on the `Theme` wrapper element. Co..."
+    },
+    "documentation-theme-color-palette--docs": {
+      "id": "documentation-theme-color-palette--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/documentation-theme-color-palette--docs.json#/components/documentation-theme-color-palette--docs/docs/documentation-theme-color-palette--docs"
+      },
+      "title": "Documentation/Theme/Color Palette",
+      "summary": "export const capitalize = (s) => s.charAt(0).toUpperCase() + s.slice(1); export const isOb..."
+    }
+  }
+}

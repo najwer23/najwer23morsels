@@ -1,0 +1,17 @@
+{
+  "components": {
+    "documentation-changelog--docs": {
+      "id": "documentation-changelog--docs",
+      "name": "documentation-changelog--docs",
+      "docs": {
+        "documentation-changelog--docs": {
+          "id": "documentation-changelog--docs",
+          "name": "Docs",
+          "path": "./src/docs/CHANGELOG.mdx",
+          "title": "Documentation/CHANGELOG",
+          "content": "import { Meta, Markdown } from '@storybook/addon-docs/blocks';\nimport CHANGELOG from './../../CHANGELOG.md?raw';\n\n<Meta title=\"Documentation/CHANGELOG\" />\n\n<div className=\"readme-doc\">\n  <Markdown>{CHANGELOG}</Markdown>\n</div>"
+        }
+      }
+    }
+  }
+}

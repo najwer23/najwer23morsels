@@ -1,0 +1,203 @@
+{
+  "components": {
+    "icons-icons": {
+      "id": "icons-icons",
+      "name": "Icons",
+      "path": "./src/stories/Icons/Icons.stories.tsx",
+      "import": "import { IconArrowLeft, IconArrowRight, IconAside, IconBoxWithArrow, IconLocate } from 'najwer23morsels';",
+      "stories": {
+        "icons-icons--default": {
+          "id": "icons-icons--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div style={{ color: 'black', display: 'flex', gap: '10px' }}>\n  <IconArrowRight width={20} height={20} color=\"black\" />\n  <IconArrowLeft width={20} height={20} color=\"black\" />\n  <IconLocate width={20} height={20} color=\"red\" />\n  <IconBoxWithArrow width={20} height={20} color=\"black\" />\n  <IconAside width={20} height={20} color=\"black\" open={true} />\n  <IconAside width={20} height={20} color=\"black\" open={false} />\n</div>;",
+          "template": [
+            "const Default = () => <div style={{ color: 'black', display: 'flex', gap: '10px' }}>\n  <IconArrowRight",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"black\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "color"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <IconArrowLeft",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"black\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "color"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <IconLocate",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " color=\"red\" />\n  <IconBoxWithArrow",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"black\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "color"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <IconAside",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"black\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "width",
+                "height",
+                "color"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " open={true} />\n  <IconAside",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"black\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "width",
+                "height",
+                "color"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " open={false} />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

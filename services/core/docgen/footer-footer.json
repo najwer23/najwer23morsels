@@ -1,0 +1,235 @@
+{
+  "components": {
+    "footer-footer": {
+      "id": "footer-footer",
+      "path": "./src/stories/Footer/Footer.stories.tsx",
+      "name": "Footer",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Footer",
+        "exportName": "Footer",
+        "filePath": "src/stories/Footer/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/stories/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/stories/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/stories/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/stories/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "author": {
+            "name": "author",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Mariusz Najwer'"
+            },
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/stories/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/stories/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "initialYear": {
+            "name": "initialYear",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'2019'"
+            },
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/stories/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/stories/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'white'"
+            },
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/stories/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/stories/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "backgroundColor": {
+            "name": "backgroundColor",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'#333333'"
+            },
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/stories/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/stories/Footer/Footer.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "author": {
+          "name": "author",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Mariusz Najwer'"
+            }
+          }
+        },
+        "initialYear": {
+          "name": "initialYear",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "'2019'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            },
+            "defaultValue": {
+              "summary": "'white'"
+            }
+          }
+        },
+        "backgroundColor": {
+          "name": "backgroundColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            },
+            "defaultValue": {
+              "summary": "'#333333'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

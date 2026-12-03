@@ -1,0 +1,18 @@
+{
+  "components": {
+    "documentation-theme-css-variables--docs": {
+      "id": "documentation-theme-css-variables--docs",
+      "name": "documentation-theme-css-variables--docs",
+      "docs": {
+        "documentation-theme-css-variables--docs": {
+          "id": "documentation-theme-css-variables--docs",
+          "name": "Docs",
+          "path": "./src/docs/theme/ThemeCSSVariables.mdx",
+          "title": "Documentation/Theme/CSS Variables",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { THEMES } from '../../stories/Theme';\nimport { ThemeCSSVariables } from './ThemeCSSVariables';\n\n<Meta title=\"Documentation/Theme/CSS Variables\" />\n\n# CSS Variables\n\nEvery theme is applied as CSS variables on the `Theme` wrapper element. Copy the block for your theme and use the variables in your own CSS with `var(--name)`.\n\n{Object.entries(THEMES).map(([key, theme]) => (\n  <section key={key} style={{ marginTop: 48 }}>\n    <h2>Theme name: {theme.name}</h2>\n    <ThemeCSSVariables theme={theme} />\n  </section>\n))}",
+          "summary": "# CSS Variables Every theme is applied as CSS variables on the `Theme` wrapper element. Co..."
+        }
+      }
+    }
+  }
+}

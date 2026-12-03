@@ -1,0 +1,699 @@
+{
+  "components": {
+    "picture-picture": {
+      "id": "picture-picture",
+      "path": "./src/stories/Picture/Picture.stories.tsx",
+      "name": "Picture",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Picture",
+        "exportName": "Picture",
+        "filePath": "src/stories/Picture/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "ar": {
+            "name": "ar",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "arDesktop": {
+            "name": "arDesktop",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "arMobile": {
+            "name": "arMobile",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "draggable": {
+            "name": "draggable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "border": {
+            "name": "border",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "borderColor": {
+            "name": "borderColor",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'black'"
+            },
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "maxHeight": {
+            "name": "maxHeight",
+            "required": false,
+            "type": {
+              "name": "MaxHeight<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "maxHeightMobile": {
+            "name": "maxHeightMobile",
+            "required": false,
+            "type": {
+              "name": "MaxHeight<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "maxHeightDesktop": {
+            "name": "maxHeightDesktop",
+            "required": false,
+            "type": {
+              "name": "MaxHeight<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "sizes": {
+            "name": "sizes",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "srcset": {
+            "name": "srcset",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"eager\" | \"lazy\"",
+              "value": [
+                {
+                  "value": "\"eager\""
+                },
+                {
+                  "value": "\"lazy\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'lazy'"
+            },
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "srcMobile": {
+            "name": "srcMobile",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "srcDesktop": {
+            "name": "srcDesktop",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "figcaption": {
+            "name": "figcaption",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          },
+          "figcaptionColor": {
+            "name": "figcaptionColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PictureProps",
+              "fileName": "src/stories/Picture/Picture.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PictureProps",
+                "fileName": "src/stories/Picture/Picture.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ar": {
+          "name": "ar",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "arDesktop": {
+          "name": "arDesktop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "arMobile": {
+          "name": "arMobile",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "draggable": {
+          "name": "draggable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "border": {
+          "name": "border",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "borderColor": {
+          "name": "borderColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            },
+            "defaultValue": {
+              "summary": "'black'"
+            }
+          }
+        },
+        "maxHeight": {
+          "name": "maxHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MaxHeight<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MaxHeight<string | number> | undefined"
+            }
+          }
+        },
+        "maxHeightMobile": {
+          "name": "maxHeightMobile",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MaxHeight<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MaxHeight<string | number> | undefined"
+            }
+          }
+        },
+        "maxHeightDesktop": {
+          "name": "maxHeightDesktop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MaxHeight<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MaxHeight<string | number> | undefined"
+            }
+          }
+        },
+        "sizes": {
+          "name": "sizes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "srcset": {
+          "name": "srcset",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"eager\" | \"lazy\"",
+            "name": "enum",
+            "value": [
+              "eager",
+              "lazy"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"eager\" | \"lazy\""
+            },
+            "defaultValue": {
+              "summary": "'lazy'"
+            }
+          }
+        },
+        "srcMobile": {
+          "name": "srcMobile",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "srcDesktop": {
+          "name": "srcDesktop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "figcaption": {
+          "name": "figcaption",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "figcaptionColor": {
+          "name": "figcaptionColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

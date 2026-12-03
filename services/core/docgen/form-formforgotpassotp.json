@@ -1,0 +1,350 @@
+{
+  "components": {
+    "form-formforgotpassotp": {
+      "id": "form-formforgotpassotp",
+      "path": "./src/stories/FormForgotPassOtp/FormForgotPassOtp.stories.tsx",
+      "name": "FormForgotPassOtp",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormForgotPassOtp",
+        "exportName": "FormForgotPassOtp",
+        "filePath": "src/stories/FormForgotPassOtp/index.ts",
+        "props": {
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "onSubmit": {
+            "name": "onSubmit",
+            "required": true,
+            "type": {
+              "name": "(formData: FormType) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "isError": {
+            "name": "isError",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "isPending": {
+            "name": "isPending",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "isSuccess": {
+            "name": "isSuccess",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "errorMsg": {
+            "name": "errorMsg",
+            "required": true,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "successMsg": {
+            "name": "successMsg",
+            "required": true,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "onNavigate": {
+            "name": "onNavigate",
+            "required": false,
+            "type": {
+              "name": "(path: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "footerHeight": {
+            "name": "footerHeight",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'100px'"
+            },
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          },
+          "linkMainPage": {
+            "name": "linkMainPage",
+            "required": false,
+            "type": {
+              "name": "{ link: string; text: string; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormForgotPassOtpProps",
+              "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormForgotPassOtpProps",
+                "fileName": "src/stories/FormForgotPassOtp/FormForgotPassOtp.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "onSubmit": {
+          "name": "onSubmit",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(formData: FormType) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(formData: FormType) => void"
+            }
+          }
+        },
+        "isError": {
+          "name": "isError",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isPending": {
+          "name": "isPending",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isSuccess": {
+          "name": "isSuccess",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "errorMsg": {
+          "name": "errorMsg",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "successMsg": {
+          "name": "successMsg",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "onNavigate": {
+          "name": "onNavigate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(path: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(path: string) => void"
+            }
+          }
+        },
+        "footerHeight": {
+          "name": "footerHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'100px'"
+            }
+          }
+        },
+        "linkMainPage": {
+          "name": "linkMainPage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ link: string; text: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ link: string; text: string; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

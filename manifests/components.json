@@ -1,0 +1,249 @@
+{
+  "v": 1,
+  "components": {
+    "button-button": {
+      "id": "button-button",
+      "name": "StoryButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/button-button.json#/components/button-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/button-button.json#/components/button-button"
+      }
+    },
+    "input-calendar": {
+      "id": "input-calendar",
+      "name": "Calendar",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-calendar.json#/components/input-calendar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-calendar.json#/components/input-calendar"
+      }
+    },
+    "dialog-dialog": {
+      "id": "dialog-dialog",
+      "name": "Dialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/dialog-dialog.json#/components/dialog-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/dialog-dialog.json#/components/dialog-dialog"
+      }
+    },
+    "footer-footer": {
+      "id": "footer-footer",
+      "name": "Footer",
+      "docgen": {
+        "$ref": "../services/core/docgen/footer-footer.json#/components/footer-footer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/footer-footer.json#/components/footer-footer"
+      }
+    },
+    "form-form": {
+      "id": "form-form",
+      "name": "Form",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-form.json#/components/form-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-form.json#/components/form-form"
+      }
+    },
+    "form-formforgotpass": {
+      "id": "form-formforgotpass",
+      "name": "FormForgotPass",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-formforgotpass.json#/components/form-formforgotpass"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-formforgotpass.json#/components/form-formforgotpass"
+      }
+    },
+    "form-formforgotpassotp": {
+      "id": "form-formforgotpassotp",
+      "name": "FormForgotPassOtp",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-formforgotpassotp.json#/components/form-formforgotpassotp"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-formforgotpassotp.json#/components/form-formforgotpassotp"
+      }
+    },
+    "form-formlogin": {
+      "id": "form-formlogin",
+      "name": "FormLogin",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-formlogin.json#/components/form-formlogin"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-formlogin.json#/components/form-formlogin"
+      }
+    },
+    "form-formsignup": {
+      "id": "form-formsignup",
+      "name": "FormSignUp",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-formsignup.json#/components/form-formsignup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-formsignup.json#/components/form-formsignup"
+      }
+    },
+    "grid-grid": {
+      "id": "grid-grid",
+      "name": "Grid",
+      "docgen": {
+        "$ref": "../services/core/docgen/grid-grid.json#/components/grid-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/grid-grid.json#/components/grid-grid"
+      }
+    },
+    "icons-icons": {
+      "id": "icons-icons",
+      "name": "Icons",
+      "docgen": {
+        "$ref": "../services/core/docgen/icons-icons.json#/components/icons-icons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/icons-icons.json#/components/icons-icons"
+      }
+    },
+    "input-input": {
+      "id": "input-input",
+      "name": "Input",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-input.json#/components/input-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-input.json#/components/input-input"
+      }
+    },
+    "loader-loader": {
+      "id": "loader-loader",
+      "name": "Loader",
+      "docgen": {
+        "$ref": "../services/core/docgen/loader-loader.json#/components/loader-loader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/loader-loader.json#/components/loader-loader"
+      }
+    },
+    "loader-loaderdots": {
+      "id": "loader-loaderdots",
+      "name": "LoaderDots",
+      "docgen": {
+        "$ref": "../services/core/docgen/loader-loaderdots.json#/components/loader-loaderdots"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/loader-loaderdots.json#/components/loader-loaderdots"
+      }
+    },
+    "grid-masonry": {
+      "id": "grid-masonry",
+      "name": "Masonry",
+      "docgen": {
+        "$ref": "../services/core/docgen/grid-masonry.json#/components/grid-masonry"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/grid-masonry.json#/components/grid-masonry"
+      }
+    },
+    "navigation-navigationdashboard": {
+      "id": "navigation-navigationdashboard",
+      "name": "NavigationDashboard",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-navigationdashboard.json#/components/navigation-navigationdashboard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-navigationdashboard.json#/components/navigation-navigationdashboard"
+      }
+    },
+    "navigation-navigationtabs": {
+      "id": "navigation-navigationtabs",
+      "name": "NavigationTabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-navigationtabs.json#/components/navigation-navigationtabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-navigationtabs.json#/components/navigation-navigationtabs"
+      }
+    },
+    "picture-picture": {
+      "id": "picture-picture",
+      "name": "Picture",
+      "docgen": {
+        "$ref": "../services/core/docgen/picture-picture.json#/components/picture-picture"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/picture-picture.json#/components/picture-picture"
+      }
+    },
+    "input-select": {
+      "id": "input-select",
+      "name": "Select",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-select.json#/components/input-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-select.json#/components/input-select"
+      }
+    },
+    "slider-slider": {
+      "id": "slider-slider",
+      "name": "Slider",
+      "docgen": {
+        "$ref": "../services/core/docgen/slider-slider.json#/components/slider-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/slider-slider.json#/components/slider-slider"
+      }
+    },
+    "slider-sliderscroll": {
+      "id": "slider-sliderscroll",
+      "name": "SliderScroll",
+      "docgen": {
+        "$ref": "../services/core/docgen/slider-sliderscroll.json#/components/slider-sliderscroll"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/slider-sliderscroll.json#/components/slider-sliderscroll"
+      }
+    },
+    "table-table": {
+      "id": "table-table",
+      "name": "Table",
+      "docgen": {
+        "$ref": "../services/core/docgen/table-table.json#/components/table-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/table-table.json#/components/table-table"
+      }
+    },
+    "textbox-textbox": {
+      "id": "textbox-textbox",
+      "name": "TextBox",
+      "docgen": {
+        "$ref": "../services/core/docgen/textbox-textbox.json#/components/textbox-textbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/textbox-textbox.json#/components/textbox-textbox"
+      }
+    },
+    "typography-typography": {
+      "id": "typography-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/typography-typography.json#/components/typography-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/typography-typography.json#/components/typography-typography"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

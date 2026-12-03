@@ -1,0 +1,299 @@
+{
+  "components": {
+    "slider-sliderscroll": {
+      "id": "slider-sliderscroll",
+      "path": "./src/stories/SliderScroll/SliderScroll.stories.tsx",
+      "name": "SliderScroll",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SliderScroll",
+        "exportName": "SliderScroll",
+        "filePath": "src/stories/SliderScroll/SliderScroll.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderScrollProps",
+              "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderScrollProps",
+                "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+              }
+            ]
+          },
+          "arrowLeftIcon": {
+            "name": "arrowLeftIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderScrollProps",
+              "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderScrollProps",
+                "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+              }
+            ]
+          },
+          "arrowRightIcon": {
+            "name": "arrowRightIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderScrollProps",
+              "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderScrollProps",
+                "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'5px'"
+            },
+            "parent": {
+              "name": "SliderScrollProps",
+              "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderScrollProps",
+                "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+              }
+            ]
+          },
+          "isCircular": {
+            "name": "isCircular",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SliderScrollProps",
+              "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderScrollProps",
+                "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+              }
+            ]
+          },
+          "autoPlay": {
+            "name": "autoPlay",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SliderScrollProps",
+              "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderScrollProps",
+                "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+              }
+            ]
+          },
+          "autoPlaySpeed": {
+            "name": "autoPlaySpeed",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0.5"
+            },
+            "parent": {
+              "name": "SliderScrollProps",
+              "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderScrollProps",
+                "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderScrollProps",
+              "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderScrollProps",
+                "fileName": "src/stories/SliderScroll/SliderScroll.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "arrowLeftIcon": {
+          "name": "arrowLeftIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "arrowRightIcon": {
+          "name": "arrowRightIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'5px'"
+            }
+          }
+        },
+        "isCircular": {
+          "name": "isCircular",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "autoPlay": {
+          "name": "autoPlay",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "autoPlaySpeed": {
+          "name": "autoPlaySpeed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0.5"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        }
+      }
+    }
+  }
+}

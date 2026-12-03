@@ -1,0 +1,520 @@
+{
+  "components": {
+    "input-select": {
+      "id": "input-select",
+      "name": "Select",
+      "path": "./src/stories/Select/Select.stories.tsx",
+      "import": "import { Select } from 'najwer23morsels';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "input-select--default": {
+          "id": "input-select--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <Select\n    options={[\n      { value: '1', label: 'Test1' },\n      { value: '2', label: 'Test2' },\n    ]}\n    label=\"Select\"\n    name=\"select\"\n    placeholder=\"Select\"\n    validatorOptions={[{ type: 'empty' }]}\n    onBlur={(e, data) => {\n      action('onBlur')({ inputValue: e.currentTarget.value, ...data });\n    }}\n  />\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: '1', label: 'Test1' },\n      { value: '2', label: 'Test2' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"select\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "validatorOptions",
+              "text": "\n    validatorOptions={[{ type: 'empty' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={(e, data) => {\n      action('onBlur')({ inputValue: e.currentTarget.value, ...data });\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "name",
+                "placeholder",
+                "validatorOptions",
+                "onBlur"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-select--with-initial-value": {
+          "id": "input-select--with-initial-value",
+          "name": "With Initial Value",
+          "snippet": "const WithInitialValue = () => <div style={{ minHeight: 320 }}>\n  <Select\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}\n    label=\"Country\"\n    name=\"country\"\n    placeholder=\"Select a country\"\n    initialValue={{ value: 'pl', label: 'Poland' }}\n    validatorOptions={[{ type: 'empty' }]}\n    onBlur={(e, data) => {\n      action('onBlur')({ inputValue: e.currentTarget.value, ...data });\n    }}\n  />\n</div>;",
+          "template": [
+            "const WithInitialValue = () => <div style={{ minHeight: 320 }}>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select a country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue={{ value: 'pl', label: 'Poland' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "validatorOptions",
+              "text": "\n    validatorOptions={[{ type: 'empty' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={(e, data) => {\n      action('onBlur')({ inputValue: e.currentTarget.value, ...data });\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "name",
+                "placeholder",
+                "initialValue",
+                "validatorOptions",
+                "onBlur"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-select--disabled": {
+          "id": "input-select--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <div>\n  <Select\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}\n    label=\"Country (disabled)\"\n    name=\"country\"\n    placeholder=\"Select is disabled\"\n    initialValue={{ value: 'de', label: 'Germany' }}\n    disabled\n  />\n</div>;",
+          "template": [
+            "const Disabled = () => <div>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Country (disabled)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select is disabled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue={{ value: 'de', label: 'Germany' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "name",
+                "placeholder",
+                "initialValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-select--long-list": {
+          "id": "input-select--long-list",
+          "name": "Long List",
+          "snippet": "const LongList = () => <div style={{ minHeight: 320 }}>\n  <Select\n    options={Array.from({ length: 100 }, (_, i) => ({\n      value: String(i + 1),\n      label: `Option ${i + 1}`,\n    }))}\n    label=\"Long list\"\n    name=\"longList\"\n    placeholder=\"Scroll or type to filter\"\n  />\n</div>;",
+          "template": [
+            "const LongList = () => <div style={{ minHeight: 320 }}>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={Array.from({ length: 100 }, (_, i) => ({\n      value: String(i + 1),\n      label: `Option ${i + 1}`,\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Long list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"longList\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Scroll or type to filter\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "name",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-select--type-to-filter": {
+          "id": "input-select--type-to-filter",
+          "name": "Type To Filter",
+          "snippet": "const TypeToFilter = () => <div style={{ minHeight: 320 }}>\n  <Select\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}\n    label=\"Country\"\n    name=\"country\"\n    placeholder={'Try typing \"an\" or \"s\"'}\n  />\n</div>;",
+          "template": [
+            "const TypeToFilter = () => <div style={{ minHeight: 320 }}>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder={'Try typing \"an\" or \"s\"'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "name",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-select--no-matches": {
+          "id": "input-select--no-matches",
+          "name": "No Matches",
+          "snippet": "const NoMatches = () => <div style={{ minHeight: 120 }}>\n  <Select\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}\n    label=\"Country\"\n    name=\"country\"\n    placeholder={'Type \"xyz\"'}\n    validatorOptions={[{ type: 'empty' }]}\n  />\n</div>;",
+          "template": [
+            "const NoMatches = () => <div style={{ minHeight: 120 }}>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder={'Type \"xyz\"'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "validatorOptions",
+              "text": "\n    validatorOptions={[{ type: 'empty' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "name",
+                "placeholder",
+                "validatorOptions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-select--required": {
+          "id": "input-select--required",
+          "name": "Required",
+          "snippet": "const Required = () => <div style={{ minHeight: 320 }}>\n  <Select\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}\n    label=\"Required country\"\n    name=\"country\"\n    placeholder=\"Select a country\"\n    validatorOptions={[{ type: 'empty' }]}\n  />\n</div>;",
+          "template": [
+            "const Required = () => <div style={{ minHeight: 320 }}>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Required country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select a country\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "validatorOptions",
+              "text": "\n    validatorOptions={[{ type: 'empty' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "name",
+                "placeholder",
+                "validatorOptions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-select--in-form": {
+          "id": "input-select--in-form",
+          "name": "In Form",
+          "snippet": "const InForm = () => <FormDemo\n  options={[\n    { value: 'pl', label: 'Poland' },\n    { value: 'de', label: 'Germany' },\n    { value: 'fr', label: 'France' },\n    { value: 'es', label: 'Spain' },\n    { value: 'it', label: 'Italy' },\n    { value: 'cz', label: 'Czechia' },\n    { value: 'sk', label: 'Slovakia' },\n    { value: 'se', label: 'Sweden' },\n    { value: 'no', label: 'Norway' },\n    { value: 'pt', label: 'Portugal' },\n  ]}\n  label=\"Country\"\n  name=\"country\"\n  placeholder=\"Select a country\"\n  validatorOptions={[{ type: 'empty' }]}\n/>;",
+          "template": [
+            "const InForm = () => <FormDemo",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n  options={[\n    { value: 'pl', label: 'Poland' },\n    { value: 'de', label: 'Germany' },\n    { value: 'fr', label: 'France' },\n    { value: 'es', label: 'Spain' },\n    { value: 'it', label: 'Italy' },\n    { value: 'cz', label: 'Czechia' },\n    { value: 'sk', label: 'Slovakia' },\n    { value: 'se', label: 'Sweden' },\n    { value: 'no', label: 'Norway' },\n    { value: 'pt', label: 'Portugal' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Country\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name=\"country\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Select a country\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "validatorOptions",
+              "text": "\n  validatorOptions={[{ type: 'empty' }]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "name",
+                "placeholder",
+                "validatorOptions"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "input-select--side-by-side": {
+          "id": "input-select--side-by-side",
+          "name": "Side By Side",
+          "snippet": "const SideBySide = () => <div style={{ display: 'grid', gap: 16, width: 280, minHeight: 360, alignContent: 'start' }}>\n  <Select\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}\n    name=\"a\"\n    label=\"Empty\"\n    placeholder=\"Select\"\n  />\n  <Select\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}\n    name=\"b\"\n    label=\"With value\"\n    initialValue={{ value: 'fr', label: 'France' }}\n  />\n  <Select\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}\n    name=\"c\"\n    label=\"Disabled\"\n    initialValue={{ value: 'fr', label: 'France' }}\n    disabled\n  />\n</div>;",
+          "template": [
+            "const SideBySide = () => <div style={{ display: 'grid', gap: 16, width: 280, minHeight: 360, alignContent: 'start' }}>\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    name=\"a\"\n    label=\"Empty\"\n    placeholder=\"Select\"\n  />\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "initialValue",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    name=\"b\"\n    label=\"With value\"\n    initialValue={{ value: 'fr', label: 'France' }}\n  />\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'pl', label: 'Poland' },\n      { value: 'de', label: 'Germany' },\n      { value: 'fr', label: 'France' },\n      { value: 'es', label: 'Spain' },\n      { value: 'it', label: 'Italy' },\n      { value: 'cz', label: 'Czechia' },\n      { value: 'sk', label: 'Slovakia' },\n      { value: 'se', label: 'Sweden' },\n      { value: 'no', label: 'Norway' },\n      { value: 'pt', label: 'Portugal' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "initialValue",
+                "disabled",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    name=\"c\"\n    label=\"Disabled\"\n    initialValue={{ value: 'fr', label: 'France' }}\n    disabled\n  />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,418 @@
+{
+  "components": {
+    "form-formforgotpassotp": {
+      "id": "form-formforgotpassotp",
+      "name": "FormForgotPassOtp",
+      "path": "./src/stories/FormForgotPassOtp/FormForgotPassOtp.stories.tsx",
+      "import": "import { FormForgotPassOtp } from 'najwer23morsels';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "form-formforgotpassotp--default": {
+          "id": "form-formforgotpassotp--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <FormForgotPassOtp\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError={false}\n    isPending={false}\n    isSuccess={false}\n    errorMsg={null}\n    successMsg={null}\n    footerHeight=\"100px\"\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}\n  />\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <FormForgotPassOtp",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"100px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "footerHeight",
+                "linkMainPage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "form-formforgotpassotp--pending": {
+          "id": "form-formforgotpassotp--pending",
+          "name": "Pending",
+          "snippet": "const Pending = () => <div>\n  <FormForgotPassOtp\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError={false}\n    isPending\n    isSuccess={false}\n    errorMsg={null}\n    successMsg={null}\n    footerHeight=\"100px\"\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}\n  />\n</div>;",
+          "template": [
+            "const Pending = () => <div>\n  <FormForgotPassOtp",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"100px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "footerHeight",
+                "linkMainPage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "form-formforgotpassotp--error": {
+          "id": "form-formforgotpassotp--error",
+          "name": "Error",
+          "snippet": "const Error = () => <div>\n  <FormForgotPassOtp\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError\n    isPending={false}\n    isSuccess={false}\n    errorMsg=\"Passwords do not match\"\n    successMsg={null}\n    footerHeight=\"100px\"\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}\n  />\n</div>;",
+          "template": [
+            "const Error = () => <div>\n  <FormForgotPassOtp",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg=\"Passwords do not match\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"100px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "footerHeight",
+                "linkMainPage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "form-formforgotpassotp--success": {
+          "id": "form-formforgotpassotp--success",
+          "name": "Success",
+          "snippet": "const Success = () => <div>\n  <FormForgotPassOtp\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError={false}\n    isPending={false}\n    isSuccess\n    errorMsg={null}\n    successMsg=\"Password changed successfully\"\n    footerHeight=\"100px\"\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}\n  />\n</div>;",
+          "template": [
+            "const Success = () => <div>\n  <FormForgotPassOtp",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg=\"Password changed successfully\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"100px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "footerHeight",
+                "linkMainPage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "form-formforgotpassotp--without-links": {
+          "id": "form-formforgotpassotp--without-links",
+          "name": "Without Links",
+          "snippet": "const WithoutLinks = () => <div>\n  <FormForgotPassOtp\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError={false}\n    isPending={false}\n    isSuccess={false}\n    errorMsg={null}\n    successMsg={null}\n    footerHeight=\"100px\"\n    linkMainPage={undefined}\n  />\n</div>;",
+          "template": [
+            "const WithoutLinks = () => <div>\n  <FormForgotPassOtp",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"100px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "footerHeight",
+                "linkMainPage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

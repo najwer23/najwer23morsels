@@ -1,0 +1,61 @@
+{
+  "components": {
+    "slider-sliderscroll": {
+      "id": "slider-sliderscroll",
+      "name": "SliderScroll",
+      "path": "./src/stories/SliderScroll/SliderScroll.stories.tsx",
+      "import": "import { SliderScroll, TextBox } from 'najwer23morsels';",
+      "stories": {
+        "slider-sliderscroll--default": {
+          "id": "slider-sliderscroll--default",
+          "name": "Default",
+          "snippet": "const Default = (args) => renderSlider(args, renderSlides());",
+          "template": [
+            "const Default = (args) => renderSlider(args, renderSlides());"
+          ]
+        },
+        "slider-sliderscroll--slider-scroll-circular": {
+          "id": "slider-sliderscroll--slider-scroll-circular",
+          "name": "Slider Scroll Circular",
+          "snippet": "const SliderScrollCircular = (args) => renderSlider(args, renderSlides());",
+          "template": [
+            "const SliderScrollCircular = (args) => renderSlider(args, renderSlides());"
+          ]
+        },
+        "slider-sliderscroll--slider-scroll-circular-different-sizes": {
+          "id": "slider-sliderscroll--slider-scroll-circular-different-sizes",
+          "name": "Slider Scroll Circular Different Sizes",
+          "snippet": "const SliderScrollCircularDifferentSizes = (args) => renderSlider(args, renderSlides(true));",
+          "template": [
+            "const SliderScrollCircularDifferentSizes = (args) => renderSlider(args, renderSlides(true));"
+          ]
+        },
+        "slider-sliderscroll--slider-scroll-circular-different-sizes-autoplay": {
+          "id": "slider-sliderscroll--slider-scroll-circular-different-sizes-autoplay",
+          "name": "Slider Scroll Circular Different Sizes Autoplay",
+          "snippet": "const SliderScrollCircularDifferentSizesAutoplay = (args) => renderSlider(args, renderSlides(true));",
+          "template": [
+            "const SliderScrollCircularDifferentSizesAutoplay = (args) => renderSlider(args, renderSlides(true));"
+          ]
+        },
+        "slider-sliderscroll--slider-scroll-with-links-as-item": {
+          "id": "slider-sliderscroll--slider-scroll-with-links-as-item",
+          "name": "Slider Scroll With Links As Item",
+          "snippet": "const SliderScrollWithLinksAsItem = (args) =>\n  renderSlider(\n    args,\n    slides.map(({ label, color, href }) => <SlideLink key={label} color={color} label={label} href={href} />),\n  );",
+          "template": [
+            "const SliderScrollWithLinksAsItem = (args) =>\n  renderSlider(\n    args,\n    slides.map(({ label, color, href }) => <SlideLink key={label} color={color} label={label} href={href} />),\n  );"
+          ]
+        },
+        "slider-sliderscroll--slider-scroll-with-img-links-as-item": {
+          "id": "slider-sliderscroll--slider-scroll-with-img-links-as-item",
+          "name": "Slider Scroll With Img Links As Item",
+          "snippet": "const SliderScrollWithImgLinksAsItem = (args) =>\n  renderSlider(\n    args,\n    Array.from({ length: 20 }, (_, index) => (\n      <a\n        draggable={false}\n        href=\"/jkg\"\n        key={index}\n        style={{\n          display: 'block',\n          width: '300px',\n          height: '340px',\n          flexShrink: 0,\n        }}\n      >\n        <img\n          draggable={false}\n          src={`https://picsum.photos/seed/slider-${index}/300/340`}\n          alt={`Slide ${index + 1}`}\n          width={300}\n          height={340}\n          style={{\n            height: '100%',\n            width: '100%',\n            objectFit: 'cover',\n            display: 'block',\n          }}\n        />\n      </a>\n    )),\n  );",
+          "template": [
+            "const SliderScrollWithImgLinksAsItem = (args) =>\n  renderSlider(\n    args,\n    Array.from({ length: 20 }, (_, index) => (\n      <a\n        draggable={false}\n        href=\"/jkg\"\n        key={index}\n        style={{\n          display: 'block',\n          width: '300px',\n          height: '340px',\n          flexShrink: 0,\n        }}\n      >\n        <img\n          draggable={false}\n          src={`https://picsum.photos/seed/slider-${index}/300/340`}\n          alt={`Slide ${index + 1}`}\n          width={300}\n          height={340}\n          style={{\n            height: '100%',\n            width: '100%',\n            objectFit: 'cover',\n            display: 'block',\n          }}\n        />\n      </a>\n    )),\n  );"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

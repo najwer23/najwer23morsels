@@ -1,0 +1,475 @@
+{
+  "components": {
+    "input-calendar": {
+      "id": "input-calendar",
+      "name": "Calendar",
+      "path": "./src/stories/Calendar/Calendar.stories.tsx",
+      "import": "import { Calendar } from 'najwer23morsels';",
+      "stories": {
+        "input-calendar--default": {
+          "id": "input-calendar--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <Calendar name=\"Calendar\" label=\"Calendar\" placeholder=\"Your perfect date\" />\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Calendar\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Calendar\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Your perfect date\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "input-calendar--disabled": {
+          "id": "input-calendar--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <div>\n  <Calendar\n    name=\"Calendar\"\n    label=\"Calendar (disabled)\"\n    placeholder=\"Calendar is disabled\"\n    disabled\n  />\n</div>;",
+          "template": [
+            "const Disabled = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Calendar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Calendar (disabled)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Calendar is disabled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-calendar--empty": {
+          "id": "input-calendar--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <div>\n  <Calendar\n    name=\"Calendar\"\n    label=\"Calendar (empty)\"\n    placeholder=\"YYYY-MM-DD\"\n    initialValue=\"\"\n  />\n</div>;",
+          "template": [
+            "const Empty = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Calendar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Calendar (empty)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "initialValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-calendar--with-initial-value": {
+          "id": "input-calendar--with-initial-value",
+          "name": "With Initial Value",
+          "snippet": "const WithInitialValue = () => <div>\n  <Calendar\n    name=\"Calendar\"\n    label=\"Birthday\"\n    placeholder=\"YYYY-MM-DD\"\n    initialValue=\"1995-03-15\"\n  />\n</div>;",
+          "template": [
+            "const WithInitialValue = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Calendar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Birthday\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue=\"1995-03-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "initialValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-calendar--leap-day": {
+          "id": "input-calendar--leap-day",
+          "name": "Leap Day",
+          "snippet": "const LeapDay = () => <div>\n  <Calendar\n    name=\"Calendar\"\n    label=\"Leap day (2024-02-29)\"\n    placeholder=\"YYYY-MM-DD\"\n    initialValue=\"2024-02-29\"\n  />\n</div>;",
+          "template": [
+            "const LeapDay = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Calendar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Leap day (2024-02-29)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue=\"2024-02-29\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "initialValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-calendar--end-of-month": {
+          "id": "input-calendar--end-of-month",
+          "name": "End Of Month",
+          "snippet": "const EndOfMonth = () => <div>\n  <Calendar\n    name=\"Calendar\"\n    label=\"End of month (2025-01-31)\"\n    placeholder=\"YYYY-MM-DD\"\n    initialValue=\"2025-01-31\"\n  />\n</div>;",
+          "template": [
+            "const EndOfMonth = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Calendar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"End of month (2025-01-31)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue=\"2025-01-31\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "initialValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-calendar--invalid-date": {
+          "id": "input-calendar--invalid-date",
+          "name": "Invalid Date",
+          "snippet": "const InvalidDate = () => <div>\n  <Calendar\n    name=\"Calendar\"\n    label=\"Invalid date (2026-02-29)\"\n    placeholder=\"YYYY-MM-DD\"\n    initialValue=\"2026-02-29\"\n  />\n</div>;",
+          "template": [
+            "const InvalidDate = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Calendar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Invalid date (2026-02-29)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue=\"2026-02-29\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "initialValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-calendar--with-validation": {
+          "id": "input-calendar--with-validation",
+          "name": "With Validation",
+          "snippet": "const WithValidation = () => <div>\n  <Calendar\n    name=\"Calendar\"\n    label=\"Required date\"\n    placeholder=\"YYYY-MM-DD\"\n    initialValue=\"\"\n    validatorOptions={[{ type: 'empty' }]}\n  />\n</div>;",
+          "template": [
+            "const WithValidation = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Calendar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Required date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "validatorOptions",
+              "text": "\n    validatorOptions={[{ type: 'empty' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "initialValue",
+                "validatorOptions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-calendar--type-to-navigate": {
+          "id": "input-calendar--type-to-navigate",
+          "name": "Type To Navigate",
+          "snippet": "const TypeToNavigate = () => <div>\n  <Calendar\n    name=\"Calendar\"\n    label=\"Type to navigate\"\n    placeholder=\"Try typing 1995-03\"\n    initialValue=\"\"\n  />\n</div>;",
+          "template": [
+            "const TypeToNavigate = () => <div>\n  <Calendar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Calendar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Type to navigate\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Try typing 1995-03\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": "\n    initialValue=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder",
+                "initialValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "input-calendar--side-by-side": {
+          "id": "input-calendar--side-by-side",
+          "name": "Side By Side",
+          "snippet": "const SideBySide = () => <div style={{ display: 'grid', gap: 16, width: 280 }}>\n  <Calendar name=\"a\" label=\"Default\" placeholder=\"YYYY-MM-DD\" />\n  <Calendar name=\"b\" label=\"With value\" initialValue=\"2000-01-01\" />\n  <Calendar name=\"c\" label=\"Disabled\" initialValue=\"2000-01-01\" disabled />\n</div>;",
+          "template": [
+            "const SideBySide = () => <div style={{ display: 'grid', gap: 16, width: 280 }}>\n  <Calendar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " name=\"a\" label=\"Default\" placeholder=\"YYYY-MM-DD\" />\n  <Calendar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "initialValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " name=\"b\" label=\"With value\" initialValue=\"2000-01-01\" />\n  <Calendar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "label",
+                "initialValue",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " name=\"c\" label=\"Disabled\" initialValue=\"2000-01-01\" disabled />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

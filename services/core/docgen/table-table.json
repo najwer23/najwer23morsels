@@ -1,0 +1,287 @@
+{
+  "components": {
+    "table-table": {
+      "id": "table-table",
+      "path": "./src/stories/Table/Table.stories.tsx",
+      "name": "Table",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Table",
+        "exportName": "Table",
+        "filePath": "src/stories/Table/index.ts",
+        "props": {
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/stories/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/stories/Table/Table.tsx"
+              }
+            ]
+          },
+          "jsonSchema": {
+            "name": "jsonSchema",
+            "required": true,
+            "type": {
+              "name": "{ cols: TableColumn[]; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/stories/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/stories/Table/Table.tsx"
+              }
+            ]
+          },
+          "jsonData": {
+            "name": "jsonData",
+            "required": true,
+            "type": {
+              "name": "{ rows: TableRow[]; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/stories/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/stories/Table/Table.tsx"
+              }
+            ]
+          },
+          "rowEdit": {
+            "name": "rowEdit",
+            "required": false,
+            "type": {
+              "name": "TableRowEdit"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/stories/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/stories/Table/Table.tsx"
+              }
+            ]
+          },
+          "rowDelete": {
+            "name": "rowDelete",
+            "required": false,
+            "type": {
+              "name": "TableRowDelete"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/stories/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/stories/Table/Table.tsx"
+              }
+            ]
+          },
+          "onRowReset": {
+            "name": "onRowReset",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/stories/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/stories/Table/Table.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/stories/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/stories/Table/Table.tsx"
+              }
+            ]
+          },
+          "tableLoadingHeight": {
+            "name": "tableLoadingHeight",
+            "required": false,
+            "type": {
+              "name": "Height<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/stories/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/stories/Table/Table.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "jsonSchema": {
+          "name": "jsonSchema",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ cols: TableColumn[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ cols: TableColumn[]; }"
+            }
+          }
+        },
+        "jsonData": {
+          "name": "jsonData",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ rows: TableRow[]; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ rows: TableRow[]; }"
+            }
+          }
+        },
+        "rowEdit": {
+          "name": "rowEdit",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TableRowEdit"
+          },
+          "table": {
+            "type": {
+              "summary": "TableRowEdit"
+            }
+          }
+        },
+        "rowDelete": {
+          "name": "rowDelete",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TableRowDelete"
+          },
+          "table": {
+            "type": {
+              "summary": "TableRowDelete"
+            }
+          }
+        },
+        "onRowReset": {
+          "name": "onRowReset",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "tableLoadingHeight": {
+          "name": "tableLoadingHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Height<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Height<string | number> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

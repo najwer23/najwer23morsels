@@ -1,0 +1,132 @@
+{
+  "components": {
+    "slider-slider": {
+      "id": "slider-slider",
+      "name": "Slider",
+      "path": "./src/stories/Slider/Slider.stories.tsx",
+      "import": "import { Slider, TextBox } from 'najwer23morsels';",
+      "stories": {
+        "slider-slider--default": {
+          "id": "slider-slider--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n  <Slider>\n    {slides.map(({ color, label, action }) => (\n      <Slide key={label} color={color} label={label} onClick={action} />\n    ))}\n  </Slider>\n</div>;",
+          "template": [
+            "const Default = () => <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n  <Slider",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {slides.map(({ color, label, action }) => (\n      <Slide key={label} color={color} label={label} onClick={action} />\n    ))}\n  </Slider>\n</div>;"
+          ]
+        },
+        "slider-slider--slider-circular": {
+          "id": "slider-slider--slider-circular",
+          "name": "Slider Circular",
+          "snippet": "const SliderCircular = () => <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n  <Slider isCircular>\n    {slides.map(({ color, label, action }) => (\n      <Slide key={label} color={color} label={label} onClick={action} />\n    ))}\n  </Slider>\n</div>;",
+          "template": [
+            "const SliderCircular = () => <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n  <Slider",
+            {
+              "kind": "attr",
+              "arg": "isCircular",
+              "text": " isCircular",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isCircular",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {slides.map(({ color, label, action }) => (\n      <Slide key={label} color={color} label={label} onClick={action} />\n    ))}\n  </Slider>\n</div>;"
+          ]
+        },
+        "slider-slider--slider-loading": {
+          "id": "slider-slider--slider-loading",
+          "name": "Slider Loading",
+          "snippet": "const SliderLoading = () => {\n  const LoadingToggle = () => {\n    const [loading, setLoading] = useState(true);\n\n    useEffect(() => {\n      const interval = setInterval(() => {\n        setLoading((prev) => !prev);\n      }, 3000);\n\n      return () => clearInterval(interval);\n    }, []);\n\n    return (\n      <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n        <Slider loading={loading}>\n          {slides.map(({ color, label, action }) => (\n            <Slide key={`loading-${label}`} color={color} label={label} onClick={action} />\n          ))}\n        </Slider>\n      </div>\n    );\n  };\n\n  return <LoadingToggle />;\n};",
+          "template": [
+            "const SliderLoading = () => {\n  const LoadingToggle = () => {\n    const [loading, setLoading] = useState(true);\n\n    useEffect(() => {\n      const interval = setInterval(() => {\n        setLoading((prev) => !prev);\n      }, 3000);\n\n      return () => clearInterval(interval);\n    }, []);\n\n    return (\n      <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n        <Slider loading={loading}>\n          {slides.map(({ color, label, action }) => (\n            <Slide key={`loading-${label}`} color={color} label={label} onClick={action} />\n          ))}\n        </Slider>\n      </div>\n    );\n  };\n\n  return <LoadingToggle />;\n};"
+          ]
+        },
+        "slider-slider--slider-1-slide": {
+          "id": "slider-slider--slider-1-slide",
+          "name": "Slider 1 Slide",
+          "snippet": "const Slider1Slide = () => <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n  <Slider\n    isCircular={false}\n    slidesConfig={{\n      mobile: {\n        items: 1,\n        slidesToScroll: 1,\n      },\n      tablet: {\n        items: 1,\n        slidesToScroll: 1,\n      },\n      desktop: {\n        items: 1,\n        slidesToScroll: 1,\n      },\n    }}\n  >\n    <Slide color={slides[0].color} label={slides[0].label} onClick={slides[0].action} />\n  </Slider>\n</div>;",
+          "template": [
+            "const Slider1Slide = () => <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n  <Slider",
+            {
+              "kind": "attr",
+              "arg": "isCircular",
+              "text": "\n    isCircular={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slidesConfig",
+              "text": "\n    slidesConfig={{\n      mobile: {\n        items: 1,\n        slidesToScroll: 1,\n      },\n      tablet: {\n        items: 1,\n        slidesToScroll: 1,\n      },\n      desktop: {\n        items: 1,\n        slidesToScroll: 1,\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isCircular",
+                "slidesConfig",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <Slide color={slides[0].color} label={slides[0].label} onClick={slides[0].action} />\n  </Slider>\n</div>;"
+          ]
+        },
+        "slider-slider--slider-2-slides": {
+          "id": "slider-slider--slider-2-slides",
+          "name": "Slider 2 Slides",
+          "snippet": "const Slider2Slides = () => <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n  <Slider\n    isCircular\n    slidesConfig={{\n      mobile: {\n        items: 1,\n        slidesToScroll: 1,\n      },\n      tablet: {\n        items: 2,\n        slidesToScroll: 2,\n      },\n      desktop: {\n        items: 2,\n        slidesToScroll: 2,\n      },\n    }}\n  >\n    <Slide color={slides[0].color} label={slides[0].label} onClick={slides[0].action} />\n    <Slide color={slides[1].color} label={slides[1].label} onClick={slides[1].action} />\n    <Slide color={slides[0].color} label={slides[0].label} onClick={slides[0].action} />\n    <Slide color={slides[1].color} label={slides[1].label} onClick={slides[1].action} />\n  </Slider>\n</div>;",
+          "template": [
+            "const Slider2Slides = () => <div style={{ width: 'min(700px,calc(100vw - 50px))', height: '400px' }}>\n  <Slider",
+            {
+              "kind": "attr",
+              "arg": "isCircular",
+              "text": "\n    isCircular",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "slidesConfig",
+              "text": "\n    slidesConfig={{\n      mobile: {\n        items: 1,\n        slidesToScroll: 1,\n      },\n      tablet: {\n        items: 2,\n        slidesToScroll: 2,\n      },\n      desktop: {\n        items: 2,\n        slidesToScroll: 2,\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isCircular",
+                "slidesConfig",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <Slide color={slides[0].color} label={slides[0].label} onClick={slides[0].action} />\n    <Slide color={slides[1].color} label={slides[1].label} onClick={slides[1].action} />\n    <Slide color={slides[0].color} label={slides[0].label} onClick={slides[0].action} />\n    <Slide color={slides[1].color} label={slides[1].label} onClick={slides[1].action} />\n  </Slider>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,239 @@
+{
+  "components": {
+    "slider-slider": {
+      "id": "slider-slider",
+      "path": "./src/stories/Slider/Slider.stories.tsx",
+      "name": "Slider",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Slider",
+        "exportName": "Slider",
+        "filePath": "src/stories/Slider/index.ts",
+        "props": {
+          "isCircular": {
+            "name": "isCircular",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/stories/Slider/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/stories/Slider/Slider.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/stories/Slider/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/stories/Slider/Slider.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/stories/Slider/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/stories/Slider/Slider.tsx"
+              }
+            ]
+          },
+          "loaderColor": {
+            "name": "loaderColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'black'"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/stories/Slider/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/stories/Slider/Slider.tsx"
+              }
+            ]
+          },
+          "slidesConfig": {
+            "name": "slidesConfig",
+            "required": false,
+            "type": {
+              "name": "{ mobile: { items: number; slidesToScroll: number; }; tablet: { items: number; slidesToScroll: number; }; desktop: { items: number; slidesToScroll: number; }; }"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{\n    mobile: { items: 1, slidesToScroll: 1 },\n    tablet: { items: 2, slidesToScroll: 2 },\n    desktop: { items: 3, slidesToScroll: 3 },\n  }"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/stories/Slider/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/stories/Slider/Slider.tsx"
+              }
+            ]
+          },
+          "slideSpacingPx": {
+            "name": "slideSpacingPx",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/stories/Slider/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/stories/Slider/Slider.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isCircular": {
+          "name": "isCircular",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "loaderColor": {
+          "name": "loaderColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'black'"
+            }
+          }
+        },
+        "slidesConfig": {
+          "name": "slidesConfig",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ mobile: { items: number; slidesToScroll: number; }; tablet: { items: number; slidesToScroll: number; }; desktop: { items: number; slidesToScroll: number; }; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ mobile: { items: number; slidesToScroll: number; }; tablet: { items: number; slidesToScroll: number; }; desktop: { items: number; slidesToScroll: number; }; }"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  mobile: {\n    items: 1,\n    slidesToScroll: 1\n  },\n  tablet: {\n    items: 2,\n    slidesToScroll: 2\n  },\n  desktop: {\n    items: 3,\n    slidesToScroll: 3\n  }\n}"
+            }
+          }
+        },
+        "slideSpacingPx": {
+          "name": "slideSpacingPx",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        }
+      }
+    }
+  }
+}

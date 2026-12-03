@@ -1,0 +1,14 @@
+{
+  "components": {
+    "icons-icons": {
+      "id": "icons-icons",
+      "path": "./src/stories/Icons/Icons.stories.tsx",
+      "name": "Icons",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/stories/Icons/Icons.stories.tsx: (5:0)\n> 5 | const meta: Meta<typeof IconArrowRight> = {\n    | ^\n\n./src/stories/Icons/Icons.stories.tsx:\nimport type { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { IconArrowLeft, IconArrowRight, IconAside, IconBoxWithArrow, IconLocate } from '.';\n\nconst meta: Meta<typeof IconArrowRight> = {\n  title: 'Icons/Icons',\n  parameters: {\n    layout: 'centered',\n    docs: {\n      description: {\n        component: `\nThis is a collection of icon components that can be used in your application. The icons are designed to be simple and easy to use, with customizable properties such as width and height.\n\nYou can import the Icons component from the library and use it in your application as follows:\n\\`\\`\\`tsx\nimport { IconArrowRight } from 'najwer23morsels/lib/Icons';\nimport { IconArrowLeft } from 'najwer23morsels/lib/Icons';\n\\`\\`\\`\n      `,\n      },\n    },\n  },\n  tags: ['autodocs'],\n};\n\nexport default meta;\n\nexport const Default: StoryObj<typeof meta> = {\n  args: {\n    width: 20,\n    height: 20,\n    color: 'black',\n  },\n  render: (args) => (\n    <div style={{ color: 'black', display: 'flex', gap: '10px' }}>\n      <IconArrowRight {...args} />\n      <IconArrowLeft {...args} />\n      <IconLocate {...args} color=\"red\" />\n      <IconBoxWithArrow {...args} />\n      <IconAside {...args} open={true} />\n      <IconAside {...args} open={false} />\n    </div>\n  ),\n};\n"
+      }
+    }
+  }
+}

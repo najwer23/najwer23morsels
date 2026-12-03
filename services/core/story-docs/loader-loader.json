@@ -1,0 +1,324 @@
+{
+  "components": {
+    "loader-loader": {
+      "id": "loader-loader",
+      "name": "Loader",
+      "path": "./src/stories/Loader/Loader.stories.tsx",
+      "import": "import { Loader } from 'najwer23morsels';",
+      "stories": {
+        "loader-loader--default": {
+          "id": "loader-loader--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div style={frame()}>\n  <Loader loaderColor=\"black\" minHeight=\"400px\" />\n</div>;",
+          "template": [
+            "const Default = () => <div style={frame()}>\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "loaderColor",
+              "text": " loaderColor=\"black\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"400px\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loaderColor",
+                "minHeight"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "loader-loader--top-left": {
+          "id": "loader-loader--top-left",
+          "name": "Top Left",
+          "snippet": "const TopLeft = () => <div style={frame()}>\n  <Loader minHeight=\"400px\" textPosition=\"topLeft\" />\n</div>;",
+          "template": [
+            "const TopLeft = () => <div style={frame()}>\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"400px\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "textPosition",
+              "text": " textPosition=\"topLeft\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "minHeight",
+                "textPosition"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "loader-loader--center-vs-top-left": {
+          "id": "loader-loader--center-vs-top-left",
+          "name": "Center Vs Top Left",
+          "snippet": "const CenterVsTopLeft = () => <div\n  style={{\n    display: 'grid',\n    gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',\n    gap: '20px',\n    width: 'min(900px, calc(100vw - 50px))',\n  }}\n>\n  <Loader minHeight=\"300px\" textPosition=\"center\" text=\"center\" />\n  <Loader minHeight=\"300px\" textPosition=\"topLeft\" text=\"topLeft\" />\n</div>;",
+          "template": [
+            "const CenterVsTopLeft = () => <div\n  style={{\n    display: 'grid',\n    gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',\n    gap: '20px',\n    width: 'min(900px, calc(100vw - 50px))',\n  }}\n>\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"300px\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "textPosition",
+                "text",
+                "minHeight"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " textPosition=\"center\" text=\"center\" />\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"300px\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "textPosition",
+                "text",
+                "minHeight"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " textPosition=\"topLeft\" text=\"topLeft\" />\n</div>;"
+          ]
+        },
+        "loader-loader--custom-text-and-color": {
+          "id": "loader-loader--custom-text-and-color",
+          "name": "Custom Text And Color",
+          "snippet": "const CustomTextAndColor = () => <div style={frame()}>\n  <Loader loaderColor=\"#0a7d3b\" text=\"Fetching your orders\" minHeight=\"200px\" />\n</div>;",
+          "template": [
+            "const CustomTextAndColor = () => <div style={frame()}>\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "loaderColor",
+              "text": " loaderColor=\"#0a7d3b\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Fetching your orders\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"200px\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loaderColor",
+                "text",
+                "minHeight"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "loader-loader--text-sizes": {
+          "id": "loader-loader--text-sizes",
+          "name": "Text Sizes",
+          "snippet": "const TextSizes = () => <div style={frame()}>\n  <Loader minHeight=\"160px\" text=\"Loading\" mobileSize={24} desktopSize={32} />\n</div>;",
+          "template": [
+            "const TextSizes = () => <div style={frame()}>\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"160px\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={24}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "minHeight",
+                "text",
+                "mobileSize",
+                "desktopSize"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "loader-loader--compact": {
+          "id": "loader-loader--compact",
+          "name": "Compact",
+          "snippet": "const Compact = () => <div style={{ width: '240px' }}>\n  <Loader minHeight=\"56px\" text=\"Saving\" mobileSize={14} desktopSize={14} />\n</div>;",
+          "template": [
+            "const Compact = () => <div style={{ width: '240px' }}>\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"56px\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Saving\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "minHeight",
+                "text",
+                "mobileSize",
+                "desktopSize"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "loader-loader--fills-parent": {
+          "id": "loader-loader--fills-parent",
+          "name": "Fills Parent",
+          "snippet": "const FillsParent = () => <div style={frame('250px')}>\n  <Loader />\n</div>;",
+          "template": [
+            "const FillsParent = () => <div style={frame('250px')}>\n  <Loader",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "loader-loader--accessible": {
+          "id": "loader-loader--accessible",
+          "name": "Accessible",
+          "snippet": "const Accessible = () => <div style={frame()}>\n  <Loader\n    minHeight=\"200px\"\n    text=\"Loading results\"\n    role=\"status\"\n    aria-live=\"polite\"\n    aria-busy\n  />\n</div>;",
+          "template": [
+            "const Accessible = () => <div style={frame()}>\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n    minHeight=\"200px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Loading results\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "role",
+              "text": "\n    role=\"status\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-live",
+              "text": "\n    aria-live=\"polite\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-busy",
+              "text": "\n    aria-busy",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "minHeight",
+                "text",
+                "role",
+                "aria-live",
+                "aria-busy"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

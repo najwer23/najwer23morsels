@@ -1,0 +1,280 @@
+{
+  "components": {
+    "loader-loader": {
+      "id": "loader-loader",
+      "path": "./src/stories/Loader/Loader.stories.tsx",
+      "name": "Loader",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Loader",
+        "exportName": "Loader",
+        "filePath": "src/stories/Loader/index.ts",
+        "props": {
+          "loaderColor": {
+            "name": "loaderColor",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/stories/Loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/stories/Loader/Loader.tsx"
+              }
+            ]
+          },
+          "minHeight": {
+            "name": "minHeight",
+            "required": false,
+            "type": {
+              "name": "MinHeight<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/stories/Loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/stories/Loader/Loader.tsx"
+              }
+            ]
+          },
+          "text": {
+            "name": "text",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Loading'"
+            },
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/stories/Loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/stories/Loader/Loader.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/stories/Loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/stories/Loader/Loader.tsx"
+              }
+            ]
+          },
+          "mobileSize": {
+            "name": "mobileSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/stories/Loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/stories/Loader/Loader.tsx"
+              }
+            ]
+          },
+          "desktopSize": {
+            "name": "desktopSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/stories/Loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/stories/Loader/Loader.tsx"
+              }
+            ]
+          },
+          "textPosition": {
+            "name": "textPosition",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"center\" | \"topLeft\"",
+              "value": [
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"topLeft\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'center'"
+            },
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/stories/Loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/stories/Loader/Loader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "loaderColor": {
+          "name": "loaderColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            }
+          }
+        },
+        "minHeight": {
+          "name": "minHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MinHeight<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MinHeight<string | number> | undefined"
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Loading'"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "mobileSize": {
+          "name": "mobileSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "desktopSize": {
+          "name": "desktopSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "textPosition": {
+          "name": "textPosition",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"center\" | \"topLeft\"",
+            "name": "enum",
+            "value": [
+              "center",
+              "topLeft"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"center\" | \"topLeft\""
+            },
+            "defaultValue": {
+              "summary": "'center'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

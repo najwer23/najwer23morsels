@@ -1,0 +1,233 @@
+{
+  "components": {
+    "typography-typography": {
+      "id": "typography-typography",
+      "name": "Typography",
+      "path": "./src/stories/Typography/Typography.stories.tsx",
+      "import": "import { Typography } from 'najwer23morsels';",
+      "stories": {
+        "typography-typography--display": {
+          "id": "typography-typography--display",
+          "name": "Display",
+          "snippet": "const Display = () => <Typography variant=\"display\">Portfolio</Typography>;",
+          "template": [
+            "const Display = () => <Typography",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"display\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">Portfolio</Typography>;"
+          ]
+        },
+        "typography-typography--heading": {
+          "id": "typography-typography--heading",
+          "name": "Heading",
+          "snippet": "const Heading = () => <Typography variant=\"heading\">Selected work</Typography>;",
+          "template": [
+            "const Heading = () => <Typography",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"heading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">Selected work</Typography>;"
+          ]
+        },
+        "typography-typography--subheading": {
+          "id": "typography-typography--subheading",
+          "name": "Subheading",
+          "snippet": "const Subheading = () => <Typography variant=\"subheading\">Five things worth your time</Typography>;",
+          "template": [
+            "const Subheading = () => <Typography",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"subheading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">Five things worth your time</Typography>;"
+          ]
+        },
+        "typography-typography--body": {
+          "id": "typography-typography--body",
+          "name": "Body",
+          "snippet": "const Body = () => <Typography variant=\"body\">\n  A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n  tightens.\n</Typography>;",
+          "template": [
+            "const Body = () => <Typography",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"body\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n  tightens.\n</Typography>;"
+          ]
+        },
+        "typography-typography--caption": {
+          "id": "typography-typography--caption",
+          "name": "Caption",
+          "snippet": "const Caption = () => <Typography variant=\"caption\">Software Engineer — Warsaw</Typography>;",
+          "template": [
+            "const Caption = () => <Typography",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"caption\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">Software Engineer — Warsaw</Typography>;"
+          ]
+        },
+        "typography-typography--link": {
+          "id": "typography-typography--link",
+          "name": "Link",
+          "snippet": "const Link = () => <Typography variant=\"link\" href=\"/about\">Learn more</Typography>;",
+          "template": [
+            "const Link = () => <Typography",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"link\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/about\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">Learn more</Typography>;"
+          ]
+        },
+        "typography-typography--all-variants": {
+          "id": "typography-typography--all-variants",
+          "name": "All Variants",
+          "snippet": "const AllVariants = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 560 }}>\n    <Typography variant=\"display\">Portfolio</Typography>\n\n    <Typography variant=\"caption\">Software Engineer — Warsaw</Typography>\n\n    <Typography variant=\"heading\">Selected work</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"subheading\">Five things worth your time</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"subheading\">Five things worth your time</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"heading\">Selected work 2</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"link\" href=\"/about\">\n      Learn more about this project\n    </Typography>\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 560 }}>\n    <Typography variant=\"display\">Portfolio</Typography>\n\n    <Typography variant=\"caption\">Software Engineer — Warsaw</Typography>\n\n    <Typography variant=\"heading\">Selected work</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"subheading\">Five things worth your time</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"subheading\">Five things worth your time</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"heading\">Selected work 2</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"link\" href=\"/about\">\n      Learn more about this project\n    </Typography>\n  </div>\n);"
+          ]
+        },
+        "typography-typography--all-variants-2-lines": {
+          "id": "typography-typography--all-variants-2-lines",
+          "name": "All Variants 2 Lines",
+          "snippet": "const AllVariants2Lines = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 560 }}>\n    <Typography variant=\"display\">Portfolio Portfolio</Typography>\n\n    <Typography variant=\"caption\">\n      Software Engineer — Warsaw Software Engineer — Warsaw Software Engineer — Warsaw\n    </Typography>\n\n    <Typography variant=\"heading\">Selected work Selected work Selected work Selected work</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"subheading\">\n      Five things worth your time. Five things worth your time. Five things worth your time\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"subheading\">Five things worth your time</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"heading\">Selected work 2</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n  </div>\n);",
+          "template": [
+            "const AllVariants2Lines = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 560 }}>\n    <Typography variant=\"display\">Portfolio Portfolio</Typography>\n\n    <Typography variant=\"caption\">\n      Software Engineer — Warsaw Software Engineer — Warsaw Software Engineer — Warsaw\n    </Typography>\n\n    <Typography variant=\"heading\">Selected work Selected work Selected work Selected work</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"subheading\">\n      Five things worth your time. Five things worth your time. Five things worth your time\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"subheading\">Five things worth your time</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"heading\">Selected work 2</Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n\n    <Typography variant=\"body\">\n      A simulated-annealing solver that cools its way to a near-optimal route, visualized step by step as the path\n      tightens.\n    </Typography>\n  </div>\n);"
+          ]
+        },
+        "typography-typography--color-override": {
+          "id": "typography-typography--color-override",
+          "name": "Color Override",
+          "snippet": "const ColorOverride = () => <Typography variant=\"heading\" color=\"#2F4BFF\">Overriding the preset color</Typography>;",
+          "template": [
+            "const ColorOverride = () => <Typography",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"heading\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"#2F4BFF\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "color",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">Overriding the preset color</Typography>;"
+          ]
+        },
+        "typography-typography--link-with-text": {
+          "id": "typography-typography--link-with-text",
+          "name": "Link With Text",
+          "snippet": "const LinkWithText = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>\n    <Typography variant=\"heading\">\n      Discover more{' '}\n      <Typography variant=\"link\" href=\"/about\">\n        about this project\n      </Typography>\n    </Typography>\n\n    <Typography variant=\"caption\">\n      Software Engineer — Warsaw{' '}\n      <Typography variant=\"link\" href=\"/about\">\n        View profile\n      </Typography>\n    </Typography>\n\n    <Typography variant=\"body\">\n      The quick brown fox jumps{' '}\n      <Typography variant=\"link\" href=\"/about\">\n        over the lazy dog\n      </Typography>\n      .\n    </Typography>\n  </div>\n);",
+          "template": [
+            "const LinkWithText = () => (\n  <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>\n    <Typography variant=\"heading\">\n      Discover more{' '}\n      <Typography variant=\"link\" href=\"/about\">\n        about this project\n      </Typography>\n    </Typography>\n\n    <Typography variant=\"caption\">\n      Software Engineer — Warsaw{' '}\n      <Typography variant=\"link\" href=\"/about\">\n        View profile\n      </Typography>\n    </Typography>\n\n    <Typography variant=\"body\">\n      The quick brown fox jumps{' '}\n      <Typography variant=\"link\" href=\"/about\">\n        over the lazy dog\n      </Typography>\n      .\n    </Typography>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

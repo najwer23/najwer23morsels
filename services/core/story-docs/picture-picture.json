@@ -1,0 +1,175 @@
+{
+  "components": {
+    "picture-picture": {
+      "id": "picture-picture",
+      "name": "Picture",
+      "path": "./src/stories/Picture/Picture.stories.tsx",
+      "import": "import { Picture } from 'najwer23morsels';",
+      "stories": {
+        "picture-picture--default": {
+          "id": "picture-picture--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <Picture src=\"https://picsum.photos/300/400\" alt=\"\" ar={3 / 4}>hello world!</Picture>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <Picture",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://picsum.photos/300/400\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": " alt=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ar",
+              "text": " ar={3 / 4}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt",
+                "ar",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">hello world!</Picture>\n</div>;"
+          ]
+        },
+        "picture-picture--picture-border": {
+          "id": "picture-picture--picture-border",
+          "name": "Picture Border",
+          "snippet": "const PictureBorder = () => <div style={{ width: '300px', height: '400px' }}>\n  <Picture\n    src=\"https://picsum.photos/300/400\"\n    alt=\"\"\n    ar={3 / 4}\n    border\n    loading=\"eager\"\n  >hello world!</Picture>\n</div>;",
+          "template": [
+            "const PictureBorder = () => <div style={{ width: '300px', height: '400px' }}>\n  <Picture",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src=\"https://picsum.photos/300/400\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ar",
+              "text": "\n    ar={3 / 4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "border",
+              "text": "\n    border",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading=\"eager\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt",
+                "ar",
+                "border",
+                "loading",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >hello world!</Picture>\n</div>;"
+          ]
+        },
+        "picture-picture--picture-figcaption": {
+          "id": "picture-picture--picture-figcaption",
+          "name": "Picture Figcaption",
+          "snippet": "const PictureFigcaption = () => <div style={{ width: '300px', height: '400px' }}>\n  <Picture\n    src=\"https://picsum.photos/300/400\"\n    alt=\"\"\n    ar={3 / 4}\n    border\n    loading=\"eager\"\n    figcaption=\"what a view!\"\n    figcaptionColor=\"red\"\n  >hello world!</Picture>\n</div>;",
+          "template": [
+            "const PictureFigcaption = () => <div style={{ width: '300px', height: '400px' }}>\n  <Picture",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src=\"https://picsum.photos/300/400\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ar",
+              "text": "\n    ar={3 / 4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "border",
+              "text": "\n    border",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading=\"eager\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "figcaption",
+              "text": "\n    figcaption=\"what a view!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "figcaptionColor",
+              "text": "\n    figcaptionColor=\"red\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt",
+                "ar",
+                "border",
+                "loading",
+                "figcaption",
+                "figcaptionColor",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >hello world!</Picture>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

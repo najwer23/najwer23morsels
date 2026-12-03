@@ -1,0 +1,501 @@
+{
+  "components": {
+    "form-form": {
+      "id": "form-form",
+      "name": "Form",
+      "path": "./src/stories/Form/Form.stories.tsx",
+      "import": "import { Button, Calendar, Form, Input, Select, TextBox } from 'najwer23morsels';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "form-form--default": {
+          "id": "form-form--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n  const submit = useFakeSubmit(500);\n\n  return (\n    <Form\n      onSubmit={action('submit')}\n      isError={false}\n      isPending={false}\n      isSuccess={false}\n      errorMsg=\"Form has errors\"\n      successMsg=\"Form submitted\"\n      {...submit}\n    >\n      <Input\n        label=\"Email\"\n        type=\"text\"\n        name=\"defaultEmail\"\n        validatorOptions={[{ type: 'empty' }, { type: 'email' }]}\n      />\n      <Input label=\"Password\" type=\"password\" name=\"defaultPass\" validatorOptions={[{ type: 'empty' }]} />\n      <Select\n        options={[\n          { value: '1', label: 'Test1' },\n          { value: '2', label: 'Test2' },\n        ]}\n        label=\"Select\"\n        name=\"defaultSelect\"\n        validatorOptions={[{ type: 'empty' }]}\n      />\n      <Calendar name=\"defaultCalendar\" label=\"Calendar\" initialValue=\"2020-03-03\" />\n      <Input kind=\"textarea\" label=\"Message\" type=\"text\" name=\"defaultMsg\" validatorOptions={[{ type: 'empty' }]} />\n      <SubmitButton />\n    </Form>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  const submit = useFakeSubmit(500);\n\n  return (\n    <Form",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n      onSubmit={action('submit')}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n      isError={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n      isPending={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n      isSuccess={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n      errorMsg=\"Form has errors\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n      successMsg=\"Form submitted\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      {...submit}\n    >\n      <Input\n        label=\"Email\"\n        type=\"text\"\n        name=\"defaultEmail\"\n        validatorOptions={[{ type: 'empty' }, { type: 'email' }]}\n      />\n      <Input label=\"Password\" type=\"password\" name=\"defaultPass\" validatorOptions={[{ type: 'empty' }]} />\n      <Select\n        options={[\n          { value: '1', label: 'Test1' },\n          { value: '2', label: 'Test2' },\n        ]}\n        label=\"Select\"\n        name=\"defaultSelect\"\n        validatorOptions={[{ type: 'empty' }]}\n      />\n      <Calendar name=\"defaultCalendar\" label=\"Calendar\" initialValue=\"2020-03-03\" />\n      <Input kind=\"textarea\" label=\"Message\" type=\"text\" name=\"defaultMsg\" validatorOptions={[{ type: 'empty' }]} />\n      <SubmitButton />\n    </Form>\n  );\n};"
+          ]
+        },
+        "form-form--login": {
+          "id": "form-form--login",
+          "name": "Login",
+          "snippet": "const Login = () => {\n  const submit = useFakeSubmit();\n\n  return (\n    <Form\n      onSubmit={action('submit')}\n      isError={false}\n      isPending={false}\n      isSuccess={false}\n      errorMsg=\"Check your email and password\"\n      successMsg=\"Logged in\"\n      {...submit}\n    >\n      <Input\n        label=\"Email\"\n        type=\"email\"\n        name=\"loginEmail\"\n        autoComplete=\"email\"\n        validatorOptions={[{ type: 'empty' }, { type: 'email' }]}\n      />\n      <Input\n        label=\"Password\"\n        type=\"password\"\n        name=\"loginPassword\"\n        autoComplete=\"current-password\"\n        validatorOptions={[{ type: 'empty' }]}\n      />\n      <SubmitButton label=\"Log in\" />\n    </Form>\n  );\n};",
+          "template": [
+            "const Login = () => {\n  const submit = useFakeSubmit();\n\n  return (\n    <Form",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n      onSubmit={action('submit')}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n      isError={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n      isPending={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n      isSuccess={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n      errorMsg=\"Check your email and password\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n      successMsg=\"Logged in\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      {...submit}\n    >\n      <Input\n        label=\"Email\"\n        type=\"email\"\n        name=\"loginEmail\"\n        autoComplete=\"email\"\n        validatorOptions={[{ type: 'empty' }, { type: 'email' }]}\n      />\n      <Input\n        label=\"Password\"\n        type=\"password\"\n        name=\"loginPassword\"\n        autoComplete=\"current-password\"\n        validatorOptions={[{ type: 'empty' }]}\n      />\n      <SubmitButton label=\"Log in\" />\n    </Form>\n  );\n};"
+          ]
+        },
+        "form-form--contact": {
+          "id": "form-form--contact",
+          "name": "Contact",
+          "snippet": "const Contact = () => {\n  const submit = useFakeSubmit();\n\n  return (\n    <Form\n      onSubmit={action('submit')}\n      isError={false}\n      isPending={false}\n      isSuccess={false}\n      errorMsg=\"Please fill in all fields\"\n      successMsg=\"Message sent\"\n      {...submit}\n    >\n      <Input label=\"Name\" type=\"text\" name=\"contactName\" validatorOptions={[{ type: 'empty' }]} />\n      <Input\n        label=\"Email\"\n        type=\"email\"\n        name=\"contactEmail\"\n        validatorOptions={[{ type: 'empty' }, { type: 'email' }]}\n      />\n      <Select\n        options={[\n          { value: 'support', label: 'Support' },\n          { value: 'sales', label: 'Sales' },\n          { value: 'other', label: 'Other' },\n        ]}\n        label=\"Topic\"\n        name=\"contactTopic\"\n        validatorOptions={[{ type: 'empty' }]}\n      />\n      <Input kind=\"textarea\" label=\"Message\" type=\"text\" name=\"contactMsg\" validatorOptions={[{ type: 'empty' }]} />\n      <SubmitButton label=\"Send message\" />\n    </Form>\n  );\n};",
+          "template": [
+            "const Contact = () => {\n  const submit = useFakeSubmit();\n\n  return (\n    <Form",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n      onSubmit={action('submit')}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n      isError={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n      isPending={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n      isSuccess={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n      errorMsg=\"Please fill in all fields\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n      successMsg=\"Message sent\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      {...submit}\n    >\n      <Input label=\"Name\" type=\"text\" name=\"contactName\" validatorOptions={[{ type: 'empty' }]} />\n      <Input\n        label=\"Email\"\n        type=\"email\"\n        name=\"contactEmail\"\n        validatorOptions={[{ type: 'empty' }, { type: 'email' }]}\n      />\n      <Select\n        options={[\n          { value: 'support', label: 'Support' },\n          { value: 'sales', label: 'Sales' },\n          { value: 'other', label: 'Other' },\n        ]}\n        label=\"Topic\"\n        name=\"contactTopic\"\n        validatorOptions={[{ type: 'empty' }]}\n      />\n      <Input kind=\"textarea\" label=\"Message\" type=\"text\" name=\"contactMsg\" validatorOptions={[{ type: 'empty' }]} />\n      <SubmitButton label=\"Send message\" />\n    </Form>\n  );\n};"
+          ]
+        },
+        "form-form--booking": {
+          "id": "form-form--booking",
+          "name": "Booking",
+          "snippet": "const Booking = () => {\n  const submit = useFakeSubmit();\n\n  return (\n    <Form\n      onSubmit={action('submit')}\n      isError={false}\n      isPending={false}\n      isSuccess={false}\n      errorMsg=\"Please choose a valid date\"\n      successMsg=\"Booked\"\n      {...submit}\n    >\n      <Input label=\"Full name\" type=\"text\" name=\"bookingName\" validatorOptions={[{ type: 'empty' }]} />\n      <Calendar name=\"bookingDate\" label=\"Date\" initialValue=\"2026-11-04\" />\n      <SubmitButton label=\"Book\" />\n    </Form>\n  );\n};",
+          "template": [
+            "const Booking = () => {\n  const submit = useFakeSubmit();\n\n  return (\n    <Form",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n      onSubmit={action('submit')}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n      isError={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n      isPending={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n      isSuccess={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n      errorMsg=\"Please choose a valid date\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n      successMsg=\"Booked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      {...submit}\n    >\n      <Input label=\"Full name\" type=\"text\" name=\"bookingName\" validatorOptions={[{ type: 'empty' }]} />\n      <Calendar name=\"bookingDate\" label=\"Date\" initialValue=\"2026-11-04\" />\n      <SubmitButton label=\"Book\" />\n    </Form>\n  );\n};"
+          ]
+        },
+        "form-form--with-cancel": {
+          "id": "form-form--with-cancel",
+          "name": "With Cancel",
+          "snippet": "const WithCancel = () => {\n  const submit = useFakeSubmit();\n\n  return (\n    <Form\n      onSubmit={action('submit')}\n      isError={false}\n      isPending={false}\n      isSuccess={false}\n      errorMsg=\"Form has errors\"\n      successMsg=\"Saved\"\n      {...submit}\n    >\n      <Input label=\"Display name\" type=\"text\" name=\"cancelName\" validatorOptions={[{ type: 'empty' }]} />\n      <div style={{ display: 'flex', gap: '8px' }}>\n        <Button type=\"button\" variant=\"secondary\" height=\"40px\" width=\"100%\" onClick={action('cancel')}>\n          <TextBox mobileSize={16} desktopSize={16} color=\"inherit\">\n            Cancel\n          </TextBox>\n        </Button>\n        <SubmitButton label=\"Save\" />\n      </div>\n    </Form>\n  );\n};",
+          "template": [
+            "const WithCancel = () => {\n  const submit = useFakeSubmit();\n\n  return (\n    <Form",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n      onSubmit={action('submit')}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n      isError={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n      isPending={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n      isSuccess={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n      errorMsg=\"Form has errors\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n      successMsg=\"Saved\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      {...submit}\n    >\n      <Input label=\"Display name\" type=\"text\" name=\"cancelName\" validatorOptions={[{ type: 'empty' }]} />\n      <div style={{ display: 'flex', gap: '8px' }}>\n        <Button type=\"button\" variant=\"secondary\" height=\"40px\" width=\"100%\" onClick={action('cancel')}>\n          <TextBox mobileSize={16} desktopSize={16} color=\"inherit\">\n            Cancel\n          </TextBox>\n        </Button>\n        <SubmitButton label=\"Save\" />\n      </div>\n    </Form>\n  );\n};"
+          ]
+        },
+        "form-form--pending-state": {
+          "id": "form-form--pending-state",
+          "name": "Pending State",
+          "snippet": "const PendingState = () => <Form\n  onSubmit={action('submit')}\n  isError={false}\n  isPending\n  isSuccess={false}\n  errorMsg={undefined}\n  successMsg={undefined}\n>\n  <Input label=\"Email\" type=\"email\" name=\"pendingEmail\" defaultValue=\"jane@example.com\" />\n  <SubmitButton />\n</Form>;",
+          "template": [
+            "const PendingState = () => <Form",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n  onSubmit={action('submit')}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n  isError={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n  isPending",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n  isSuccess={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n  errorMsg={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n  successMsg={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <Input label=\"Email\" type=\"email\" name=\"pendingEmail\" defaultValue=\"jane@example.com\" />\n  <SubmitButton />\n</Form>;"
+          ]
+        },
+        "form-form--success-state": {
+          "id": "form-form--success-state",
+          "name": "Success State",
+          "snippet": "const SuccessState = () => <Form\n  onSubmit={action('submit')}\n  isError={false}\n  isPending={false}\n  isSuccess\n  errorMsg={undefined}\n  successMsg=\"Form submitted\"\n>\n  <Input label=\"Email\" type=\"email\" name=\"successEmail\" defaultValue=\"jane@example.com\" />\n  <SubmitButton />\n</Form>;",
+          "template": [
+            "const SuccessState = () => <Form",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n  onSubmit={action('submit')}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n  isError={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n  isPending={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n  isSuccess",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n  errorMsg={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n  successMsg=\"Form submitted\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <Input label=\"Email\" type=\"email\" name=\"successEmail\" defaultValue=\"jane@example.com\" />\n  <SubmitButton />\n</Form>;"
+          ]
+        },
+        "form-form--error-state": {
+          "id": "form-form--error-state",
+          "name": "Error State",
+          "snippet": "const ErrorState = () => <Form\n  onSubmit={action('submit')}\n  isError\n  isPending={false}\n  isSuccess={false}\n  errorMsg=\"Form has errors\"\n  successMsg={undefined}\n>\n  <Input label=\"Email\" type=\"email\" name=\"errorEmail\" defaultValue=\"not-an-email\" />\n  <SubmitButton />\n</Form>;",
+          "template": [
+            "const ErrorState = () => <Form",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n  onSubmit={action('submit')}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n  isError",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n  isPending={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n  isSuccess={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n  errorMsg=\"Form has errors\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n  successMsg={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <Input label=\"Email\" type=\"email\" name=\"errorEmail\" defaultValue=\"not-an-email\" />\n  <SubmitButton />\n</Form>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

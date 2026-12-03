@@ -1,0 +1,245 @@
+{
+  "components": {
+    "grid-masonry": {
+      "id": "grid-masonry",
+      "name": "Masonry",
+      "path": "./src/stories/Masonry/Masonry.stories.tsx",
+      "import": "import { Masonry } from 'najwer23morsels';",
+      "stories": {
+        "grid-masonry--default": {
+          "id": "grid-masonry--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div style={wrapperStyle}>\n  <Masonry\n    gap={{\n      col: '20px',\n      row: '20px',\n    }}\n    col={{\n      mobile: 1,\n      tablet: 2,\n      smallDesktop: 3,\n      desktop: 4,\n    }}\n    delay={10}\n  >\n    {[\n      <Card\n        key=\"1\"\n        title=\"Design\"\n        description=\"Creating consistent and accessible interfaces for modern applications.\"\n        background={palette[0]}\n      />,\n      <Card\n        key=\"2\"\n        title=\"Development\"\n        description=\"Building reusable components and scalable frontend architectures.\"\n        background={palette[1]}\n        height={260}\n      />,\n      <Card\n        key=\"3\"\n        title=\"React\"\n        description=\"Component composition, hooks, state management and performance optimization.\"\n        background={palette[2]}\n      />,\n      <Card\n        key=\"4\"\n        title=\"TypeScript\"\n        description=\"Strongly typed applications with maintainable and predictable code.\"\n        background={palette[3]}\n        height={220}\n      />,\n      <Card\n        key=\"5\"\n        title=\"Accessibility\"\n        description=\"Making interfaces usable for everyone through semantic HTML, keyboard navigation and WCAG guidelines.\"\n        background={palette[4]}\n        height={300}\n      />,\n      <Card\n        key=\"6\"\n        title=\"Responsive Design\"\n        description=\"Layouts that adapt naturally to different screen sizes.\"\n        background={palette[5]}\n      />,\n      <Card\n        key=\"7\"\n        title=\"Performance\"\n        description=\"Optimizing rendering, loading and user experience.\"\n        background={palette[0]}\n        height={240}\n      />,\n      <Card\n        key=\"8\"\n        title=\"Architecture\"\n        description=\"Organizing code into reusable and independent modules.\"\n        background={palette[1]}\n      />,\n      <Card\n        key=\"9\"\n        title=\"Testing\"\n        description=\"Reliable applications through automated tests and continuous integration.\"\n        background={palette[2]}\n        height={280}\n      />,\n      <Card\n        key=\"10\"\n        title=\"Documentation\"\n        description=\"Clear documentation helps teams collaborate and maintain software.\"\n        background={palette[3]}\n      />,\n      <Card\n        key=\"11\"\n        title=\"User Experience\"\n        description=\"Designing intuitive interactions and meaningful user journeys.\"\n        background={palette[4]}\n        height={200}\n      />,\n      <Card\n        key=\"12\"\n        title=\"Quality\"\n        description=\"Consistent code reviews, standards and maintainability.\"\n        background={palette[5]}\n      />,\n    ]}\n  </Masonry>\n</div>;",
+          "template": [
+            "const Default = () => <div style={wrapperStyle}>\n  <Masonry",
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{\n      col: '20px',\n      row: '20px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n    col={{\n      mobile: 1,\n      tablet: 2,\n      smallDesktop: 3,\n      desktop: 4,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "delay",
+              "text": "\n    delay={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "gap",
+                "col",
+                "delay",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card\n        key=\"1\"\n        title=\"Design\"\n        description=\"Creating consistent and accessible interfaces for modern applications.\"\n        background={palette[0]}\n      />,\n      <Card\n        key=\"2\"\n        title=\"Development\"\n        description=\"Building reusable components and scalable frontend architectures.\"\n        background={palette[1]}\n        height={260}\n      />,\n      <Card\n        key=\"3\"\n        title=\"React\"\n        description=\"Component composition, hooks, state management and performance optimization.\"\n        background={palette[2]}\n      />,\n      <Card\n        key=\"4\"\n        title=\"TypeScript\"\n        description=\"Strongly typed applications with maintainable and predictable code.\"\n        background={palette[3]}\n        height={220}\n      />,\n      <Card\n        key=\"5\"\n        title=\"Accessibility\"\n        description=\"Making interfaces usable for everyone through semantic HTML, keyboard navigation and WCAG guidelines.\"\n        background={palette[4]}\n        height={300}\n      />,\n      <Card\n        key=\"6\"\n        title=\"Responsive Design\"\n        description=\"Layouts that adapt naturally to different screen sizes.\"\n        background={palette[5]}\n      />,\n      <Card\n        key=\"7\"\n        title=\"Performance\"\n        description=\"Optimizing rendering, loading and user experience.\"\n        background={palette[0]}\n        height={240}\n      />,\n      <Card\n        key=\"8\"\n        title=\"Architecture\"\n        description=\"Organizing code into reusable and independent modules.\"\n        background={palette[1]}\n      />,\n      <Card\n        key=\"9\"\n        title=\"Testing\"\n        description=\"Reliable applications through automated tests and continuous integration.\"\n        background={palette[2]}\n        height={280}\n      />,\n      <Card\n        key=\"10\"\n        title=\"Documentation\"\n        description=\"Clear documentation helps teams collaborate and maintain software.\"\n        background={palette[3]}\n      />,\n      <Card\n        key=\"11\"\n        title=\"User Experience\"\n        description=\"Designing intuitive interactions and meaningful user journeys.\"\n        background={palette[4]}\n        height={200}\n      />,\n      <Card\n        key=\"12\"\n        title=\"Quality\"\n        description=\"Consistent code reviews, standards and maintainability.\"\n        background={palette[5]}\n      />,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Masonry>\n</div>;"
+          ],
+          "warning": "Incomplete snippet: `Card`, `palette` could not be resolved statically."
+        },
+        "grid-masonry--responsive": {
+          "id": "grid-masonry--responsive",
+          "name": "Responsive",
+          "snippet": "const Responsive = () => <div style={wrapperStyle}>\n  <Masonry\n    gap={{\n      col: '24px',\n      row: '24px',\n    }}\n    col={{\n      mobile: 1,\n      tablet: 2,\n      smallDesktop: 3,\n      desktop: 4,\n    }}\n    delay={10}\n  >\n    {[\n      <Card\n        key=\"1\"\n        title=\"Design\"\n        description=\"Creating consistent and accessible interfaces for modern applications.\"\n        background={palette[0]}\n      />,\n      <Card\n        key=\"2\"\n        title=\"Development\"\n        description=\"Building reusable components and scalable frontend architectures.\"\n        background={palette[1]}\n        height={260}\n      />,\n      <Card\n        key=\"3\"\n        title=\"React\"\n        description=\"Component composition, hooks, state management and performance optimization.\"\n        background={palette[2]}\n      />,\n      <Card\n        key=\"4\"\n        title=\"TypeScript\"\n        description=\"Strongly typed applications with maintainable and predictable code.\"\n        background={palette[3]}\n        height={220}\n      />,\n      <Card\n        key=\"5\"\n        title=\"Accessibility\"\n        description=\"Making interfaces usable for everyone through semantic HTML, keyboard navigation and WCAG guidelines.\"\n        background={palette[4]}\n        height={300}\n      />,\n      <Card\n        key=\"6\"\n        title=\"Responsive Design\"\n        description=\"Layouts that adapt naturally to different screen sizes.\"\n        background={palette[5]}\n      />,\n      <Card\n        key=\"7\"\n        title=\"Performance\"\n        description=\"Optimizing rendering, loading and user experience.\"\n        background={palette[0]}\n        height={240}\n      />,\n      <Card\n        key=\"8\"\n        title=\"Architecture\"\n        description=\"Organizing code into reusable and independent modules.\"\n        background={palette[1]}\n      />,\n      <Card\n        key=\"9\"\n        title=\"Testing\"\n        description=\"Reliable applications through automated tests and continuous integration.\"\n        background={palette[2]}\n        height={280}\n      />,\n      <Card\n        key=\"10\"\n        title=\"Documentation\"\n        description=\"Clear documentation helps teams collaborate and maintain software.\"\n        background={palette[3]}\n      />,\n      <Card\n        key=\"11\"\n        title=\"User Experience\"\n        description=\"Designing intuitive interactions and meaningful user journeys.\"\n        background={palette[4]}\n        height={200}\n      />,\n      <Card\n        key=\"12\"\n        title=\"Quality\"\n        description=\"Consistent code reviews, standards and maintainability.\"\n        background={palette[5]}\n      />,\n    ]}\n  </Masonry>\n</div>;",
+          "template": [
+            "const Responsive = () => <div style={wrapperStyle}>\n  <Masonry",
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{\n      col: '24px',\n      row: '24px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n    col={{\n      mobile: 1,\n      tablet: 2,\n      smallDesktop: 3,\n      desktop: 4,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "delay",
+              "text": "\n    delay={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "gap",
+                "col",
+                "delay",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card\n        key=\"1\"\n        title=\"Design\"\n        description=\"Creating consistent and accessible interfaces for modern applications.\"\n        background={palette[0]}\n      />,\n      <Card\n        key=\"2\"\n        title=\"Development\"\n        description=\"Building reusable components and scalable frontend architectures.\"\n        background={palette[1]}\n        height={260}\n      />,\n      <Card\n        key=\"3\"\n        title=\"React\"\n        description=\"Component composition, hooks, state management and performance optimization.\"\n        background={palette[2]}\n      />,\n      <Card\n        key=\"4\"\n        title=\"TypeScript\"\n        description=\"Strongly typed applications with maintainable and predictable code.\"\n        background={palette[3]}\n        height={220}\n      />,\n      <Card\n        key=\"5\"\n        title=\"Accessibility\"\n        description=\"Making interfaces usable for everyone through semantic HTML, keyboard navigation and WCAG guidelines.\"\n        background={palette[4]}\n        height={300}\n      />,\n      <Card\n        key=\"6\"\n        title=\"Responsive Design\"\n        description=\"Layouts that adapt naturally to different screen sizes.\"\n        background={palette[5]}\n      />,\n      <Card\n        key=\"7\"\n        title=\"Performance\"\n        description=\"Optimizing rendering, loading and user experience.\"\n        background={palette[0]}\n        height={240}\n      />,\n      <Card\n        key=\"8\"\n        title=\"Architecture\"\n        description=\"Organizing code into reusable and independent modules.\"\n        background={palette[1]}\n      />,\n      <Card\n        key=\"9\"\n        title=\"Testing\"\n        description=\"Reliable applications through automated tests and continuous integration.\"\n        background={palette[2]}\n        height={280}\n      />,\n      <Card\n        key=\"10\"\n        title=\"Documentation\"\n        description=\"Clear documentation helps teams collaborate and maintain software.\"\n        background={palette[3]}\n      />,\n      <Card\n        key=\"11\"\n        title=\"User Experience\"\n        description=\"Designing intuitive interactions and meaningful user journeys.\"\n        background={palette[4]}\n        height={200}\n      />,\n      <Card\n        key=\"12\"\n        title=\"Quality\"\n        description=\"Consistent code reviews, standards and maintainability.\"\n        background={palette[5]}\n      />,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Masonry>\n</div>;"
+          ],
+          "warning": "Incomplete snippet: `Card`, `palette` could not be resolved statically."
+        },
+        "grid-masonry--portfolio-gallery": {
+          "id": "grid-masonry--portfolio-gallery",
+          "name": "Portfolio Gallery",
+          "snippet": "const PortfolioGallery = () => <div style={wrapperStyle}>\n  <Masonry\n    gap={{\n      col: '16px',\n      row: '16px',\n    }}\n    col={{\n      mobile: 1,\n      tablet: 2,\n      smallDesktop: 3,\n      desktop: 4,\n    }}\n  >\n    {[\n      { height: 260, title: 'Architecture', background: '#DCE7F5' },\n      { height: 180, title: 'Workspace', background: '#F3DFD5' },\n      { height: 320, title: 'Creative Studio', background: '#E4DDF5' },\n      { height: 210, title: 'Minimal Design', background: '#DDEBDD' },\n      { height: 300, title: 'Interior', background: '#F3E9D2' },\n      { height: 190, title: 'Typography', background: '#E5E5E5' },\n      { height: 240, title: 'Development', background: '#D9EAF0' },\n      { height: 340, title: 'Photography', background: '#F0DCE5' },\n      { height: 200, title: 'Inspiration', background: '#E7E3D8' },\n      { height: 280, title: 'Creative Work', background: '#DCE1F4' },\n    ].map((item, index) => (\n      <article\n        key={item.title}\n        style={{\n          height: item.height,\n          background: item.background,\n          borderRadius: '14px',\n          display: 'flex',\n          flexDirection: 'column',\n          justifyContent: 'space-between',\n          padding: '20px',\n          boxSizing: 'border-box',\n          color: '#26272E',\n        }}\n      >\n        <span style={{ fontSize: '12px', opacity: 0.6 }}>PROJECT {String(index + 1).padStart(2, '0')}</span>\n\n        <h3 style={{ margin: 0, fontSize: '22px' }}>{item.title}</h3>\n      </article>\n    ))}\n  </Masonry>\n</div>;",
+          "template": [
+            "const PortfolioGallery = () => <div style={wrapperStyle}>\n  <Masonry",
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{\n      col: '16px',\n      row: '16px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n    col={{\n      mobile: 1,\n      tablet: 2,\n      smallDesktop: 3,\n      desktop: 4,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "gap",
+                "col",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      { height: 260, title: 'Architecture', background: '#DCE7F5' },\n      { height: 180, title: 'Workspace', background: '#F3DFD5' },\n      { height: 320, title: 'Creative Studio', background: '#E4DDF5' },\n      { height: 210, title: 'Minimal Design', background: '#DDEBDD' },\n      { height: 300, title: 'Interior', background: '#F3E9D2' },\n      { height: 190, title: 'Typography', background: '#E5E5E5' },\n      { height: 240, title: 'Development', background: '#D9EAF0' },\n      { height: 340, title: 'Photography', background: '#F0DCE5' },\n      { height: 200, title: 'Inspiration', background: '#E7E3D8' },\n      { height: 280, title: 'Creative Work', background: '#DCE1F4' },\n    ].map((item, index) => (\n      <article\n        key={item.title}\n        style={{\n          height: item.height,\n          background: item.background,\n          borderRadius: '14px',\n          display: 'flex',\n          flexDirection: 'column',\n          justifyContent: 'space-between',\n          padding: '20px',\n          boxSizing: 'border-box',\n          color: '#26272E',\n        }}\n      >\n        <span style={{ fontSize: '12px', opacity: 0.6 }}>PROJECT {String(index + 1).padStart(2, '0')}</span>\n\n        <h3 style={{ margin: 0, fontSize: '22px' }}>{item.title}</h3>\n      </article>\n    ))}",
+              "space": "\n    "
+            },
+            "\n  </Masonry>\n</div>;"
+          ]
+        },
+        "grid-masonry--compact": {
+          "id": "grid-masonry--compact",
+          "name": "Compact",
+          "snippet": "const Compact = () => <div style={wrapperStyle}>\n  <Masonry\n    gap={{\n      col: '10px',\n      row: '10px',\n    }}\n    col={{\n      mobile: 2,\n      tablet: 3,\n      smallDesktop: 4,\n      desktop: 5,\n    }}\n    delay={0}\n  >\n    {[\n      <Card\n        key=\"1\"\n        title=\"Design\"\n        description=\"Creating consistent and accessible interfaces for modern applications.\"\n        background={palette[0]}\n      />,\n      <Card\n        key=\"2\"\n        title=\"Development\"\n        description=\"Building reusable components and scalable frontend architectures.\"\n        background={palette[1]}\n        height={260}\n      />,\n      <Card\n        key=\"3\"\n        title=\"React\"\n        description=\"Component composition, hooks, state management and performance optimization.\"\n        background={palette[2]}\n      />,\n      <Card\n        key=\"4\"\n        title=\"TypeScript\"\n        description=\"Strongly typed applications with maintainable and predictable code.\"\n        background={palette[3]}\n        height={220}\n      />,\n      <Card\n        key=\"5\"\n        title=\"Accessibility\"\n        description=\"Making interfaces usable for everyone through semantic HTML, keyboard navigation and WCAG guidelines.\"\n        background={palette[4]}\n        height={300}\n      />,\n      <Card\n        key=\"6\"\n        title=\"Responsive Design\"\n        description=\"Layouts that adapt naturally to different screen sizes.\"\n        background={palette[5]}\n      />,\n      <Card\n        key=\"7\"\n        title=\"Performance\"\n        description=\"Optimizing rendering, loading and user experience.\"\n        background={palette[0]}\n        height={240}\n      />,\n      <Card\n        key=\"8\"\n        title=\"Architecture\"\n        description=\"Organizing code into reusable and independent modules.\"\n        background={palette[1]}\n      />,\n      <Card\n        key=\"9\"\n        title=\"Testing\"\n        description=\"Reliable applications through automated tests and continuous integration.\"\n        background={palette[2]}\n        height={280}\n      />,\n      <Card\n        key=\"10\"\n        title=\"Documentation\"\n        description=\"Clear documentation helps teams collaborate and maintain software.\"\n        background={palette[3]}\n      />,\n      <Card\n        key=\"11\"\n        title=\"User Experience\"\n        description=\"Designing intuitive interactions and meaningful user journeys.\"\n        background={palette[4]}\n        height={200}\n      />,\n      <Card\n        key=\"12\"\n        title=\"Quality\"\n        description=\"Consistent code reviews, standards and maintainability.\"\n        background={palette[5]}\n      />,\n    ]}\n  </Masonry>\n</div>;",
+          "template": [
+            "const Compact = () => <div style={wrapperStyle}>\n  <Masonry",
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{\n      col: '10px',\n      row: '10px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n    col={{\n      mobile: 2,\n      tablet: 3,\n      smallDesktop: 4,\n      desktop: 5,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "delay",
+              "text": "\n    delay={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "gap",
+                "col",
+                "delay",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card\n        key=\"1\"\n        title=\"Design\"\n        description=\"Creating consistent and accessible interfaces for modern applications.\"\n        background={palette[0]}\n      />,\n      <Card\n        key=\"2\"\n        title=\"Development\"\n        description=\"Building reusable components and scalable frontend architectures.\"\n        background={palette[1]}\n        height={260}\n      />,\n      <Card\n        key=\"3\"\n        title=\"React\"\n        description=\"Component composition, hooks, state management and performance optimization.\"\n        background={palette[2]}\n      />,\n      <Card\n        key=\"4\"\n        title=\"TypeScript\"\n        description=\"Strongly typed applications with maintainable and predictable code.\"\n        background={palette[3]}\n        height={220}\n      />,\n      <Card\n        key=\"5\"\n        title=\"Accessibility\"\n        description=\"Making interfaces usable for everyone through semantic HTML, keyboard navigation and WCAG guidelines.\"\n        background={palette[4]}\n        height={300}\n      />,\n      <Card\n        key=\"6\"\n        title=\"Responsive Design\"\n        description=\"Layouts that adapt naturally to different screen sizes.\"\n        background={palette[5]}\n      />,\n      <Card\n        key=\"7\"\n        title=\"Performance\"\n        description=\"Optimizing rendering, loading and user experience.\"\n        background={palette[0]}\n        height={240}\n      />,\n      <Card\n        key=\"8\"\n        title=\"Architecture\"\n        description=\"Organizing code into reusable and independent modules.\"\n        background={palette[1]}\n      />,\n      <Card\n        key=\"9\"\n        title=\"Testing\"\n        description=\"Reliable applications through automated tests and continuous integration.\"\n        background={palette[2]}\n        height={280}\n      />,\n      <Card\n        key=\"10\"\n        title=\"Documentation\"\n        description=\"Clear documentation helps teams collaborate and maintain software.\"\n        background={palette[3]}\n      />,\n      <Card\n        key=\"11\"\n        title=\"User Experience\"\n        description=\"Designing intuitive interactions and meaningful user journeys.\"\n        background={palette[4]}\n        height={200}\n      />,\n      <Card\n        key=\"12\"\n        title=\"Quality\"\n        description=\"Consistent code reviews, standards and maintainability.\"\n        background={palette[5]}\n      />,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Masonry>\n</div>;"
+          ],
+          "warning": "Incomplete snippet: `Card`, `palette` could not be resolved statically."
+        },
+        "grid-masonry--custom-styling": {
+          "id": "grid-masonry--custom-styling",
+          "name": "Custom Styling",
+          "snippet": "const CustomStyling = () => <div style={wrapperStyle}>\n  <Masonry\n    gap={{\n      col: '32px',\n      row: '32px',\n    }}\n    col={{\n      mobile: 1,\n      tablet: 2,\n      smallDesktop: 2,\n      desktop: 3,\n    }}\n    style={{\n      padding: '20px',\n      background: '#F5F5F5',\n      borderRadius: '16px',\n    }}\n  >\n    {[\n      <Card\n        key=\"1\"\n        title=\"Design\"\n        description=\"Creating consistent and accessible interfaces for modern applications.\"\n        background={palette[0]}\n      />,\n      <Card\n        key=\"2\"\n        title=\"Development\"\n        description=\"Building reusable components and scalable frontend architectures.\"\n        background={palette[1]}\n        height={260}\n      />,\n      <Card\n        key=\"3\"\n        title=\"React\"\n        description=\"Component composition, hooks, state management and performance optimization.\"\n        background={palette[2]}\n      />,\n      <Card\n        key=\"4\"\n        title=\"TypeScript\"\n        description=\"Strongly typed applications with maintainable and predictable code.\"\n        background={palette[3]}\n        height={220}\n      />,\n      <Card\n        key=\"5\"\n        title=\"Accessibility\"\n        description=\"Making interfaces usable for everyone through semantic HTML, keyboard navigation and WCAG guidelines.\"\n        background={palette[4]}\n        height={300}\n      />,\n      <Card\n        key=\"6\"\n        title=\"Responsive Design\"\n        description=\"Layouts that adapt naturally to different screen sizes.\"\n        background={palette[5]}\n      />,\n      <Card\n        key=\"7\"\n        title=\"Performance\"\n        description=\"Optimizing rendering, loading and user experience.\"\n        background={palette[0]}\n        height={240}\n      />,\n      <Card\n        key=\"8\"\n        title=\"Architecture\"\n        description=\"Organizing code into reusable and independent modules.\"\n        background={palette[1]}\n      />,\n      <Card\n        key=\"9\"\n        title=\"Testing\"\n        description=\"Reliable applications through automated tests and continuous integration.\"\n        background={palette[2]}\n        height={280}\n      />,\n      <Card\n        key=\"10\"\n        title=\"Documentation\"\n        description=\"Clear documentation helps teams collaborate and maintain software.\"\n        background={palette[3]}\n      />,\n      <Card\n        key=\"11\"\n        title=\"User Experience\"\n        description=\"Designing intuitive interactions and meaningful user journeys.\"\n        background={palette[4]}\n        height={200}\n      />,\n      <Card\n        key=\"12\"\n        title=\"Quality\"\n        description=\"Consistent code reviews, standards and maintainability.\"\n        background={palette[5]}\n      />,\n    ]}\n  </Masonry>\n</div>;",
+          "template": [
+            "const CustomStyling = () => <div style={wrapperStyle}>\n  <Masonry",
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{\n      col: '32px',\n      row: '32px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n    col={{\n      mobile: 1,\n      tablet: 2,\n      smallDesktop: 2,\n      desktop: 3,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      padding: '20px',\n      background: '#F5F5F5',\n      borderRadius: '16px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "gap",
+                "col",
+                "style",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Card\n        key=\"1\"\n        title=\"Design\"\n        description=\"Creating consistent and accessible interfaces for modern applications.\"\n        background={palette[0]}\n      />,\n      <Card\n        key=\"2\"\n        title=\"Development\"\n        description=\"Building reusable components and scalable frontend architectures.\"\n        background={palette[1]}\n        height={260}\n      />,\n      <Card\n        key=\"3\"\n        title=\"React\"\n        description=\"Component composition, hooks, state management and performance optimization.\"\n        background={palette[2]}\n      />,\n      <Card\n        key=\"4\"\n        title=\"TypeScript\"\n        description=\"Strongly typed applications with maintainable and predictable code.\"\n        background={palette[3]}\n        height={220}\n      />,\n      <Card\n        key=\"5\"\n        title=\"Accessibility\"\n        description=\"Making interfaces usable for everyone through semantic HTML, keyboard navigation and WCAG guidelines.\"\n        background={palette[4]}\n        height={300}\n      />,\n      <Card\n        key=\"6\"\n        title=\"Responsive Design\"\n        description=\"Layouts that adapt naturally to different screen sizes.\"\n        background={palette[5]}\n      />,\n      <Card\n        key=\"7\"\n        title=\"Performance\"\n        description=\"Optimizing rendering, loading and user experience.\"\n        background={palette[0]}\n        height={240}\n      />,\n      <Card\n        key=\"8\"\n        title=\"Architecture\"\n        description=\"Organizing code into reusable and independent modules.\"\n        background={palette[1]}\n      />,\n      <Card\n        key=\"9\"\n        title=\"Testing\"\n        description=\"Reliable applications through automated tests and continuous integration.\"\n        background={palette[2]}\n        height={280}\n      />,\n      <Card\n        key=\"10\"\n        title=\"Documentation\"\n        description=\"Clear documentation helps teams collaborate and maintain software.\"\n        background={palette[3]}\n      />,\n      <Card\n        key=\"11\"\n        title=\"User Experience\"\n        description=\"Designing intuitive interactions and meaningful user journeys.\"\n        background={palette[4]}\n        height={200}\n      />,\n      <Card\n        key=\"12\"\n        title=\"Quality\"\n        description=\"Consistent code reviews, standards and maintainability.\"\n        background={palette[5]}\n      />,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Masonry>\n</div>;"
+          ],
+          "warning": "Incomplete snippet: `Card`, `palette` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

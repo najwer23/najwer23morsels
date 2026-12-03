@@ -1,0 +1,488 @@
+{
+  "components": {
+    "form-formlogin": {
+      "id": "form-formlogin",
+      "name": "FormLogin",
+      "path": "./src/stories/FormLogin/FormLogin.stories.tsx",
+      "import": "import { FormLogin } from 'najwer23morsels';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "form-formlogin--default": {
+          "id": "form-formlogin--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <FormLogin\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError={false}\n    isPending={false}\n    isSuccess={false}\n    errorMsg={null}\n    successMsg={null}\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}\n    linkSignUp={{\n      link: '/auth/sign-up',\n      text: 'sign up',\n    }}\n    linkForgotPassword={{\n      link: '/auth/forgot-password',\n      text: 'forgot password',\n    }}\n    footerHeight=\"0px\"\n  />\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <FormLogin",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkSignUp",
+              "text": "\n    linkSignUp={{\n      link: '/auth/sign-up',\n      text: 'sign up',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkForgotPassword",
+              "text": "\n    linkForgotPassword={{\n      link: '/auth/forgot-password',\n      text: 'forgot password',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"0px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "linkMainPage",
+                "linkSignUp",
+                "linkForgotPassword",
+                "footerHeight"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "form-formlogin--pending": {
+          "id": "form-formlogin--pending",
+          "name": "Pending",
+          "snippet": "const Pending = () => <div>\n  <FormLogin\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError={false}\n    isPending\n    isSuccess={false}\n    errorMsg={null}\n    successMsg={null}\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}\n    linkSignUp={{\n      link: '/auth/sign-up',\n      text: 'sign up',\n    }}\n    linkForgotPassword={{\n      link: '/auth/forgot-password',\n      text: 'forgot password',\n    }}\n    footerHeight=\"0px\"\n  />\n</div>;",
+          "template": [
+            "const Pending = () => <div>\n  <FormLogin",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkSignUp",
+              "text": "\n    linkSignUp={{\n      link: '/auth/sign-up',\n      text: 'sign up',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkForgotPassword",
+              "text": "\n    linkForgotPassword={{\n      link: '/auth/forgot-password',\n      text: 'forgot password',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"0px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "linkMainPage",
+                "linkSignUp",
+                "linkForgotPassword",
+                "footerHeight"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "form-formlogin--error": {
+          "id": "form-formlogin--error",
+          "name": "Error",
+          "snippet": "const Error = () => <div>\n  <FormLogin\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError\n    isPending={false}\n    isSuccess={false}\n    errorMsg=\"Invalid email or password\"\n    successMsg={null}\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}\n    linkSignUp={{\n      link: '/auth/sign-up',\n      text: 'sign up',\n    }}\n    linkForgotPassword={{\n      link: '/auth/forgot-password',\n      text: 'forgot password',\n    }}\n    footerHeight=\"0px\"\n  />\n</div>;",
+          "template": [
+            "const Error = () => <div>\n  <FormLogin",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg=\"Invalid email or password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkSignUp",
+              "text": "\n    linkSignUp={{\n      link: '/auth/sign-up',\n      text: 'sign up',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkForgotPassword",
+              "text": "\n    linkForgotPassword={{\n      link: '/auth/forgot-password',\n      text: 'forgot password',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"0px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "linkMainPage",
+                "linkSignUp",
+                "linkForgotPassword",
+                "footerHeight"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "form-formlogin--success": {
+          "id": "form-formlogin--success",
+          "name": "Success",
+          "snippet": "const Success = () => <div>\n  <FormLogin\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError={false}\n    isPending={false}\n    isSuccess\n    errorMsg={null}\n    successMsg=\"Logged in successfully\"\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}\n    linkSignUp={{\n      link: '/auth/sign-up',\n      text: 'sign up',\n    }}\n    linkForgotPassword={{\n      link: '/auth/forgot-password',\n      text: 'forgot password',\n    }}\n    footerHeight=\"0px\"\n  />\n</div>;",
+          "template": [
+            "const Success = () => <div>\n  <FormLogin",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg=\"Logged in successfully\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={{\n      link: '/',\n      text: 'Main Page',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkSignUp",
+              "text": "\n    linkSignUp={{\n      link: '/auth/sign-up',\n      text: 'sign up',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkForgotPassword",
+              "text": "\n    linkForgotPassword={{\n      link: '/auth/forgot-password',\n      text: 'forgot password',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"0px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "linkMainPage",
+                "linkSignUp",
+                "linkForgotPassword",
+                "footerHeight"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "form-formlogin--without-links": {
+          "id": "form-formlogin--without-links",
+          "name": "Without Links",
+          "snippet": "const WithoutLinks = () => <div>\n  <FormLogin\n    onSubmit={fn()}\n    onNavigate={fn()}\n    isError={false}\n    isPending={false}\n    isSuccess={false}\n    errorMsg={null}\n    successMsg={null}\n    linkMainPage={undefined}\n    linkSignUp={undefined}\n    linkForgotPassword={undefined}\n    footerHeight=\"0px\"\n  />\n</div>;",
+          "template": [
+            "const WithoutLinks = () => <div>\n  <FormLogin",
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNavigate",
+              "text": "\n    onNavigate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isError",
+              "text": "\n    isError={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPending",
+              "text": "\n    isPending={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSuccess",
+              "text": "\n    isSuccess={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMsg",
+              "text": "\n    errorMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "successMsg",
+              "text": "\n    successMsg={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkMainPage",
+              "text": "\n    linkMainPage={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkSignUp",
+              "text": "\n    linkSignUp={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkForgotPassword",
+              "text": "\n    linkForgotPassword={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerHeight",
+              "text": "\n    footerHeight=\"0px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSubmit",
+                "onNavigate",
+                "isError",
+                "isPending",
+                "isSuccess",
+                "errorMsg",
+                "successMsg",
+                "linkMainPage",
+                "linkSignUp",
+                "linkForgotPassword",
+                "footerHeight"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

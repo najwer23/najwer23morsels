@@ -1,0 +1,18 @@
+{
+  "components": {
+    "documentation-readme--docs": {
+      "id": "documentation-readme--docs",
+      "name": "documentation-readme--docs",
+      "docs": {
+        "documentation-readme--docs": {
+          "id": "documentation-readme--docs",
+          "name": "Docs",
+          "path": "./src/docs/README.mdx",
+          "title": "Documentation/README",
+          "content": "import { Meta, Markdown } from '@storybook/addon-docs/blocks';\nimport Readme from './../../README.md?raw';\n\n<Meta title=\"Documentation/README\" />\n\nexport const typography = {\n  family: '-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif',\n  code: '\"JetBrains Mono\", ui-monospace, Menlo, Consolas, monospace',\n};\n\n<style>{`\n  .readme-doc,\n  .readme-doc p,\n  .readme-doc li,\n  .readme-doc td,\n  .readme-doc th {\n    font-family: ${typography.family};\n    font-size: 15.5px;\n    line-height: 1.7;\n  }\n  .readme-doc h1 { font-size: 34.5px; }\n  .readme-doc h2 { font-size: 25.9px; }\n  .readme-doc h3 { font-size: 20.7px; }\n\n  /* Inline code */\n  .readme-doc code {\n    font-family: ${typography.code};\n    font-size: 12.9px;\n  }\n\n  /* Code blocks: plain state (before the highlighter loads) */\n  .readme-doc pre {\n    font-family: ${typography.code};\n    font-size: 12.9px;\n    line-height: 20px;\n    padding: 12px 16px;\n    margin: 16px 0;\n    white-space: pre;\n    overflow-x: auto;\n  }\n\n   /* One value for both states */\n  .readme-doc {\n    --code-h: 224px;\n  }\n\n  /* Placeholder state: plain pre, not inside the highlighter wrapper */\n  .readme-doc pre {\n    min-height: 258px;\n    box-sizing: border-box;\n  }\n\n  /* Loaded state: outer wrapper gets the height... */\n  .readme-doc .docblock-source {\n    min-height: var(--code-h);\n    box-sizing: border-box;\n  }\n\n  /* ...and the inner pre must NOT add its own */\n  .readme-doc .docblock-source pre {\n    min-height: 0 !important;\n  }\n\n  /* Code blocks: highlighted state (after it loads) */\n  .readme-doc .docblock-source {\n    margin: 16px 0 !important;\n  }\n  .readme-doc .docblock-source pre,\n  .readme-doc .docblock-source pre code,\n  .readme-doc .docblock-source [class^=\"language-\"] {\n    font-family: ${typography.code} !important;\n    font-size: 12.9px !important;\n    line-height: 20px !important;\n  }\n  .readme-doc .docblock-source pre {\n    padding: 12px 16px !important;\n    margin: 0 !important;\n  }\n\n  /* Reserve space for the badge image at the top */\n  .readme-doc a img {\n    height: 28px;\n    width: auto;\n  }\n`}</style>\n\n<div className=\"readme-doc\">\n  <Markdown>{Readme}</Markdown>\n</div>",
+          "summary": "export const typography = ;"
+        }
+      }
+    }
+  }
+}

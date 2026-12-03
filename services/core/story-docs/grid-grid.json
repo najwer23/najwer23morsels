@@ -1,0 +1,743 @@
+{
+  "components": {
+    "grid-grid": {
+      "id": "grid-grid",
+      "name": "Grid",
+      "path": "./src/stories/Grid/Grid.stories.tsx",
+      "import": "import { Grid, TextBox } from 'najwer23morsels';",
+      "stories": {
+        "grid-grid--grid-container-width-max-600": {
+          "id": "grid-grid--grid-container-width-max-600",
+          "name": "Grid Container Width Max 600",
+          "snippet": "const GridContainerWidthMax600 = () => <div style={{ width: '100vw', backgroundColor: '#f0f0f0' }}>\n  <Grid\n    layout=\"container\"\n    widthMax=\"600px\"\n    gap={{ col: '20px', row: '20px' }}\n    padding=\"10px\"\n  >\n    <div style={{ border: '1px solid black', backgroundColor: '#f0f0f0' }}>\n      <TextBox mobileSize={12} desktopSize={12}>\n        Padding: 10px; max-width: 600px\n      </TextBox>\n    </div>\n  </Grid>\n</div>;",
+          "template": [
+            "const GridContainerWidthMax600 = () => <div style={{ width: '100vw', backgroundColor: '#f0f0f0' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"container\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n    widthMax=\"600px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '20px', row: '20px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding=\"10px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "widthMax",
+                "gap",
+                "padding",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <div style={{ border: '1px solid black', backgroundColor: '#f0f0f0' }}>\n      <TextBox mobileSize={12} desktopSize={12}>\n        Padding: 10px; max-width: 600px\n      </TextBox>\n    </div>\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-container-loading": {
+          "id": "grid-grid--grid-container-loading",
+          "name": "Grid Container Loading",
+          "snippet": "const GridContainerLoading = () => {\n  const loading = useBlink();\n\n  return (\n    <div style={{ width: '100vw', backgroundColor: '#f0f0f0' }}>\n      <Grid\n        layout=\"container\"\n        widthMax=\"600px\"\n        padding=\"10px\"\n        minHeight=\"402px\"\n        loading={loading}\n      >\n        <div style={{ minHeight: '400px', backgroundColor: '#f0f0f0', border: '1px solid black' }}>\n          <TextBox mobileSize={12} desktopSize={12}>\n            max-width: 600px\n          </TextBox>\n          <TextBox mobileSize={12} desktopSize={12}>\n            Padding: 10px; minHeight: 400px\n          </TextBox>\n        </div>\n      </Grid>\n    </div>\n  );\n};",
+          "template": [
+            "const GridContainerLoading = () => {\n  const loading = useBlink();\n\n  return (\n    <div style={{ width: '100vw', backgroundColor: '#f0f0f0' }}>\n      <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n        layout=\"container\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n        widthMax=\"600px\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n        padding=\"10px\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n        minHeight=\"402px\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "layout",
+                "widthMax",
+                "padding",
+                "minHeight",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        loading={loading}\n      >\n        <div style={{ minHeight: '400px', backgroundColor: '#f0f0f0', border: '1px solid black' }}>\n          <TextBox mobileSize={12} desktopSize={12}>\n            max-width: 600px\n          </TextBox>\n          <TextBox mobileSize={12} desktopSize={12}>\n            Padding: 10px; minHeight: 400px\n          </TextBox>\n        </div>\n      </Grid>\n    </div>\n  );\n};"
+          ]
+        },
+        "grid-grid--grid-flex": {
+          "id": "grid-grid--grid-flex",
+          "name": "Grid Flex",
+          "snippet": "const GridFlex = () => <div style={{ width: '600px', backgroundColor: '#f0f0f0' }}>\n  <Grid\n    layout=\"flex\"\n    justifyContent=\"space-between\"\n    alignItems=\"center\"\n    gap={{ col: '20px', row: '20px' }}\n    padding=\"10px\"\n  >\n    {['One', 'Two', 'Three'].map((label) => (\n      <div key={label} style={box}>\n        <TextBox mobileSize={14} desktopSize={14}>\n          {label}\n        </TextBox>\n      </div>\n    ))}\n  </Grid>\n</div>;",
+          "template": [
+            "const GridFlex = () => <div style={{ width: '600px', backgroundColor: '#f0f0f0' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"flex\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "justifyContent",
+              "text": "\n    justifyContent=\"space-between\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alignItems",
+              "text": "\n    alignItems=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '20px', row: '20px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding=\"10px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "justifyContent",
+                "alignItems",
+                "gap",
+                "padding",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    {['One', 'Two', 'Three'].map((label) => (\n      <div key={label} style={box}>\n        <TextBox mobileSize={14} desktopSize={14}>\n          {label}\n        </TextBox>\n      </div>\n    ))}\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-flex-loading": {
+          "id": "grid-grid--grid-flex-loading",
+          "name": "Grid Flex Loading",
+          "snippet": "const GridFlexLoading = () => {\n  const loading = useBlink();\n\n  return (\n    <div style={{ width: '600px', backgroundColor: '#f0f0f0' }}>\n      <Grid layout=\"flex\" padding=\"10px\" minHeight=\"150px\" loading={loading}>\n        <div style={box}>One</div>\n        <div style={box}>Two</div>\n      </Grid>\n    </div>\n  );\n};",
+          "template": [
+            "const GridFlexLoading = () => {\n  const loading = useBlink();\n\n  return (\n    <div style={{ width: '600px', backgroundColor: '#f0f0f0' }}>\n      <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"flex\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"10px\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"150px\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "layout",
+                "padding",
+                "minHeight",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " loading={loading}>\n        <div style={box}>One</div>\n        <div style={box}>Two</div>\n      </Grid>\n    </div>\n  );\n};"
+          ]
+        },
+        "grid-grid--grid-columns": {
+          "id": "grid-grid--grid-columns",
+          "name": "Grid Columns",
+          "snippet": "const GridColumns = () => <div style={{ width: '600px' }}>\n  <Grid\n    layout=\"columns\"\n    gap={{ col: '20px', row: '20px' }}\n    col={{\n      smallDesktop: 3,\n      desktop: 3,\n      mobile: 1,\n      tablet: 2,\n    }}\n  >\n    {Array.from({ length: 9 }, (_, i) => (\n      <div key={i}>\n        <TextBox mobileSize={16} desktopSize={16}>\n          {testText}\n        </TextBox>\n      </div>\n    ))}\n  </Grid>\n</div>;",
+          "template": [
+            "const GridColumns = () => <div style={{ width: '600px' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"columns\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '20px', row: '20px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n    col={{\n      smallDesktop: 3,\n      desktop: 3,\n      mobile: 1,\n      tablet: 2,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "gap",
+                "col",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    {Array.from({ length: 9 }, (_, i) => (\n      <div key={i}>\n        <TextBox mobileSize={16} desktopSize={16}>\n          {testText}\n        </TextBox>\n      </div>\n    ))}\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-columns-partial-breakpoints": {
+          "id": "grid-grid--grid-columns-partial-breakpoints",
+          "name": "Grid Columns Partial Breakpoints",
+          "snippet": "const GridColumnsPartialBreakpoints = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid\n    layout=\"columns\"\n    gap={{ col: '16px', row: '16px' }}\n    col={{ mobile: 1, desktop: 4 }}\n  >\n    {Array.from({ length: 8 }, (_, i) => (\n      <div key={i} style={box}>\n        <TextBox mobileSize={14} desktopSize={14}>\n          Item {i + 1}\n        </TextBox>\n      </div>\n    ))}\n  </Grid>\n</div>;",
+          "template": [
+            "const GridColumnsPartialBreakpoints = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"columns\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '16px', row: '16px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n    col={{ mobile: 1, desktop: 4 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "gap",
+                "col",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    {Array.from({ length: 8 }, (_, i) => (\n      <div key={i} style={box}>\n        <TextBox mobileSize={14} desktopSize={14}>\n          Item {i + 1}\n        </TextBox>\n      </div>\n    ))}\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-columns-loading": {
+          "id": "grid-grid--grid-columns-loading",
+          "name": "Grid Columns Loading",
+          "snippet": "const GridColumnsLoading = () => {\n  const loading = useBlink();\n\n  return (\n    <div style={{ width: '100vw' }}>\n      <Grid\n        layout=\"columns\"\n        gap={{ col: '20px', row: '20px' }}\n        col={{ mobile: 1, tablet: 2, smallDesktop: 3, desktop: 3 }}\n        minHeight=\"260px\"\n        widthMax=\"600px\"\n        loading={loading}\n      >\n        {Array.from({ length: 6 }, (_, i) => (\n          <div key={i} style={box}>\n            <TextBox mobileSize={14} desktopSize={14}>\n              Item {i + 1}\n            </TextBox>\n          </div>\n        ))}\n      </Grid>\n    </div>\n  );\n};",
+          "template": [
+            "const GridColumnsLoading = () => {\n  const loading = useBlink();\n\n  return (\n    <div style={{ width: '100vw' }}>\n      <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n        layout=\"columns\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n        gap={{ col: '20px', row: '20px' }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n        col={{ mobile: 1, tablet: 2, smallDesktop: 3, desktop: 3 }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n        minHeight=\"260px\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n        widthMax=\"600px\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "layout",
+                "gap",
+                "col",
+                "minHeight",
+                "widthMax",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        loading={loading}\n      >\n        {Array.from({ length: 6 }, (_, i) => (\n          <div key={i} style={box}>\n            <TextBox mobileSize={14} desktopSize={14}>\n              Item {i + 1}\n            </TextBox>\n          </div>\n        ))}\n      </Grid>\n    </div>\n  );\n};"
+          ]
+        },
+        "grid-grid--grid-columns-as-list": {
+          "id": "grid-grid--grid-columns-as-list",
+          "name": "Grid Columns As List",
+          "snippet": "const GridColumnsAsList = () => <div style={{ width: '600px' }}>\n  <Grid\n    layout=\"columns\"\n    as=\"ul\"\n    gap={{ col: '16px', row: '16px' }}\n    col={{ mobile: 1, tablet: 2, smallDesktop: 3, desktop: 3 }}\n    style={{ listStyle: 'none' }}\n    padding=\"0\"\n    margin=\"0\"\n  >\n    {Array.from({ length: 6 }, (_, i) => (\n      <li key={i} style={box}>\n        <TextBox mobileSize={14} desktopSize={14}>\n          List item {i + 1}\n        </TextBox>\n      </li>\n    ))}\n  </Grid>\n</div>;",
+          "template": [
+            "const GridColumnsAsList = () => <div style={{ width: '600px' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"columns\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": "\n    as=\"ul\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '16px', row: '16px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n    col={{ mobile: 1, tablet: 2, smallDesktop: 3, desktop: 3 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ listStyle: 'none' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding=\"0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "margin",
+              "text": "\n    margin=\"0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "as",
+                "gap",
+                "col",
+                "style",
+                "padding",
+                "margin",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    {Array.from({ length: 6 }, (_, i) => (\n      <li key={i} style={box}>\n        <TextBox mobileSize={14} desktopSize={14}>\n          List item {i + 1}\n        </TextBox>\n      </li>\n    ))}\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-split-fixed-and-fluid": {
+          "id": "grid-grid--grid-split-fixed-and-fluid",
+          "name": "Grid Split Fixed And Fluid",
+          "snippet": "const GridSplitFixedAndFluid = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid\n    layout=\"split\"\n    widthMax=\"100%\"\n    gap={{ col: '20px', row: '20px' }}\n    split={{\n      mobile: '1fr',\n      tablet: ['400px', '1fr'],\n    }}\n  >\n    <SplitChild label=\"400px (fixed)\" />\n    <SplitChild label=\"1fr (fluid)\" text={testText} />\n  </Grid>\n</div>;",
+          "template": [
+            "const GridSplitFixedAndFluid = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"split\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n    widthMax=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '20px', row: '20px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "split",
+              "text": "\n    split={{\n      mobile: '1fr',\n      tablet: ['400px', '1fr'],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "widthMax",
+                "gap",
+                "split",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <SplitChild label=\"400px (fixed)\" />\n    <SplitChild label=\"1fr (fluid)\" text={testText} />\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-split-different-width-per-breakpoint": {
+          "id": "grid-grid--grid-split-different-width-per-breakpoint",
+          "name": "Grid Split Different Width Per Breakpoint",
+          "snippet": "const GridSplitDifferentWidthPerBreakpoint = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid\n    layout=\"split\"\n    widthMax=\"100%\"\n    gap={{ col: '20px', row: '20px' }}\n    split={{\n      mobile: '1fr',\n      tablet: ['240px', '1fr'],\n      smallDesktop: ['320px', '1fr'],\n      desktop: ['minmax(0, 3fr)', 'minmax(0, 7fr)'],\n    }}\n  >\n    <SplitChild label=\"Left\" text={testText} />\n    <SplitChild label=\"Right\" text={testText} />\n  </Grid>\n</div>;",
+          "template": [
+            "const GridSplitDifferentWidthPerBreakpoint = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"split\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n    widthMax=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '20px', row: '20px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "split",
+              "text": "\n    split={{\n      mobile: '1fr',\n      tablet: ['240px', '1fr'],\n      smallDesktop: ['320px', '1fr'],\n      desktop: ['minmax(0, 3fr)', 'minmax(0, 7fr)'],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "widthMax",
+                "gap",
+                "split",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <SplitChild label=\"Left\" text={testText} />\n    <SplitChild label=\"Right\" text={testText} />\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-split-partial-breakpoints": {
+          "id": "grid-grid--grid-split-partial-breakpoints",
+          "name": "Grid Split Partial Breakpoints",
+          "snippet": "const GridSplitPartialBreakpoints = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid\n    layout=\"split\"\n    widthMax=\"100%\"\n    gap={{ col: '16px', row: '16px' }}\n    split={{ mobile: '1fr', smallDesktop: ['1fr', '2fr'] }}\n  >\n    <SplitChild label=\"1fr\" />\n    <SplitChild label=\"2fr\" />\n  </Grid>\n</div>;",
+          "template": [
+            "const GridSplitPartialBreakpoints = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"split\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n    widthMax=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '16px', row: '16px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "split",
+              "text": "\n    split={{ mobile: '1fr', smallDesktop: ['1fr', '2fr'] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "widthMax",
+                "gap",
+                "split",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <SplitChild label=\"1fr\" />\n    <SplitChild label=\"2fr\" />\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-split-align-start": {
+          "id": "grid-grid--grid-split-align-start",
+          "name": "Grid Split Align Start",
+          "snippet": "const GridSplitAlignStart = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid\n    layout=\"split\"\n    widthMax=\"100%\"\n    alignItems=\"start\"\n    gap={{ col: '20px', row: '20px' }}\n    split={{ mobile: '1fr', tablet: ['300px', '1fr'] }}\n  >\n    <SplitChild label=\"Short\" />\n    <SplitChild label=\"Long\" text={testText + ' ' + testText} />\n  </Grid>\n</div>;",
+          "template": [
+            "const GridSplitAlignStart = () => <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n  <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"split\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n    widthMax=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alignItems",
+              "text": "\n    alignItems=\"start\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n    gap={{ col: '20px', row: '20px' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "split",
+              "text": "\n    split={{ mobile: '1fr', tablet: ['300px', '1fr'] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "widthMax",
+                "alignItems",
+                "gap",
+                "split",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <SplitChild label=\"Short\" />\n    <SplitChild label=\"Long\" text={testText + ' ' + testText} />\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-split-loading": {
+          "id": "grid-grid--grid-split-loading",
+          "name": "Grid Split Loading",
+          "snippet": "const GridSplitLoading = () => {\n  const loading = useBlink();\n\n  return (\n    <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n      <Grid\n        layout=\"split\"\n        widthMax=\"100%\"\n        gap={{ col: '20px', row: '20px' }}\n        split={{ mobile: '1fr', tablet: ['300px', '1fr'] }}\n        minHeight=\"100px\"\n        loading={loading}\n      >\n        <SplitChild label=\"Left\" />\n        <SplitChild label=\"Right\" />\n      </Grid>\n    </div>\n  );\n};",
+          "template": [
+            "const GridSplitLoading = () => {\n  const loading = useBlink();\n\n  return (\n    <div style={{ padding: '16px', boxSizing: 'border-box' }}>\n      <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n        layout=\"split\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n        widthMax=\"100%\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n        gap={{ col: '20px', row: '20px' }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "split",
+              "text": "\n        split={{ mobile: '1fr', tablet: ['300px', '1fr'] }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n        minHeight=\"100px\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "layout",
+                "widthMax",
+                "gap",
+                "split",
+                "minHeight",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        loading={loading}\n      >\n        <SplitChild label=\"Left\" />\n        <SplitChild label=\"Right\" />\n      </Grid>\n    </div>\n  );\n};"
+          ]
+        },
+        "grid-grid--grid-container-with-columns": {
+          "id": "grid-grid--grid-container-with-columns",
+          "name": "Grid Container With Columns",
+          "snippet": "const GridContainerWithColumns = () => <div style={{ width: '100vw' }}>\n  <Grid layout=\"container\" widthMax={'400px'} padding=\"0 10px 0 10px\">\n    <Grid\n      layout=\"columns\"\n      gap={{ col: '20px', row: '20px' }}\n      col={{\n        smallDesktop: 2,\n        desktop: 2,\n        mobile: 1,\n        tablet: 2,\n      }}\n    >\n      {Array.from({ length: 9 }, (_, i) => (\n        <div key={i}>\n          <TextBox mobileSize={16} desktopSize={16}>\n            {testText}\n          </TextBox>\n        </div>\n      ))}\n    </Grid>\n  </Grid>\n</div>;",
+          "template": [
+            "const GridContainerWithColumns = () => <div style={{ width: '100vw' }}>\n  <Grid layout=\"container\" widthMax={'400px'} padding=\"0 10px 0 10px\">\n    <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n      layout=\"columns\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n      gap={{ col: '20px', row: '20px' }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "col",
+              "text": "\n      col={{\n        smallDesktop: 2,\n        desktop: 2,\n        mobile: 1,\n        tablet: 2,\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "gap",
+                "col",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n      {Array.from({ length: 9 }, (_, i) => (\n        <div key={i}>\n          <TextBox mobileSize={16} desktopSize={16}>\n            {testText}\n          </TextBox>\n        </div>\n      ))}\n    </Grid>\n  </Grid>\n</div>;"
+          ]
+        },
+        "grid-grid--grid-container-with-split": {
+          "id": "grid-grid--grid-container-with-split",
+          "name": "Grid Container With Split",
+          "snippet": "const GridContainerWithSplit = () => <div style={{ width: '100%' }}>\n  <Grid layout=\"container\" widthMax=\"900px\" padding=\"0 10px\">\n    <Grid\n      layout=\"split\"\n      widthMax=\"100%\"\n      gap={{ col: '20px', row: '20px' }}\n      split={{ mobile: '1fr', tablet: ['200px', '1fr'] }}\n    >\n      <SplitChild label=\"Sidebar (200px)\" />\n      <SplitChild label=\"Content (1fr)\" text={testText} />\n    </Grid>\n  </Grid>\n</div>;",
+          "template": [
+            "const GridContainerWithSplit = () => <div style={{ width: '100%' }}>\n  <Grid layout=\"container\" widthMax=\"900px\" padding=\"0 10px\">\n    <Grid",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n      layout=\"split\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMax",
+              "text": "\n      widthMax=\"100%\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": "\n      gap={{ col: '20px', row: '20px' }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "split",
+              "text": "\n      split={{ mobile: '1fr', tablet: ['200px', '1fr'] }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "widthMax",
+                "gap",
+                "split",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n      <SplitChild label=\"Sidebar (200px)\" />\n      <SplitChild label=\"Content (1fr)\" text={testText} />\n    </Grid>\n  </Grid>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

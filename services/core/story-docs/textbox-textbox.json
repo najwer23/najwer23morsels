@@ -1,0 +1,846 @@
+{
+  "components": {
+    "textbox-textbox": {
+      "id": "textbox-textbox",
+      "name": "TextBox",
+      "path": "./src/stories/TextBox/TextBox.stories.tsx",
+      "import": "import { TextBox } from 'najwer23morsels';",
+      "stories": {
+        "textbox-textbox--default": {
+          "id": "textbox-textbox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <TextBox color=\"grey\" mobileSize={20} desktopSize={20}>{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}</TextBox>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"grey\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "mobileSize",
+                "desktopSize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}"
+            },
+            "</TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--text-wrap-balance": {
+          "id": "textbox-textbox--text-wrap-balance",
+          "name": "Text Wrap Balance",
+          "snippet": "const TextWrapBalance = () => <div>\n  <TextBox\n    color=\"green\"\n    colorHover=\"orange\"\n    mobileSize={20}\n    desktopSize={20}\n    textWrap=\"balance\"\n  >\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}\n  </TextBox>\n</div>;",
+          "template": [
+            "const TextWrapBalance = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"green\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "colorHover",
+              "text": "\n    colorHover=\"orange\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": "\n    mobileSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": "\n    desktopSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "textWrap",
+              "text": "\n    textWrap=\"balance\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "colorHover",
+                "mobileSize",
+                "desktopSize",
+                "textWrap",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}",
+              "space": "\n    "
+            },
+            "\n  </TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--link": {
+          "id": "textbox-textbox--link",
+          "name": "Link",
+          "snippet": "const Link = () => <div>\n  <TextBox\n    color=\"green\"\n    colorHover=\"orange\"\n    mobileSize={20}\n    desktopSize={20}\n    tag=\"a\"\n    href=\"/ksdjdkdj\"\n  >\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}\n  </TextBox>\n</div>;",
+          "template": [
+            "const Link = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"green\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "colorHover",
+              "text": "\n    colorHover=\"orange\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": "\n    mobileSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": "\n    desktopSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tag",
+              "text": "\n    tag=\"a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/ksdjdkdj\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "colorHover",
+                "mobileSize",
+                "desktopSize",
+                "tag",
+                "href",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}",
+              "space": "\n    "
+            },
+            "\n  </TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--inline-link": {
+          "id": "textbox-textbox--inline-link",
+          "name": "Inline Link",
+          "snippet": "const InlineLink = () => <div>\n  <TextBox mobileSize={20} desktopSize={20} tag=\"span\">\n    {defaultText + ' '}\n  </TextBox>\n  <TextBox\n    color=\"green\"\n    colorHover=\"orange\"\n    mobileSize={20}\n    desktopSize={20}\n    tag=\"a\"\n    href=\"/ksdjdkdj\"\n  >\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}\n  </TextBox>\n  <TextBox mobileSize={20} desktopSize={20} tag=\"span\">\n    {' ' + defaultText}\n  </TextBox>\n</div>;",
+          "template": [
+            "const InlineLink = () => <div>\n  <TextBox mobileSize={20} desktopSize={20} tag=\"span\">\n    {defaultText + ' '}\n  </TextBox>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"green\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "colorHover",
+              "text": "\n    colorHover=\"orange\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": "\n    mobileSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": "\n    desktopSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tag",
+              "text": "\n    tag=\"a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/ksdjdkdj\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "colorHover",
+                "mobileSize",
+                "desktopSize",
+                "tag",
+                "href",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}",
+              "space": "\n    "
+            },
+            "\n  </TextBox>\n  <TextBox mobileSize={20} desktopSize={20} tag=\"span\">\n    {' ' + defaultText}\n  </TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--fluid-mobile-20-desktop-40": {
+          "id": "textbox-textbox--fluid-mobile-20-desktop-40",
+          "name": "Fluid Mobile 20 Desktop 40",
+          "snippet": "const FluidMobile20Desktop40 = () => <div>\n  <TextBox\n    color=\"red\"\n    colorHover=\"orange\"\n    mobileSize={20}\n    desktopSize={40}\n    href=\"/ksdjdkdj\"\n  >\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}\n  </TextBox>\n</div>;",
+          "template": [
+            "const FluidMobile20Desktop40 = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"red\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "colorHover",
+              "text": "\n    colorHover=\"orange\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": "\n    mobileSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": "\n    desktopSize={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/ksdjdkdj\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "colorHover",
+                "mobileSize",
+                "desktopSize",
+                "href",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}",
+              "space": "\n    "
+            },
+            "\n  </TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--fluid-mobile-40-desktop-20": {
+          "id": "textbox-textbox--fluid-mobile-40-desktop-20",
+          "name": "Fluid Mobile 40 Desktop 20",
+          "snippet": "const FluidMobile40Desktop20 = () => <div>\n  <TextBox\n    color=\"red\"\n    colorHover=\"orange\"\n    mobileSize={40}\n    desktopSize={20}\n    href=\"/ksdjdkdj\"\n  >\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}\n  </TextBox>\n</div>;",
+          "template": [
+            "const FluidMobile40Desktop20 = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"red\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "colorHover",
+              "text": "\n    colorHover=\"orange\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": "\n    mobileSize={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": "\n    desktopSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/ksdjdkdj\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "colorHover",
+                "mobileSize",
+                "desktopSize",
+                "href",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}",
+              "space": "\n    "
+            },
+            "\n  </TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--bold": {
+          "id": "textbox-textbox--bold",
+          "name": "Bold",
+          "snippet": "const Bold = () => <div>\n  <TextBox color=\"grey\" mobileSize={20} desktopSize={20} fontWeight={700}>{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}</TextBox>\n</div>;",
+          "template": [
+            "const Bold = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"grey\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontWeight",
+              "text": " fontWeight={700}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "mobileSize",
+                "desktopSize",
+                "fontWeight",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}"
+            },
+            "</TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--font-weight-hover": {
+          "id": "textbox-textbox--font-weight-hover",
+          "name": "Font Weight Hover",
+          "snippet": "const FontWeightHover = () => <div>\n  <TextBox\n    color=\"blue\"\n    colorHover=\"purple\"\n    mobileSize={20}\n    desktopSize={20}\n    tag=\"a\"\n    href=\"/ksdjdkdj\"\n    fontWeight={400}\n    fontWeightHover={700}\n  >\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}\n  </TextBox>\n</div>;",
+          "template": [
+            "const FontWeightHover = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"blue\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "colorHover",
+              "text": "\n    colorHover=\"purple\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": "\n    mobileSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": "\n    desktopSize={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tag",
+              "text": "\n    tag=\"a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/ksdjdkdj\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontWeight",
+              "text": "\n    fontWeight={400}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontWeightHover",
+              "text": "\n    fontWeightHover={700}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "colorHover",
+                "mobileSize",
+                "desktopSize",
+                "tag",
+                "href",
+                "fontWeight",
+                "fontWeightHover",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}",
+              "space": "\n    "
+            },
+            "\n  </TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--centered-text": {
+          "id": "textbox-textbox--centered-text",
+          "name": "Centered Text",
+          "snippet": "const CenteredText = () => <div style={{ width: 400 }}>\n  <TextBox color=\"grey\" mobileSize={20} desktopSize={20} textAlign=\"center\">{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}</TextBox>\n</div>;",
+          "template": [
+            "const CenteredText = () => <div style={{ width: 400 }}>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"grey\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "textAlign",
+              "text": " textAlign=\"center\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "mobileSize",
+                "desktopSize",
+                "textAlign",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}"
+            },
+            "</TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--right-aligned-text": {
+          "id": "textbox-textbox--right-aligned-text",
+          "name": "Right Aligned Text",
+          "snippet": "const RightAlignedText = () => <div style={{ width: 400 }}>\n  <TextBox color=\"grey\" mobileSize={20} desktopSize={20} textAlign=\"right\">{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}</TextBox>\n</div>;",
+          "template": [
+            "const RightAlignedText = () => <div style={{ width: 400 }}>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"grey\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "textAlign",
+              "text": " textAlign=\"right\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "mobileSize",
+                "desktopSize",
+                "textAlign",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}"
+            },
+            "</TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--loose-line-height": {
+          "id": "textbox-textbox--loose-line-height",
+          "name": "Loose Line Height",
+          "snippet": "const LooseLineHeight = () => <div style={{ width: 400 }}>\n  <TextBox color=\"grey\" mobileSize={20} desktopSize={20} lineHeight={2}>{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}</TextBox>\n</div>;",
+          "template": [
+            "const LooseLineHeight = () => <div style={{ width: 400 }}>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"grey\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "lineHeight",
+              "text": " lineHeight={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "mobileSize",
+                "desktopSize",
+                "lineHeight",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}"
+            },
+            "</TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--with-margin": {
+          "id": "textbox-textbox--with-margin",
+          "name": "With Margin",
+          "snippet": "const WithMargin = () => <div style={{ border: '1px dashed #ccc' }}>\n  <TextBox color=\"grey\" mobileSize={20} desktopSize={20} margin=\"40px 0\">{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}</TextBox>\n</div>;",
+          "template": [
+            "const WithMargin = () => <div style={{ border: '1px dashed #ccc' }}>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"grey\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={20}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "margin",
+              "text": " margin=\"40px 0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "mobileSize",
+                "desktopSize",
+                "margin",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "{`It's a dangerous business, Frodo, going out your door. You step onto the road, and if you don't keep your feet, there's no knowing where you might be swept off to.`}"
+            },
+            "</TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--as-heading": {
+          "id": "textbox-textbox--as-heading",
+          "name": "As Heading",
+          "snippet": "const AsHeading = () => <div>\n  <TextBox\n    color=\"black\"\n    mobileSize={28}\n    desktopSize={48}\n    tag=\"h1\"\n    fontWeight={800}\n    textWrap=\"balance\"\n  >\n    One does not simply walk into Mordor.\n  </TextBox>\n</div>;",
+          "template": [
+            "const AsHeading = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"black\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": "\n    mobileSize={28}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": "\n    desktopSize={48}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tag",
+              "text": "\n    tag=\"h1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontWeight",
+              "text": "\n    fontWeight={800}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "textWrap",
+              "text": "\n    textWrap=\"balance\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "mobileSize",
+                "desktopSize",
+                "tag",
+                "fontWeight",
+                "textWrap",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    One does not simply walk into Mordor.",
+              "space": "\n    "
+            },
+            "\n  </TextBox>\n</div>;"
+          ]
+        },
+        "textbox-textbox--short-label": {
+          "id": "textbox-textbox--short-label",
+          "name": "Short Label",
+          "snippet": "const ShortLabel = () => <div>\n  <TextBox color=\"grey\" mobileSize={14} desktopSize={14} fontWeight={600}>You shall not pass!</TextBox>\n</div>;",
+          "template": [
+            "const ShortLabel = () => <div>\n  <TextBox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"grey\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileSize",
+              "text": " mobileSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "desktopSize",
+              "text": " desktopSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontWeight",
+              "text": " fontWeight={600}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "mobileSize",
+                "desktopSize",
+                "fontWeight",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "You shall not pass!"
+            },
+            "</TextBox>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

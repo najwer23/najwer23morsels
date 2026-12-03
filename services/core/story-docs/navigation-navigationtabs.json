@@ -1,0 +1,1030 @@
+{
+  "components": {
+    "navigation-navigationtabs": {
+      "id": "navigation-navigationtabs",
+      "name": "NavigationTabs",
+      "path": "./src/stories/NavigationTabs/NavigationTabs.stories.tsx",
+      "import": "import { Grid, NavigationTabs, Typography } from 'najwer23morsels';",
+      "stories": {
+        "navigation-navigationtabs--default": {
+          "id": "navigation-navigationtabs--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--navigation-tabs-only-top": {
+          "id": "navigation-navigationtabs--navigation-tabs-only-top",
+          "name": "Navigation Tabs Only Top",
+          "snippet": "const NavigationTabsOnlyTop = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={undefined}\n    menuOnlyTop\n  />\n);",
+          "template": [
+            "const NavigationTabsOnlyTop = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuOnlyTop",
+              "text": "\n    menuOnlyTop",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs",
+                "menuOnlyTop"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks` could not be resolved statically."
+        },
+        "navigation-navigationtabs--without-mobile-menu": {
+          "id": "navigation-navigationtabs--without-mobile-menu",
+          "name": "Without Mobile Menu",
+          "snippet": "const WithoutMobileMenu = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={undefined}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const WithoutMobileMenu = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--many-top-links": {
+          "id": "navigation-navigationtabs--many-top-links",
+          "name": "Many Top Links",
+          "snippet": "const ManyTopLinks = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks items={['Pricing', 'Docs', 'Blog', 'Contact', 'Login']} />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const ManyTopLinks = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks items={['Pricing', 'Docs', 'Blog', 'Contact', 'Login']} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--long-labels": {
+          "id": "navigation-navigationtabs--long-labels",
+          "name": "Long Labels",
+          "snippet": "const LongLabels = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo label=\"A very long brand name that should not break the layout\" />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs items={['Extremely long tab label number one', 'Another extremely long tab label', 'Short']} />}\n  />\n);",
+          "template": [
+            "const LongLabels = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo label=\"A very long brand name that should not break the layout\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs items={['Extremely long tab label number one', 'Another extremely long tab label', 'Short']} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--custom-top-columns": {
+          "id": "navigation-navigationtabs--custom-top-columns",
+          "name": "Custom Top Columns",
+          "snippet": "const CustomTopColumns = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Grid\n      layout=\"flex\"\n      justifyContent=\"flex-start\"\n      alignItems=\"center\"\n      minHeight=\"100%\"\n      gap={{ col: '12px', row: '0' }}\n    >\n      <div style={{ width: 32, height: 32, borderRadius: 8, background: 'orangered' }} />\n      <Typography variant=\"body\" tag=\"span\" desktopSize={20} mobileSize={20} fontWeight={700}>\n        Gym\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid\n      layout=\"flex\"\n      justifyContent=\"flex-end\"\n      alignItems=\"center\"\n      minHeight=\"100%\"\n      gap={{ col: '16px', row: '0' }}\n    >\n      <Typography\n        variant=\"link\"\n        href=\"/login\"\n        desktopSize={18}\n        mobileSize={18}\n        fontWeight={500}\n        onClick={preventDefault}\n      >\n        Login\n      </Typography>\n      <button\n        type=\"button\"\n        style={{ padding: '8px 16px', borderRadius: 6, border: 0, background: 'orangered', color: 'white' }}\n      >\n        Sign up\n      </button>\n    </Grid>}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const CustomTopColumns = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid\n      layout=\"flex\"\n      justifyContent=\"flex-start\"\n      alignItems=\"center\"\n      minHeight=\"100%\"\n      gap={{ col: '12px', row: '0' }}\n    >\n      <div style={{ width: 32, height: 32, borderRadius: 8, background: 'orangered' }} />\n      <Typography variant=\"body\" tag=\"span\" desktopSize={20} mobileSize={20} fontWeight={700}>\n        Gym\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid\n      layout=\"flex\"\n      justifyContent=\"flex-end\"\n      alignItems=\"center\"\n      minHeight=\"100%\"\n      gap={{ col: '16px', row: '0' }}\n    >\n      <Typography\n        variant=\"link\"\n        href=\"/login\"\n        desktopSize={18}\n        mobileSize={18}\n        fontWeight={500}\n        onClick={preventDefault}\n      >\n        Login\n      </Typography>\n      <button\n        type=\"button\"\n        style={{ padding: '8px 16px', borderRadius: 6, border: 0, background: 'orangered', color: 'white' }}\n      >\n        Sign up\n      </button>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `preventDefault`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--narrow-containers": {
+          "id": "navigation-navigationtabs--narrow-containers",
+          "name": "Narrow Containers",
+          "snippet": "const NarrowContainers = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n    widthMainContainer=\"800px\"\n    widthInnerContainer=\"600px\"\n  />\n);",
+          "template": [
+            "const NarrowContainers = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMainContainer",
+              "text": "\n    widthMainContainer=\"800px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthInnerContainer",
+              "text": "\n    widthInnerContainer=\"600px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs",
+                "widthMainContainer",
+                "widthInnerContainer"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--full-width": {
+          "id": "navigation-navigationtabs--full-width",
+          "name": "Full Width",
+          "snippet": "const FullWidth = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n    widthMainContainer=\"100%\"\n    widthInnerContainer=\"100%\"\n  />\n);",
+          "template": [
+            "const FullWidth = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMainContainer",
+              "text": "\n    widthMainContainer=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthInnerContainer",
+              "text": "\n    widthInnerContainer=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs",
+                "widthMainContainer",
+                "widthInnerContainer"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--wide-containers": {
+          "id": "navigation-navigationtabs--wide-containers",
+          "name": "Wide Containers",
+          "snippet": "const WideContainers = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n    widthMainContainer=\"2000px\"\n    widthInnerContainer=\"1800px\"\n  />\n);",
+          "template": [
+            "const WideContainers = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthMainContainer",
+              "text": "\n    widthMainContainer=\"2000px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "widthInnerContainer",
+              "text": "\n    widthInnerContainer=\"1800px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs",
+                "widthMainContainer",
+                "widthInnerContainer"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--custom-class-and-style": {
+          "id": "navigation-navigationtabs--custom-class-and-style",
+          "name": "Custom Class And Style",
+          "snippet": "const CustomClassAndStyle = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n    className=\"custom-nav\"\n    style={{ background: '#fafafa', borderBottom: '1px solid #ddd' }}\n    data-testid=\"navigation-tabs\"\n  />\n);",
+          "template": [
+            "const CustomClassAndStyle = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"custom-nav\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ background: '#fafafa', borderBottom: '1px solid #ddd' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data-testid",
+              "text": "\n    data-testid=\"navigation-tabs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs",
+                "className",
+                "style",
+                "data-testid"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile": {
+          "id": "navigation-navigationtabs--mobile",
+          "name": "Mobile",
+          "snippet": "const Mobile = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const Mobile = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--tablet": {
+          "id": "navigation-navigationtabs--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const Tablet = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile-only-top": {
+          "id": "navigation-navigationtabs--mobile-only-top",
+          "name": "Mobile Only Top",
+          "snippet": "const MobileOnlyTop = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks />}\n    menuBottomTabs={undefined}\n    menuOnlyTop\n  />\n);",
+          "template": [
+            "const MobileOnlyTop = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuOnlyTop",
+              "text": "\n    menuOnlyTop",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs",
+                "menuOnlyTop"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile-without-menu": {
+          "id": "navigation-navigationtabs--mobile-without-menu",
+          "name": "Mobile Without Menu",
+          "snippet": "const MobileWithoutMenu = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={undefined}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const MobileWithoutMenu = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile-long-menu": {
+          "id": "navigation-navigationtabs--mobile-long-menu",
+          "name": "Mobile Long Menu",
+          "snippet": "const MobileLongMenu = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileLinks items={Array.from({ length: 30 }, (_, i) => `Section ${i + 1}`)} />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const MobileLongMenu = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileLinks items={Array.from({ length: 30 }, (_, i) => `Section ${i + 1}`)} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileLinks`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile-with-sections": {
+          "id": "navigation-navigationtabs--mobile-with-sections",
+          "name": "Mobile With Sections",
+          "snippet": "const MobileWithSections = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileSections />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const MobileWithSections = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileSections />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileSections`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile-sections-centered": {
+          "id": "navigation-navigationtabs--mobile-sections-centered",
+          "name": "Mobile Sections Centered",
+          "snippet": "const MobileSectionsCentered = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileSections />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const MobileSectionsCentered = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileSections />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileSections`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile-sections-left-aligned": {
+          "id": "navigation-navigationtabs--mobile-sections-left-aligned",
+          "name": "Mobile Sections Left Aligned",
+          "snippet": "const MobileSectionsLeftAligned = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileSections margin={0} />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const MobileSectionsLeftAligned = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileSections margin={0} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileSections`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile-sections-with-extras": {
+          "id": "navigation-navigationtabs--mobile-sections-with-extras",
+          "name": "Mobile Sections With Extras",
+          "snippet": "const MobileSectionsWithExtras = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<Grid layout=\"container\">\n      <Grid layout=\"container\" margin=\"0 0 24px 0\">\n        <Grid layout=\"container\" margin=\"0 0 8px 0\">\n          <Typography variant=\"body\" tag=\"p\" desktopSize={20} mobileSize={20} fontWeight={600} color=\"grey\">\n            Account\n          </Typography>\n        </Grid>\n        <Typography\n          variant=\"link\"\n          href=\"/auth/login\"\n          desktopSize={28}\n          mobileSize={28}\n          fontWeight={400}\n          onClick={preventDefault}\n        >\n          Login\n        </Typography>\n      </Grid>\n\n      <MobileSections />\n\n      <Typography variant=\"caption\" tag=\"p\" desktopSize={14} mobileSize={14} color=\"grey\">\n        © Gym\n      </Typography>\n    </Grid>}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const MobileSectionsWithExtras = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<Grid layout=\"container\">\n      <Grid layout=\"container\" margin=\"0 0 24px 0\">\n        <Grid layout=\"container\" margin=\"0 0 8px 0\">\n          <Typography variant=\"body\" tag=\"p\" desktopSize={20} mobileSize={20} fontWeight={600} color=\"grey\">\n            Account\n          </Typography>\n        </Grid>\n        <Typography\n          variant=\"link\"\n          href=\"/auth/login\"\n          desktopSize={28}\n          mobileSize={28}\n          fontWeight={400}\n          onClick={preventDefault}\n        >\n          Login\n        </Typography>\n      </Grid>\n\n      <MobileSections />\n\n      <Typography variant=\"caption\" tag=\"p\" desktopSize={14} mobileSize={14} color=\"grey\">\n        © Gym\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `preventDefault`, `MobileSections`, `BottomTabs` could not be resolved statically."
+        },
+        "navigation-navigationtabs--mobile-many-sections": {
+          "id": "navigation-navigationtabs--mobile-many-sections",
+          "name": "Mobile Many Sections",
+          "snippet": "const MobileManySections = () => (\n  <NavigationTabs\n    menuTopLeftColumn={<Logo />}\n    menuTopRightColumn={<TopRightLinks />}\n    menuMobile={<MobileSections\n      sections={Array.from({ length: 6 }, (_, s) => ({\n        title: `Section ${s + 1}`,\n        links: Array.from({ length: 5 }, (_, l) => ({\n          to: `/section-${s + 1}/link-${l + 1}`,\n          label: `Link ${s + 1}.${l + 1}`,\n        })),\n      }))}\n    />}\n    menuBottomTabs={<BottomTabs />}\n  />\n);",
+          "template": [
+            "const MobileManySections = () => (\n  <NavigationTabs",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Logo />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<TopRightLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<MobileSections\n      sections={Array.from({ length: 6 }, (_, s) => ({\n        title: `Section ${s + 1}`,\n        links: Array.from({ length: 5 }, (_, l) => ({\n          to: `/section-${s + 1}/link-${l + 1}`,\n          label: `Link ${s + 1}.${l + 1}`,\n        })),\n      }))}\n    />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuBottomTabs",
+              "text": "\n    menuBottomTabs={<BottomTabs />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "menuBottomTabs"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `Logo`, `TopRightLinks`, `MobileSections`, `BottomTabs` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

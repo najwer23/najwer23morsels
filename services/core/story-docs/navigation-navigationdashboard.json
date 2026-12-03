@@ -1,0 +1,553 @@
+{
+  "components": {
+    "navigation-navigationdashboard": {
+      "id": "navigation-navigationdashboard",
+      "name": "NavigationDashboard",
+      "path": "./src/stories/NavigationDashboard/NavigationDashboard.stories.tsx",
+      "import": "import { Grid, NavigationDashboard, Typography } from 'najwer23morsels';",
+      "stories": {
+        "navigation-navigationdashboard--default": {
+          "id": "navigation-navigationdashboard--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent />}\n    aside={<NavigationLinks />}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--custom-content": {
+          "id": "navigation-navigationdashboard--custom-content",
+          "name": "Custom Content",
+          "snippet": "const CustomContent = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent title=\"Analytics\" />}\n    aside={<div>\n      <Typography variant=\"heading\" tag=\"h3\" desktopSize={20} mobileSize={20}>\n        Workspace\n      </Typography>\n      <NavigationLinks />\n      <hr style={{ margin: '24px 0' }} />\n      <Typography variant=\"caption\" tag=\"p\" desktopSize={13} mobileSize={13} color=\"#666\">\n        Workspace: Production\n      </Typography>\n    </div>}\n  />\n);",
+          "template": [
+            "const CustomContent = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent title=\"Analytics\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<div>\n      <Typography variant=\"heading\" tag=\"h3\" desktopSize={20} mobileSize={20}>\n        Workspace\n      </Typography>\n      <NavigationLinks />\n      <hr style={{ margin: '24px 0' }} />\n      <Typography variant=\"caption\" tag=\"p\" desktopSize={13} mobileSize={13} color=\"#666\">\n        Workspace: Production\n      </Typography>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--minimal-sidebar": {
+          "id": "navigation-navigationdashboard--minimal-sidebar",
+          "name": "Minimal Sidebar",
+          "snippet": "const MinimalSidebar = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent title=\"Minimal sidebar content\" cards={2} minHeight={300} />}\n    aside={<div>\n      <Typography variant=\"heading\" tag=\"h3\" desktopSize={20} mobileSize={20}>\n        Menu\n      </Typography>\n      <Typography variant=\"body\" tag=\"p\" desktopSize={16} mobileSize={16}>\n        Small sidebar content.\n      </Typography>\n    </div>}\n  />\n);",
+          "template": [
+            "const MinimalSidebar = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent title=\"Minimal sidebar content\" cards={2} minHeight={300} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<div>\n      <Typography variant=\"heading\" tag=\"h3\" desktopSize={20} mobileSize={20}>\n        Menu\n      </Typography>\n      <Typography variant=\"body\" tag=\"p\" desktopSize={16} mobileSize={16}>\n        Small sidebar content.\n      </Typography>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--empty-sidebar": {
+          "id": "navigation-navigationdashboard--empty-sidebar",
+          "name": "Empty Sidebar",
+          "snippet": "const EmptySidebar = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent title=\"Empty sidebar\" />}\n    aside={null}\n  />\n);",
+          "template": [
+            "const EmptySidebar = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent title=\"Empty sidebar\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--long-sidebar": {
+          "id": "navigation-navigationdashboard--long-sidebar",
+          "name": "Long Sidebar",
+          "snippet": "const LongSidebar = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent title=\"Scrollable sidebar\" />}\n    aside={<div>\n      <Typography variant=\"heading\" tag=\"h3\" desktopSize={20} mobileSize={20}>\n        Navigation\n      </Typography>\n      <NavigationLinks items={Array.from({ length: 40 }, (_, i) => `Section ${i + 1}`)} />\n    </div>}\n  />\n);",
+          "template": [
+            "const LongSidebar = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent title=\"Scrollable sidebar\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<div>\n      <Typography variant=\"heading\" tag=\"h3\" desktopSize={20} mobileSize={20}>\n        Navigation\n      </Typography>\n      <NavigationLinks items={Array.from({ length: 40 }, (_, i) => `Section ${i + 1}`)} />\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--long-page": {
+          "id": "navigation-navigationdashboard--long-page",
+          "name": "Long Page",
+          "snippet": "const LongPage = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent title=\"Long page\" cards={80} minHeight={3000} />}\n    aside={<NavigationLinks />}\n  />\n);",
+          "template": [
+            "const LongPage = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent title=\"Long page\" cards={80} minHeight={3000} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--long-sidebar-and-long-page": {
+          "id": "navigation-navigationdashboard--long-sidebar-and-long-page",
+          "name": "Long Sidebar And Long Page",
+          "snippet": "const LongSidebarAndLongPage = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent title=\"Both scroll\" cards={80} minHeight={3000} />}\n    aside={<NavigationLinks items={Array.from({ length: 40 }, (_, i) => `Section ${i + 1}`)} />}\n  />\n);",
+          "template": [
+            "const LongSidebarAndLongPage = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent title=\"Both scroll\" cards={80} minHeight={3000} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<NavigationLinks items={Array.from({ length: 40 }, (_, i) => `Section ${i + 1}`)} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--mobile": {
+          "id": "navigation-navigationdashboard--mobile",
+          "name": "Mobile",
+          "snippet": "const Mobile = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent />}\n    aside={<NavigationLinks />}\n  />\n);",
+          "template": [
+            "const Mobile = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--tablet": {
+          "id": "navigation-navigationdashboard--tablet",
+          "name": "Tablet",
+          "snippet": "const Tablet = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent />}\n    aside={<NavigationLinks />}\n  />\n);",
+          "template": [
+            "const Tablet = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        },
+        "navigation-navigationdashboard--mobile-long-page": {
+          "id": "navigation-navigationdashboard--mobile-long-page",
+          "name": "Mobile Long Page",
+          "snippet": "const MobileLongPage = () => (\n  <NavigationDashboard\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}\n    menuMobile={<NavigationLinks />}\n    outlet={<MainContent title=\"Mobile long page\" cards={60} minHeight={3000} />}\n    aside={<NavigationLinks />}\n  />\n);",
+          "template": [
+            "const MobileLongPage = () => (\n  <NavigationDashboard",
+            {
+              "kind": "attr",
+              "arg": "menuTopLeftColumn",
+              "text": "\n    menuTopLeftColumn={<Grid layout=\"flex\" justifyContent=\"flex-start\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={20}\n        mobileSize={20}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        Link\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuTopRightColumn",
+              "text": "\n    menuTopRightColumn={<Grid layout=\"flex\" justifyContent=\"flex-end\" alignItems=\"center\" minHeight=\"100%\">\n      <Typography\n        variant=\"link\"\n        href=\"https://najwer23.github.io/hol/\"\n        desktopSize={16}\n        mobileSize={16}\n        fontWeight={500}\n        rel=\"noreferrer\"\n        target=\"_blank\"\n      >\n        hola\n      </Typography>\n    </Grid>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuMobile",
+              "text": "\n    menuMobile={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlet",
+              "text": "\n    outlet={<MainContent title=\"Mobile long page\" cards={60} minHeight={3000} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aside",
+              "text": "\n    aside={<NavigationLinks />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "menuTopLeftColumn",
+                "menuTopRightColumn",
+                "menuMobile",
+                "outlet",
+                "aside"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NavigationLinks`, `MainContent` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

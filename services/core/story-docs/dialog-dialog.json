@@ -1,0 +1,93 @@
+{
+  "components": {
+    "dialog-dialog": {
+      "id": "dialog-dialog",
+      "name": "Dialog",
+      "path": "./src/stories/Dialog/Dialog.stories.tsx",
+      "import": "import { Form as BalanceForm, Button, Dialog, Grid, Input, TextBox, Typography } from 'najwer23morsels';",
+      "stories": {
+        "dialog-dialog--default": {
+          "id": "dialog-dialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <DialogDemo triggerLabel=\"Open dialog\" title=\"About this app\" widthMax=\"600px\">\n    {() => <Body>{LOREM}</Body>}\n  </DialogDemo>\n);",
+          "template": [
+            "const Default = () => (\n  <DialogDemo triggerLabel=\"Open dialog\" title=\"About this app\" widthMax=\"600px\">\n    {() => <Body>{LOREM}</Body>}\n  </DialogDemo>\n);"
+          ]
+        },
+        "dialog-dialog--confirm-delete": {
+          "id": "dialog-dialog--confirm-delete",
+          "name": "Confirm Delete",
+          "snippet": "const ConfirmDelete = () => (\n  <DialogDemo triggerLabel=\"Delete account\" triggerVariant=\"danger\" title=\"Delete account?\" widthMax=\"420px\">\n    {(close) => (\n      <>\n        <Body>This will permanently remove your account and all its data. This action cannot be undone.</Body>\n        <Actions>\n          <ActionButton variant=\"secondary\" label=\"Cancel\" onClick={close} />\n          <ActionButton\n            variant=\"danger\"\n            label=\"Delete\"\n            onClick={() => {\n              action('delete')();\n              close();\n            }}\n          />\n        </Actions>\n      </>\n    )}\n  </DialogDemo>\n);",
+          "template": [
+            "const ConfirmDelete = () => (\n  <DialogDemo triggerLabel=\"Delete account\" triggerVariant=\"danger\" title=\"Delete account?\" widthMax=\"420px\">\n    {(close) => (\n      <>\n        <Body>This will permanently remove your account and all its data. This action cannot be undone.</Body>\n        <Actions>\n          <ActionButton variant=\"secondary\" label=\"Cancel\" onClick={close} />\n          <ActionButton\n            variant=\"danger\"\n            label=\"Delete\"\n            onClick={() => {\n              action('delete')();\n              close();\n            }}\n          />\n        </Actions>\n      </>\n    )}\n  </DialogDemo>\n);"
+          ]
+        },
+        "dialog-dialog--success": {
+          "id": "dialog-dialog--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <DialogDemo triggerLabel=\"Show success\" triggerVariant=\"success\" title=\"Payment received\" widthMax=\"380px\">\n    {(close) => (\n      <>\n        <Body>Thank you. A receipt has been sent to your email address.</Body>\n        <Actions>\n          <ActionButton variant=\"success\" label=\"Done\" onClick={close} />\n        </Actions>\n      </>\n    )}\n  </DialogDemo>\n);",
+          "template": [
+            "const Success = () => (\n  <DialogDemo triggerLabel=\"Show success\" triggerVariant=\"success\" title=\"Payment received\" widthMax=\"380px\">\n    {(close) => (\n      <>\n        <Body>Thank you. A receipt has been sent to your email address.</Body>\n        <Actions>\n          <ActionButton variant=\"success\" label=\"Done\" onClick={close} />\n        </Actions>\n      </>\n    )}\n  </DialogDemo>\n);"
+          ]
+        },
+        "dialog-dialog--form-dialog": {
+          "id": "dialog-dialog--form-dialog",
+          "name": "Form Dialog",
+          "snippet": "const FormDialog = () => {\n  const Form: React.FC<{ close: () => void }> = ({ close }) => {\n    const [name, setName] = useState('');\n    const [email, setEmail] = useState('');\n\n    return (\n      <form\n        onSubmit={(e) => {\n          e.preventDefault();\n          action('submit')({ name, email });\n          close();\n        }}\n      >\n        <Input\n          label=\"Name\"\n          name=\"dialogInviteName\"\n          placeholder=\"Jane Doe\"\n          value={name}\n          onChange={(e) => setName(e.currentTarget.value)}\n          validatorOptions={[{ type: 'empty' }]}\n        />\n        <Input\n          label=\"Email\"\n          name=\"dialogInviteEmail\"\n          type=\"email\"\n          placeholder=\"jane@example.com\"\n          value={email}\n          onChange={(e) => setEmail(e.currentTarget.value)}\n        />\n        <Actions>\n          <ActionButton variant=\"secondary\" label=\"Cancel\" onClick={close} />\n          <ActionButton variant=\"primary\" type=\"submit\" label=\"Send invite\" disabled={!name.trim()} />\n        </Actions>\n      </form>\n    );\n  };\n\n  return (\n    <DialogDemo triggerLabel=\"Invite\" title=\"Invite a teammate\" widthMax=\"460px\">\n      {(close) => <Form close={close} />}\n    </DialogDemo>\n  );\n};",
+          "template": [
+            "const FormDialog = () => {\n  const Form: React.FC<{ close: () => void }> = ({ close }) => {\n    const [name, setName] = useState('');\n    const [email, setEmail] = useState('');\n\n    return (\n      <form\n        onSubmit={(e) => {\n          e.preventDefault();\n          action('submit')({ name, email });\n          close();\n        }}\n      >\n        <Input\n          label=\"Name\"\n          name=\"dialogInviteName\"\n          placeholder=\"Jane Doe\"\n          value={name}\n          onChange={(e) => setName(e.currentTarget.value)}\n          validatorOptions={[{ type: 'empty' }]}\n        />\n        <Input\n          label=\"Email\"\n          name=\"dialogInviteEmail\"\n          type=\"email\"\n          placeholder=\"jane@example.com\"\n          value={email}\n          onChange={(e) => setEmail(e.currentTarget.value)}\n        />\n        <Actions>\n          <ActionButton variant=\"secondary\" label=\"Cancel\" onClick={close} />\n          <ActionButton variant=\"primary\" type=\"submit\" label=\"Send invite\" disabled={!name.trim()} />\n        </Actions>\n      </form>\n    );\n  };\n\n  return (\n    <DialogDemo triggerLabel=\"Invite\" title=\"Invite a teammate\" widthMax=\"460px\">\n      {(close) => <Form close={close} />}\n    </DialogDemo>\n  );\n};"
+          ]
+        },
+        "dialog-dialog--saving-with-loader": {
+          "id": "dialog-dialog--saving-with-loader",
+          "name": "Saving With Loader",
+          "snippet": "const SavingWithLoader = () => {\n  const Saving: React.FC<{ close: () => void }> = ({ close }) => {\n    const [saving, setSaving] = useState(false);\n    const timer = useRef<ReturnType<typeof setTimeout> | null>(null);\n\n    useEffect(\n      () => () => {\n        if (timer.current) clearTimeout(timer.current);\n      },\n      [],\n    );\n\n    return (\n      <>\n        <Body>Save your changes before leaving this page.</Body>\n        <Actions>\n          <ActionButton variant=\"secondary\" label=\"Discard\" onClick={close} disabled={saving} />\n          <ActionButton\n            variant=\"primary\"\n            label=\"Save changes\"\n            loading={saving}\n            onClick={() => {\n              setSaving(true);\n              timer.current = setTimeout(close, 2000);\n            }}\n          />\n        </Actions>\n      </>\n    );\n  };\n\n  return (\n    <DialogDemo triggerLabel=\"Leave page\" title=\"Unsaved changes\" widthMax=\"420px\">\n      {(close) => <Saving close={close} />}\n    </DialogDemo>\n  );\n};",
+          "template": [
+            "const SavingWithLoader = () => {\n  const Saving: React.FC<{ close: () => void }> = ({ close }) => {\n    const [saving, setSaving] = useState(false);\n    const timer = useRef<ReturnType<typeof setTimeout> | null>(null);\n\n    useEffect(\n      () => () => {\n        if (timer.current) clearTimeout(timer.current);\n      },\n      [],\n    );\n\n    return (\n      <>\n        <Body>Save your changes before leaving this page.</Body>\n        <Actions>\n          <ActionButton variant=\"secondary\" label=\"Discard\" onClick={close} disabled={saving} />\n          <ActionButton\n            variant=\"primary\"\n            label=\"Save changes\"\n            loading={saving}\n            onClick={() => {\n              setSaving(true);\n              timer.current = setTimeout(close, 2000);\n            }}\n          />\n        </Actions>\n      </>\n    );\n  };\n\n  return (\n    <DialogDemo triggerLabel=\"Leave page\" title=\"Unsaved changes\" widthMax=\"420px\">\n      {(close) => <Saving close={close} />}\n    </DialogDemo>\n  );\n};"
+          ]
+        },
+        "dialog-dialog--share-link": {
+          "id": "dialog-dialog--share-link",
+          "name": "Share Link",
+          "snippet": "const ShareLink = () => (\n  <DialogDemo triggerLabel=\"Share\" triggerVariant=\"menu\" title=\"Share this page\" widthMax=\"480px\">\n    {() => (\n      <>\n        <Body>Anyone with the link can view it.</Body>\n        <div\n          style={{\n            display: 'flex',\n            alignItems: 'center',\n            justifyContent: 'space-between',\n            gap: '12px',\n            padding: '8px 8px 8px 12px',\n            border: '1px solid #ccc',\n            borderRadius: '12px',\n          }}\n        >\n          <code style={{ fontSize: 13, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>\n            https://example.com/share/abc123\n          </code>\n          <Button variant=\"copy\" textToCopy=\"https://example.com/share/abc123\" height=\"32px\" padding=\"0 12px\">\n            <TextBox mobileSize={14} desktopSize={14} fontWeight={600} color=\"inherit\">\n              Copy\n            </TextBox>\n          </Button>\n        </div>\n      </>\n    )}\n  </DialogDemo>\n);",
+          "template": [
+            "const ShareLink = () => (\n  <DialogDemo triggerLabel=\"Share\" triggerVariant=\"menu\" title=\"Share this page\" widthMax=\"480px\">\n    {() => (\n      <>\n        <Body>Anyone with the link can view it.</Body>\n        <div\n          style={{\n            display: 'flex',\n            alignItems: 'center',\n            justifyContent: 'space-between',\n            gap: '12px',\n            padding: '8px 8px 8px 12px',\n            border: '1px solid #ccc',\n            borderRadius: '12px',\n          }}\n        >\n          <code style={{ fontSize: 13, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>\n            https://example.com/share/abc123\n          </code>\n          <Button variant=\"copy\" textToCopy=\"https://example.com/share/abc123\" height=\"32px\" padding=\"0 12px\">\n            <TextBox mobileSize={14} desktopSize={14} fontWeight={600} color=\"inherit\">\n              Copy\n            </TextBox>\n          </Button>\n        </div>\n      </>\n    )}\n  </DialogDemo>\n);"
+          ]
+        },
+        "dialog-dialog--long-scrollable-content": {
+          "id": "dialog-dialog--long-scrollable-content",
+          "name": "Long Scrollable Content",
+          "snippet": "const LongScrollableContent = () => (\n  <DialogDemo triggerLabel=\"Terms of service\" title=\"Terms of service\" widthMax=\"600px\">\n    {() => (\n      <>\n        {Array.from({ length: 12 }, (_, i) => (\n          <Body key={i}>{LOREM}</Body>\n        ))}\n      </>\n    )}\n  </DialogDemo>\n);",
+          "template": [
+            "const LongScrollableContent = () => (\n  <DialogDemo triggerLabel=\"Terms of service\" title=\"Terms of service\" widthMax=\"600px\">\n    {() => (\n      <>\n        {Array.from({ length: 12 }, (_, i) => (\n          <Body key={i}>{LOREM}</Body>\n        ))}\n      </>\n    )}\n  </DialogDemo>\n);"
+          ]
+        },
+        "dialog-dialog--narrow": {
+          "id": "dialog-dialog--narrow",
+          "name": "Narrow",
+          "snippet": "const Narrow = () => (\n  <DialogDemo triggerLabel=\"Narrow (320px)\" title=\"Heads up\" widthMax=\"320px\">\n    {(close) => (\n      <>\n        <Body>A narrow dialog for short messages.</Body>\n        <Actions>\n          <ActionButton variant=\"primary\" label=\"OK\" onClick={close} />\n        </Actions>\n      </>\n    )}\n  </DialogDemo>\n);",
+          "template": [
+            "const Narrow = () => (\n  <DialogDemo triggerLabel=\"Narrow (320px)\" title=\"Heads up\" widthMax=\"320px\">\n    {(close) => (\n      <>\n        <Body>A narrow dialog for short messages.</Body>\n        <Actions>\n          <ActionButton variant=\"primary\" label=\"OK\" onClick={close} />\n        </Actions>\n      </>\n    )}\n  </DialogDemo>\n);"
+          ]
+        },
+        "dialog-dialog--wide": {
+          "id": "dialog-dialog--wide",
+          "name": "Wide",
+          "snippet": "const Wide = () => (\n  <DialogDemo triggerLabel=\"Wide (900px)\" title=\"Release notes\" widthMax=\"900px\">\n    {() => (\n      <>\n        <Body>{LOREM}</Body>\n        <Body>{LOREM}</Body>\n      </>\n    )}\n  </DialogDemo>\n);",
+          "template": [
+            "const Wide = () => (\n  <DialogDemo triggerLabel=\"Wide (900px)\" title=\"Release notes\" widthMax=\"900px\">\n    {() => (\n      <>\n        <Body>{LOREM}</Body>\n        <Body>{LOREM}</Body>\n      </>\n    )}\n  </DialogDemo>\n);"
+          ]
+        },
+        "dialog-dialog--balance-add-form": {
+          "id": "dialog-dialog--balance-add-form",
+          "name": "Balance Add Form",
+          "snippet": "const BalanceAddForm = () => <BalanceAddDemo />;",
+          "template": [
+            "const BalanceAddForm = () => <BalanceAddDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

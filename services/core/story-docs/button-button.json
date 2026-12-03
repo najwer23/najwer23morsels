@@ -1,0 +1,332 @@
+{
+  "components": {
+    "button-button": {
+      "id": "button-button",
+      "name": "StoryButton",
+      "path": "./src/stories/Button/Button.stories.tsx",
+      "import": "import { TextBox } from 'najwer23morsels';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "button-button--default": {
+          "id": "button-button--default",
+          "name": "Default",
+          "snippet": "const Default = (args) => renderButton(args, 'Button');",
+          "template": [
+            "const Default = (args) => renderButton(args, 'Button');"
+          ]
+        },
+        "button-button--primary": {
+          "id": "button-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = (args) => renderButton(args, 'Save changes');",
+          "template": [
+            "const Primary = (args) => renderButton(args, 'Save changes');"
+          ]
+        },
+        "button-button--secondary": {
+          "id": "button-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = (args) => renderButton(args, 'Close');",
+          "template": [
+            "const Secondary = (args) => renderButton(args, 'Close');"
+          ]
+        },
+        "button-button--danger": {
+          "id": "button-button--danger",
+          "name": "Danger",
+          "snippet": "const Danger = (args) => renderButton(args, 'Delete');",
+          "template": [
+            "const Danger = (args) => renderButton(args, 'Delete');"
+          ]
+        },
+        "button-button--success": {
+          "id": "button-button--success",
+          "name": "Success",
+          "snippet": "const Success = (args) => renderButton(args, 'Sign up');",
+          "template": [
+            "const Success = (args) => renderButton(args, 'Sign up');"
+          ]
+        },
+        "button-button--menu": {
+          "id": "button-button--menu",
+          "name": "Menu",
+          "snippet": "const Menu = (args) => renderButton(args, 'Menu');",
+          "template": [
+            "const Menu = (args) => renderButton(args, 'Menu');"
+          ]
+        },
+        "button-button--disabled": {
+          "id": "button-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = (args) => renderButton(args, 'Disabled');",
+          "template": [
+            "const Disabled = (args) => renderButton(args, 'Disabled');"
+          ]
+        },
+        "button-button--disabled-prop": {
+          "id": "button-button--disabled-prop",
+          "name": "Disabled Prop",
+          "snippet": "const DisabledProp = (args) => renderButton(args, 'Disabled via prop');",
+          "template": [
+            "const DisabledProp = (args) => renderButton(args, 'Disabled via prop');"
+          ]
+        },
+        "button-button--button-loading": {
+          "id": "button-button--button-loading",
+          "name": "Button Loading",
+          "snippet": "const ButtonLoading = () => {\n  const [loading, setLoading] = useState(true);\n\n  useEffect(() => {\n    const interval = setInterval(() => {\n      setLoading((prev) => !prev);\n    }, 3000);\n\n    return () => clearInterval(interval);\n  }, []);\n\n  return (\n    <StoryButton\n      type=\"button\"\n      variant=\"primary\"\n      height=\"42px\"\n      padding=\"0 10px\"\n      onClick={action('button-click')}\n      loaderMobileSize={14}\n      loaderDesktopSize={14}\n      loading={loading}\n    >\n      <TextBox mobileSize={14} desktopSize={14} color=\"inherit\">\n        Save changes\n      </TextBox>\n    </StoryButton>\n  );\n};",
+          "template": [
+            "const ButtonLoading = () => {\n  const [loading, setLoading] = useState(true);\n\n  useEffect(() => {\n    const interval = setInterval(() => {\n      setLoading((prev) => !prev);\n    }, 3000);\n\n    return () => clearInterval(interval);\n  }, []);\n\n  return (\n    <StoryButton",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n      type=\"button\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n      variant=\"primary\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n      height=\"42px\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n      padding=\"0 10px\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n      onClick={action('button-click')}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loaderMobileSize",
+              "text": "\n      loaderMobileSize={14}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loaderDesktopSize",
+              "text": "\n      loaderDesktopSize={14}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "type",
+                "variant",
+                "height",
+                "padding",
+                "onClick",
+                "loaderMobileSize",
+                "loaderDesktopSize",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      loading={loading}\n    >\n      <TextBox mobileSize={14} desktopSize={14} color=\"inherit\">\n        Save changes\n      </TextBox>\n    </StoryButton>\n  );\n};"
+          ]
+        },
+        "button-button--small": {
+          "id": "button-button--small",
+          "name": "Small",
+          "snippet": "const Small = (args) => renderButton(args, 'Small');",
+          "template": [
+            "const Small = (args) => renderButton(args, 'Small');"
+          ]
+        },
+        "button-button--large": {
+          "id": "button-button--large",
+          "name": "Large",
+          "snippet": "const Large = (args) => renderButton(args, 'Large button');",
+          "template": [
+            "const Large = (args) => renderButton(args, 'Large button');"
+          ]
+        },
+        "button-button--full-width": {
+          "id": "button-button--full-width",
+          "name": "Full Width",
+          "snippet": "const FullWidth = (args) => renderButton(args, 'Full width');",
+          "template": [
+            "const FullWidth = (args) => renderButton(args, 'Full width');"
+          ]
+        },
+        "button-button--copy": {
+          "id": "button-button--copy",
+          "name": "Copy",
+          "snippet": "const Copy = (args) => renderButton(args, 'Copy', 600);",
+          "template": [
+            "const Copy = (args) => renderButton(args, 'Copy', 600);"
+          ]
+        },
+        "button-button--copy-default": {
+          "id": "button-button--copy-default",
+          "name": "Copy / Small",
+          "snippet": "const CopyDefault = () => (\n  <StoryButton\n    type=\"button\"\n    variant=\"copy\"\n    height=\"auto\"\n    padding=\"0px 3px\"\n    onClick={action('button-click')}\n    textToCopy=\"Hagagagga\"\n  />\n);",
+          "template": [
+            "const CopyDefault = () => (\n  <StoryButton",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"button\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"copy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height=\"auto\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": "\n    padding=\"0px 3px\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={action('button-click')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "textToCopy",
+              "text": "\n    textToCopy=\"Hagagagga\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "variant",
+                "height",
+                "padding",
+                "onClick",
+                "textToCopy"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "button-button--copy-custom-label": {
+          "id": "button-button--copy-custom-label",
+          "name": "Copy / Custom label",
+          "snippet": "const CopyCustomLabel = (args) => renderButton(args, 'Copy command', 600);",
+          "template": [
+            "const CopyCustomLabel = (args) => renderButton(args, 'Copy command', 600);"
+          ]
+        },
+        "button-button--copy-custom-size": {
+          "id": "button-button--copy-custom-size",
+          "name": "Copy / Custom size",
+          "snippet": "const CopyCustomSize = (args) => renderButton(args, 'Copy', 600);",
+          "template": [
+            "const CopyCustomSize = (args) => renderButton(args, 'Copy', 600);"
+          ]
+        },
+        "button-button--copy-full-width": {
+          "id": "button-button--copy-full-width",
+          "name": "Copy / Full width",
+          "snippet": "const CopyFullWidth = (args) => renderButton(args, 'Copy to clipboard', 600);",
+          "template": [
+            "const CopyFullWidth = (args) => renderButton(args, 'Copy to clipboard', 600);"
+          ]
+        },
+        "button-button--copy-code-snippet": {
+          "id": "button-button--copy-code-snippet",
+          "name": "Copy / Code snippet",
+          "snippet": "const CopyCodeSnippet = () => <div\n  style={{\n    display: 'flex',\n    alignItems: 'center',\n    gap: '12px',\n    padding: '8px 8px 8px 16px',\n    background: '#fff',\n    border: '1px solid #ddd',\n    borderRadius: '12px',\n  }}\n>\n  <code style={{ fontSize: 14 }}>npm install najwer23morsels</code>\n  <StoryButton\n    type=\"button\"\n    variant=\"copy\"\n    onClick={action('button-click')}\n    textToCopy=\"npm install najwer23morsels\"\n    height=\"32px\"\n    padding=\"0 10px\"\n  />\n</div>;",
+          "template": [
+            "const CopyCodeSnippet = () => <div\n  style={{\n    display: 'flex',\n    alignItems: 'center',\n    gap: '12px',\n    padding: '8px 8px 8px 16px',\n    background: '#fff',\n    border: '1px solid #ddd',\n    borderRadius: '12px',\n  }}\n>\n  <code style={{ fontSize: 14 }}>",
+            {
+              "kind": "text",
+              "arg": "textToCopy",
+              "text": "npm install najwer23morsels"
+            },
+            "</code>\n  <StoryButton",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"button\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"copy\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={action('button-click')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "textToCopy",
+              "text": "\n    textToCopy=\"npm install najwer23morsels\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "height",
+                "padding",
+                "type",
+                "variant",
+                "onClick",
+                "textToCopy"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    height=\"32px\"\n    padding=\"0 10px\"\n  />\n</div>;"
+          ]
+        },
+        "button-button--copy-paste-to-test": {
+          "id": "button-button--copy-paste-to-test",
+          "name": "Copy / Paste to test",
+          "snippet": "const CopyPasteToTest = (args) => {\n  const [value, setValue] = useState('');\n\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', width: '320px' }}>\n      {renderButton({ ...args, height: '36px', padding: '0 12px' }, 'Copy', 600)}\n      <input\n        value={value}\n        onChange={(event) => setValue(event.target.value)}\n        placeholder=\"Click Copy, then paste here (Ctrl/Cmd + V)\"\n        style={{ height: 36, padding: '0 10px', boxSizing: 'border-box' }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const CopyPasteToTest = (args) => {\n  const [value, setValue] = useState('');\n\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', width: '320px' }}>\n      {renderButton({ ...args, height: '36px', padding: '0 12px' }, 'Copy', 600)}\n      <input\n        value={value}\n        onChange={(event) => setValue(event.target.value)}\n        placeholder=\"Click Copy, then paste here (Ctrl/Cmd + V)\"\n        style={{ height: 36, padding: '0 10px', boxSizing: 'border-box' }}\n      />\n    </div>\n  );\n};"
+          ]
+        },
+        "button-button--all-variants": {
+          "id": "button-button--all-variants",
+          "name": "All Variants",
+          "snippet": "const AllVariants = () => (\n  <div\n    style={{\n      display: 'grid',\n      gridTemplateColumns: 'repeat(2, 180px)',\n      gap: '16px',\n    }}\n  >\n    {VARIANTS.map((variant) => (\n      <StoryButton\n        key={variant}\n        variant={variant}\n        textToCopy={variant === 'copy' ? 'Hagagagga' : undefined}\n        onClick={action(variant)}\n      >\n        <TextBox mobileSize={14} desktopSize={14} color=\"inherit\">\n          {variant}\n        </TextBox>\n      </StoryButton>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div\n    style={{\n      display: 'grid',\n      gridTemplateColumns: 'repeat(2, 180px)',\n      gap: '16px',\n    }}\n  >\n    {VARIANTS.map((variant) => (\n      <StoryButton\n        key={variant}\n        variant={variant}\n        textToCopy={variant === 'copy' ? 'Hagagagga' : undefined}\n        onClick={action(variant)}\n      >\n        <TextBox mobileSize={14} desktopSize={14} color=\"inherit\">\n          {variant}\n        </TextBox>\n      </StoryButton>\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

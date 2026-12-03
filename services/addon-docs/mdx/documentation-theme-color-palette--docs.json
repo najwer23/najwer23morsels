@@ -1,0 +1,18 @@
+{
+  "components": {
+    "documentation-theme-color-palette--docs": {
+      "id": "documentation-theme-color-palette--docs",
+      "name": "documentation-theme-color-palette--docs",
+      "docs": {
+        "documentation-theme-color-palette--docs": {
+          "id": "documentation-theme-color-palette--docs",
+          "name": "Docs",
+          "path": "./src/docs/theme/ThemeColorPalette.mdx",
+          "title": "Documentation/Theme/Color Palette",
+          "content": "import { Meta, ColorPalette, ColorItem } from '@storybook/addon-docs/blocks';\nimport { THEMES } from '../../stories/Theme';\n\nexport const capitalize = (s) => s.charAt(0).toUpperCase() + s.slice(1);\n\nexport const isObject = (v) => typeof v === 'object' && v !== null;\n\nexport const isColors = (node) => Object.values(node).every((v) => typeof v === 'string');\n\nexport const Tree = ({ node, title, depth = 2 }) => {\n  const Heading = `h${Math.min(depth, 6)}`;\n  const children = Object.entries(node).filter(([, v]) => isObject(v));\n  const tokens = children.filter(([, v]) => isColors(v));\n  const branches = children.filter(([, v]) => !isColors(v));\n\n  return (\n    <section style={{ marginTop: depth === 2 ? 64 : 32 }}>\n      <Heading>{depth == 2 ? 'Theme:' : \"\"} {title}</Heading>\n\n      {tokens.length > 0 && (\n        <div style={{ margin: '24px 0 40px' }}>\n          <ColorPalette>\n            {tokens.map(([key, colors]) => (\n              <ColorItem\n                key={key}\n                title={key}\n                subtitle={Object.keys(colors).join(' · ')}\n                colors={colors}\n              />\n            ))}\n          </ColorPalette>\n        </div>\n      )}\n\n      {branches.map(([key, child]) => (\n        <Tree key={key} node={child} title={child.name ?? capitalize(key)} depth={depth + 1} />\n      ))}\n    </section>\n  );\n};\n\n<Meta title=\"Documentation/Theme/Color Palette\" />\n\n# Color Palette\n\n{Object.entries(THEMES).map(([key, theme]) => (\n  <Tree key={key} node={theme} title={theme.name} />\n))}",
+          "summary": "export const capitalize = (s) => s.charAt(0).toUpperCase() + s.slice(1); export const isOb..."
+        }
+      }
+    }
+  }
+}

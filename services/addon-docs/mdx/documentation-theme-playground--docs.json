@@ -1,0 +1,18 @@
+{
+  "components": {
+    "documentation-theme-playground--docs": {
+      "id": "documentation-theme-playground--docs",
+      "name": "documentation-theme-playground--docs",
+      "docs": {
+        "documentation-theme-playground--docs": {
+          "id": "documentation-theme-playground--docs",
+          "name": "Docs",
+          "path": "./src/docs/theme/ThemePlayground.mdx",
+          "title": "Documentation/Theme/Playground",
+          "content": "import { Meta, Unstyled } from '@storybook/addon-docs/blocks';\nimport { Playground } from './ThemePlayground';\n\n<Meta title=\"Documentation/Theme/Playground\" />\n\n# Playground\n\nPick a base theme, change any color, and copy the resulting `schema`.\n\n\n<Playground />\n",
+          "summary": "# Playground Pick a base theme, change any color, and copy the resulting `schema`."
+        }
+      }
+    }
+  }
+}

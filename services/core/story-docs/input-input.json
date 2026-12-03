@@ -1,0 +1,945 @@
+{
+  "components": {
+    "input-input": {
+      "id": "input-input",
+      "name": "Input",
+      "path": "./src/stories/Input/Input.stories.tsx",
+      "import": "import { Input } from 'najwer23morsels';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "input-input--default": {
+          "id": "input-input--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Label\"\n    name=\"default\"\n    placeholder=\"Type..\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type..\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--required": {
+          "id": "input-input--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Required field\"\n    name=\"required\"\n    placeholder=\"Type..\"\n    validatorOptions={[{ type: 'empty' }]}\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Required field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"required\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type..\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "validatorOptions",
+              "text": "\n    validatorOptions={[{ type: 'empty' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "placeholder",
+                "validatorOptions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--default-value": {
+          "id": "input-input--default-value",
+          "name": "Default Value",
+          "snippet": "const DefaultValue = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Label\"\n    name=\"defaultValue\"\n    defaultValue=\"Default Value\"\n  />\n);",
+          "template": [
+            "const DefaultValue = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"defaultValue\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Default Value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--disabled": {
+          "id": "input-input--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Disabled\"\n    name=\"disabled\"\n    placeholder=\"Type..\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Disabled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"disabled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type..\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--disabled-with-value": {
+          "id": "input-input--disabled-with-value",
+          "name": "Disabled With Value",
+          "snippet": "const DisabledWithValue = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Disabled with value\"\n    name=\"disabledWithValue\"\n    defaultValue=\"Cannot edit this\"\n    disabled\n  />\n);",
+          "template": [
+            "const DisabledWithValue = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Disabled with value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"disabledWithValue\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Cannot edit this\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--controlled": {
+          "id": "input-input--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = (args: InputProps) => {\n  const [value, setValue] = useState('');\n\n  return (\n    <>\n      <Input\n        onBlur={action('blur')} label=\"Controlled\" name=\"controlled\" placeholder=\"Type..\"\n        value={value}\n        onChange={(e) => {\n          setValue(e.currentTarget.value);\n          args.onChange?.(e);\n        }}\n      />\n      <p style={{ fontSize: 12, margin: '8px 0 0' }}>Value: {value || '(empty)'}</p>\n    </>\n  );\n};",
+          "template": [
+            "const Controlled = (args: InputProps) => {\n  const [value, setValue] = useState('');\n\n  return (\n    <>\n      <Input",
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n        onBlur={action('blur')}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Controlled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"controlled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Type..\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        value={value}\n        onChange={(e) => {\n          setValue(e.currentTarget.value);\n          args.onChange?.(e);\n        }}\n      />\n      <p style={{ fontSize: 12, margin: '8px 0 0' }}>Value: {value || '(empty)'}</p>\n    </>\n  );\n};"
+          ]
+        },
+        "input-input--password": {
+          "id": "input-input--password",
+          "name": "Password",
+          "snippet": "const Password = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Password\"\n    name=\"password\"\n    type=\"password\"\n    placeholder=\"Enter password\"\n    autoComplete=\"current-password\"\n  />\n);",
+          "template": [
+            "const Password = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Enter password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoComplete",
+              "text": "\n    autoComplete=\"current-password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "type",
+                "placeholder",
+                "autoComplete"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--number-with-step": {
+          "id": "input-input--number-with-step",
+          "name": "Number With Step",
+          "snippet": "const NumberWithStep = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Amount\"\n    name=\"amount\"\n    type=\"number\"\n    step={0.01}\n    placeholder=\"0.00\"\n  />\n);",
+          "template": [
+            "const NumberWithStep = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Amount\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"amount\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.01}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"0.00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "type",
+                "step",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--colors": {
+          "id": "input-input--colors",
+          "name": "Colors",
+          "snippet": "const Colors = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Label\"\n    name=\"colors\"\n    placeholder=\"Type..\"\n    inputColorBorder=\"#6B4FA0\"\n    inputColor=\"#3F454B\"\n    labelColor=\"#B45309\"\n  />\n);",
+          "template": [
+            "const Colors = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"colors\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type..\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputColorBorder",
+              "text": "\n    inputColorBorder=\"#6B4FA0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputColor",
+              "text": "\n    inputColor=\"#3F454B\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelColor",
+              "text": "\n    labelColor=\"#B45309\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "placeholder",
+                "inputColorBorder",
+                "inputColor",
+                "labelColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--textarea": {
+          "id": "input-input--textarea",
+          "name": "Textarea",
+          "snippet": "const Textarea = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Message\"\n    name=\"textarea\"\n    kind=\"textarea\"\n    placeholder=\"Type..\"\n  />\n);",
+          "template": [
+            "const Textarea = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Message\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type..\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "kind",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--textarea-default-value": {
+          "id": "input-input--textarea-default-value",
+          "name": "Textarea Default Value",
+          "snippet": "const TextareaDefaultValue = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Message\"\n    name=\"textareaDefaultValue\"\n    kind=\"textarea\"\n    defaultValue=\"Default Value\"\n  />\n);",
+          "template": [
+            "const TextareaDefaultValue = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Message\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"textareaDefaultValue\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Default Value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "kind",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--textarea-required": {
+          "id": "input-input--textarea-required",
+          "name": "Textarea Required",
+          "snippet": "const TextareaRequired = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Message\"\n    name=\"textareaRequired\"\n    kind=\"textarea\"\n    placeholder=\"Type..\"\n    validatorOptions={[{ type: 'empty' }]}\n  />\n);",
+          "template": [
+            "const TextareaRequired = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Message\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"textareaRequired\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type..\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "validatorOptions",
+              "text": "\n    validatorOptions={[{ type: 'empty' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "kind",
+                "placeholder",
+                "validatorOptions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--textarea-disabled": {
+          "id": "input-input--textarea-disabled",
+          "name": "Textarea Disabled",
+          "snippet": "const TextareaDisabled = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Message\"\n    name=\"textareaDisabled\"\n    kind=\"textarea\"\n    defaultValue=\"Cannot edit this\"\n    disabled\n  />\n);",
+          "template": [
+            "const TextareaDisabled = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Message\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"textareaDisabled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Cannot edit this\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "kind",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--textarea-controlled": {
+          "id": "input-input--textarea-controlled",
+          "name": "Textarea Controlled",
+          "snippet": "const TextareaControlled = (args: InputProps) => {\n  const [value, setValue] = useState('');\n\n  return (\n    <>\n      <Input\n        onBlur={action('blur')} label=\"Message\" name=\"textareaControlled\" kind=\"textarea\" placeholder=\"Type..\"\n        value={value}\n        onChange={(e) => {\n          setValue(e.currentTarget.value);\n          args.onChange?.(e);\n        }}\n      />\n      <p style={{ fontSize: 12, margin: '8px 0 0' }}>Characters: {value.length}</p>\n    </>\n  );\n};",
+          "template": [
+            "const TextareaControlled = (args: InputProps) => {\n  const [value, setValue] = useState('');\n\n  return (\n    <>\n      <Input",
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n        onBlur={action('blur')}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Message\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"textareaControlled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": " kind=\"textarea\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Type..\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "kind",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        value={value}\n        onChange={(e) => {\n          setValue(e.currentTarget.value);\n          args.onChange?.(e);\n        }}\n      />\n      <p style={{ fontSize: 12, margin: '8px 0 0' }}>Characters: {value.length}</p>\n    </>\n  );\n};"
+          ]
+        },
+        "input-input--textarea-colors": {
+          "id": "input-input--textarea-colors",
+          "name": "Textarea Colors",
+          "snippet": "const TextareaColors = () => (\n  <Input\n    onChange={action('change')}\n    onBlur={action('blur')}\n    label=\"Message\"\n    name=\"textareaColors\"\n    kind=\"textarea\"\n    placeholder=\"Type..\"\n    inputColorBorder=\"#6B4FA0\"\n    inputColor=\"#3F454B\"\n    labelColor=\"#B45309\"\n  />\n);",
+          "template": [
+            "const TextareaColors = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={action('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBlur",
+              "text": "\n    onBlur={action('blur')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Message\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"textareaColors\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "kind",
+              "text": "\n    kind=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type..\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputColorBorder",
+              "text": "\n    inputColorBorder=\"#6B4FA0\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputColor",
+              "text": "\n    inputColor=\"#3F454B\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelColor",
+              "text": "\n    labelColor=\"#B45309\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onBlur",
+                "label",
+                "name",
+                "kind",
+                "placeholder",
+                "inputColorBorder",
+                "inputColor",
+                "labelColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

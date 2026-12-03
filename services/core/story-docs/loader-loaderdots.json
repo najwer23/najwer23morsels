@@ -1,0 +1,30 @@
+{
+  "components": {
+    "loader-loaderdots": {
+      "id": "loader-loaderdots",
+      "name": "LoaderDots",
+      "path": "./src/stories/LoaderDots/LoaderDots.stories.tsx",
+      "import": "import { LoaderDots } from 'najwer23morsels';",
+      "stories": {
+        "loader-loaderdots--default": {
+          "id": "loader-loaderdots--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <LoaderDots />\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <LoaderDots",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

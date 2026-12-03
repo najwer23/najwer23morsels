@@ -1,0 +1,32 @@
+{
+  "components": {
+    "footer-footer": {
+      "id": "footer-footer",
+      "name": "Footer",
+      "path": "./src/stories/Footer/Footer.stories.tsx",
+      "import": "import { Footer } from 'najwer23morsels';",
+      "stories": {
+        "footer-footer--default": {
+          "id": "footer-footer--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div>\n  <Footer>hello world!</Footer>\n</div>;",
+          "template": [
+            "const Default = () => <div>\n  <Footer",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">hello world!</Footer>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

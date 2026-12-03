@@ -1,0 +1,228 @@
+{
+  "components": {
+    "grid-masonry": {
+      "id": "grid-masonry",
+      "path": "./src/stories/Masonry/Masonry.stories.tsx",
+      "name": "Masonry",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Masonry",
+        "exportName": "Masonry",
+        "filePath": "src/stories/Masonry/index.ts",
+        "props": {
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MasonryProps",
+              "fileName": "src/stories/Masonry/Masonry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MasonryProps",
+                "fileName": "src/stories/Masonry/Masonry.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode[]",
+              "element": {
+                "name": "ReactNode"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MasonryProps",
+              "fileName": "src/stories/Masonry/Masonry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MasonryProps",
+                "fileName": "src/stories/Masonry/Masonry.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": true,
+            "type": {
+              "name": "{ col: string; row: string; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MasonryProps",
+              "fileName": "src/stories/Masonry/Masonry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MasonryProps",
+                "fileName": "src/stories/Masonry/Masonry.tsx"
+              }
+            ]
+          },
+          "col": {
+            "name": "col",
+            "required": true,
+            "type": {
+              "name": "{ mobile: number; smallDesktop: number; desktop: number; tablet: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MasonryProps",
+              "fileName": "src/stories/Masonry/Masonry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MasonryProps",
+                "fileName": "src/stories/Masonry/Masonry.tsx"
+              }
+            ]
+          },
+          "delay": {
+            "name": "delay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "MasonryProps",
+              "fileName": "src/stories/Masonry/Masonry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MasonryProps",
+                "fileName": "src/stories/Masonry/Masonry.tsx"
+              }
+            ]
+          },
+          "onGridMasonryLoadEnd": {
+            "name": "onGridMasonryLoadEnd",
+            "required": false,
+            "type": {
+              "name": "(isGridMasonryLoadEnd: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MasonryProps",
+              "fileName": "src/stories/Masonry/Masonry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MasonryProps",
+                "fileName": "src/stories/Masonry/Masonry.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ReactNode[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ReactNode"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode[]"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ col: string; row: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ col: string; row: string; }"
+            }
+          }
+        },
+        "col": {
+          "name": "col",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ mobile: number; smallDesktop: number; desktop: number; tablet: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ mobile: number; smallDesktop: number; desktop: number; tablet: number; }"
+            }
+          }
+        },
+        "delay": {
+          "name": "delay",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "onGridMasonryLoadEnd": {
+          "name": "onGridMasonryLoadEnd",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isGridMasonryLoadEnd: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isGridMasonryLoadEnd: boolean) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

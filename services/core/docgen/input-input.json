@@ -1,0 +1,748 @@
+{
+  "components": {
+    "input-input": {
+      "id": "input-input",
+      "path": "./src/stories/Input/Input.stories.tsx",
+      "name": "Input",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/stories/Input/index.ts",
+        "props": {
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'text'"
+            },
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "inputRef": {
+            "name": "inputRef",
+            "required": false,
+            "type": {
+              "name": "RefObject<HTMLInputElement | null>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "labelColor": {
+            "name": "labelColor",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'black'"
+            },
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "inputColorBorder": {
+            "name": "inputColorBorder",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "inputColor": {
+            "name": "inputColor",
+            "required": false,
+            "type": {
+              "name": "Color | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "validatorOptions": {
+            "name": "validatorOptions",
+            "required": false,
+            "type": {
+              "name": "ValidatorOptions",
+              "element": {
+                "name": "ValidatorOption"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "(e: FocusEvent<HTMLInputElement | HTMLTextAreaElement, Element>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement, Element>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "autoComplete": {
+            "name": "autoComplete",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number | \"any\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "inputProps": {
+            "name": "inputProps",
+            "required": false,
+            "type": {
+              "name": "InputHTMLAttributes<HTMLInputElement>"
+            },
+            "description": "Props forwarded to the underlying <input> (not the wrapper div).",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputBase",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputBase",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "kind": {
+            "name": "kind",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"input\" | \"calendar\" | \"select\" | \"textarea\"",
+              "value": [
+                {
+                  "value": "\"input\""
+                },
+                {
+                  "value": "\"calendar\""
+                },
+                {
+                  "value": "\"select\""
+                },
+                {
+                  "value": "\"textarea\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'input'"
+            },
+            "parent": {
+              "name": "InputKindProps",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputKindProps",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "minHeight": {
+            "name": "minHeight",
+            "required": false,
+            "type": {
+              "name": "MinHeight<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          },
+          "maxHeight": {
+            "name": "maxHeight",
+            "required": false,
+            "type": {
+              "name": "MaxHeight<string | number> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/stories/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/Input/Input.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'text'"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputRef": {
+          "name": "inputRef",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RefObject<HTMLInputElement | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<HTMLInputElement | null>"
+            }
+          }
+        },
+        "labelColor": {
+          "name": "labelColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            },
+            "defaultValue": {
+              "summary": "'black'"
+            }
+          }
+        },
+        "inputColorBorder": {
+          "name": "inputColorBorder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            }
+          }
+        },
+        "inputColor": {
+          "name": "inputColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Color | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Color | undefined"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "validatorOptions": {
+          "name": "validatorOptions",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ValidatorOptions",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ValidatorOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ValidatorOptions"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: FocusEvent<HTMLInputElement | HTMLTextAreaElement, Element>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: FocusEvent<HTMLInputElement | HTMLTextAreaElement, Element>) => void"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement, Element>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement, Element>) => void"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "autoComplete": {
+          "name": "autoComplete",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | \"any\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | \"any\" | undefined"
+            }
+          }
+        },
+        "inputProps": {
+          "name": "inputProps",
+          "description": "Props forwarded to the underlying <input> (not the wrapper div).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "InputHTMLAttributes<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "InputHTMLAttributes<HTMLInputElement>"
+            }
+          }
+        },
+        "kind": {
+          "name": "kind",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"input\" | \"calendar\" | \"select\" | \"textarea\"",
+            "name": "enum",
+            "value": [
+              "input",
+              "calendar",
+              "select",
+              "textarea"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"input\" | \"calendar\" | \"select\" | \"textarea\""
+            },
+            "defaultValue": {
+              "summary": "'input'"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "minHeight": {
+          "name": "minHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MinHeight<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MinHeight<string | number> | undefined"
+            }
+          }
+        },
+        "maxHeight": {
+          "name": "maxHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MaxHeight<string | number> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "MaxHeight<string | number> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}
