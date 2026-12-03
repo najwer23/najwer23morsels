@@ -22,15 +22,6 @@ const preview: Preview = {
       config: {},
       options: {},
     },
-    options: {
-      storySort: {
-        order: [
-          'Documentation',
-          ['README', 'CHANGELOG', 'Theme', ['Schema', 'Playground', 'CSS Variables', 'Color Palette', '*'], '*'],
-          '*',
-        ],
-      },
-    },
   },
 
   globalTypes: {
