@@ -134,6 +134,8 @@ export const Input: React.FC<InputProps | SelectProps> = ({
   };
 
   const handleMouseDown = (e: React.MouseEvent<HTMLInputElement>) => {
+    const SELECTION_TYPES = new Set(['text', 'search', 'url', 'tel', 'password']);
+
     const input = e.currentTarget;
     const rect = input.getBoundingClientRect();
     const style = window.getComputedStyle(input);
@@ -152,6 +154,7 @@ export const Input: React.FC<InputProps | SelectProps> = ({
 
     if (clickX < textStart || clickX > textEnd) {
       requestAnimationFrame(() => {
+        if (!SELECTION_TYPES.has(input.type)) return;
         const position = input.value.length;
         input.setSelectionRange(position, position);
       });
