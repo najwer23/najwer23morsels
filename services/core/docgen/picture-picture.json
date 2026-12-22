@@ -407,7 +407,18 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes"
+            ],
+            "count": 275
+          }
+        ]
       },
       "argTypes": {
         "children": {

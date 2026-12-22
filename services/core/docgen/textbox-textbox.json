@@ -314,7 +314,8 @@
             "name": "tag",
             "required": false,
             "type": {
-              "name": "\"symbol\" | \"object\" | ComponentClass<any, any> | FunctionComponent<any> | \"search\" | \"big\" | \"link\" | \"small\" | \"sub\" | \"sup\" | \"map\" | \"filter\" | ... 168 more ... | undefined"
+              "name": "ElementType<any, keyof IntrinsicElements>",
+              "declared": "T"
             },
             "description": "",
             "defaultValue": null,
@@ -329,7 +330,8 @@
               }
             ]
           }
-        }
+        },
+        "typeParams": "T extends React.ElementType = 'div'"
       },
       "argTypes": {
         "children": {
@@ -531,11 +533,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "\"symbol\" | \"object\" | ComponentClass<any, any> | FunctionComponent<any> | \"search\" | \"big\" | \"link\" | \"small\" | \"sub\" | \"sup\" | \"map\" | \"filter\" | ... 168 more ... | undefined"
+            "value": "ElementType<any, keyof IntrinsicElements>"
           },
           "table": {
             "type": {
-              "summary": "\"symbol\" | \"object\" | ComponentClass<any, any> | FunctionComponent<any> | \"search\" | \"big\" | \"link\" | \"small\" | \"sub\" | \"sup\" | \"map\" | \"filter\" | ... 168 more ... | undefined"
+              "summary": "ElementType<any, keyof IntrinsicElements>"
             }
           }
         }

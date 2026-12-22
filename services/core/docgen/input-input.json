@@ -345,13 +345,13 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"input\" | \"calendar\" | \"select\" | \"textarea\"",
+              "raw": "\"calendar\" | \"input\" | \"select\" | \"textarea\"",
               "value": [
                 {
-                  "value": "\"input\""
+                  "value": "\"calendar\""
                 },
                 {
-                  "value": "\"calendar\""
+                  "value": "\"input\""
                 },
                 {
                   "value": "\"select\""
@@ -366,7 +366,7 @@
               "value": "'input'"
             },
             "parent": {
-              "name": "InputKindProps",
+              "name": "CalendarProps",
               "fileName": "src/stories/Input/Input.tsx"
             },
             "declarations": [
@@ -385,7 +385,7 @@
             "description": "",
             "defaultValue": null,
             "parent": {
-              "name": "InputKindProps",
+              "name": "CalendarProps",
               "fileName": "src/stories/Input/Input.tsx"
             },
             "declarations": [
@@ -433,7 +433,18 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes"
+            ],
+            "count": 274
+          }
+        ]
       },
       "argTypes": {
         "style": {
@@ -682,18 +693,18 @@
           "description": "",
           "type": {
             "required": false,
-            "raw": "\"input\" | \"calendar\" | \"select\" | \"textarea\"",
+            "raw": "\"calendar\" | \"input\" | \"select\" | \"textarea\"",
             "name": "enum",
             "value": [
-              "input",
               "calendar",
+              "input",
               "select",
               "textarea"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"input\" | \"calendar\" | \"select\" | \"textarea\""
+              "summary": "\"calendar\" | \"input\" | \"select\" | \"textarea\""
             },
             "defaultValue": {
               "summary": "'input'"

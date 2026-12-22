@@ -10,6 +10,52 @@
         "exportName": "Typography",
         "filePath": "src/stories/Typography/index.ts",
         "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/Typography/Typography.tsx"
+              }
+            ]
+          },
+          "rel": {
+            "name": "rel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/stories/Typography/Typography.tsx"
+              }
+            ]
+          },
           "mobileSize": {
             "name": "mobileSize",
             "required": false,
@@ -337,52 +383,6 @@
               }
             ]
           },
-          "className": {
-            "name": "className",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "HTMLAttributes",
-              "fileName": "node_modules/@types/react/index.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "HTMLAttributes",
-                "fileName": "node_modules/@types/react/index.d.ts"
-              },
-              {
-                "name": "TypeLiteral",
-                "fileName": "src/stories/Typography/Typography.tsx"
-              }
-            ]
-          },
-          "rel": {
-            "name": "rel",
-            "required": false,
-            "type": {
-              "name": "string"
-            },
-            "description": "",
-            "defaultValue": null,
-            "parent": {
-              "name": "HTMLAttributes",
-              "fileName": "node_modules/@types/react/index.d.ts"
-            },
-            "declarations": [
-              {
-                "name": "HTMLAttributes",
-                "fileName": "node_modules/@types/react/index.d.ts"
-              },
-              {
-                "name": "TypeLiteral",
-                "fileName": "src/stories/Typography/Typography.tsx"
-              }
-            ]
-          },
           "variant": {
             "name": "variant",
             "required": true,
@@ -482,9 +482,48 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 276
+          }
+        ]
       },
       "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rel": {
+          "name": "rel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
         "mobileSize": {
           "name": "mobileSize",
           "description": "",
@@ -688,32 +727,6 @@
           "table": {
             "type": {
               "summary": "LetterSpacing<string | number> | undefined"
-            }
-          }
-        },
-        "className": {
-          "name": "className",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
-            }
-          }
-        },
-        "rel": {
-          "name": "rel",
-          "description": "",
-          "type": {
-            "required": false,
-            "name": "string"
-          },
-          "table": {
-            "type": {
-              "summary": "string"
             }
           }
         },
