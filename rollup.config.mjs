@@ -1,6 +1,6 @@
 import resolve from '@rollup/plugin-node-resolve';
+import swc from '@rollup/plugin-swc';
 import terser from '@rollup/plugin-terser';
-import typescript from '@rollup/plugin-typescript';
 import fs from 'fs';
 import path from 'path';
 import postcss from 'rollup-plugin-postcss';
@@ -82,8 +82,16 @@ export default {
   },
   plugins: [
     progress(),
-    resolve(),
-    typescript(),
+    resolve({ extensions: ['.mjs', '.js', '.json', '.ts', '.tsx'] }),
+    swc({
+      include: /\.[mc]?[jt]sx?$/,
+      swc: {
+        jsc: {
+          target: 'esnext',
+          transform: { react: { runtime: 'automatic' } },
+        },
+      },
+    }),
     postcss({
       extensions: ['.css'],
       minimize: true,

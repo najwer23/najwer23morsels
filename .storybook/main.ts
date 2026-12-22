@@ -18,7 +18,7 @@ const config: StorybookConfig = {
   ],
 
   typescript: {
-    reactDocgen: 'react-docgen-typescript',
+    reactDocgen: 'react-docgen',
     reactDocgenTypescriptOptions: {
       tsconfigPath: './tsconfig.json',
       shouldExtractLiteralValuesFromEnum: true,
@@ -30,7 +30,15 @@ const config: StorybookConfig = {
   core: {
     disableTelemetry: true,
   },
-  storySorts: [{ order: ['Documentation', ['README', 'CHANGELOG', 'Theme', ['Schema', 'Playground', 'CSS Variables', 'Color Palette', '*'], '*'], '*'] }],
+  storySorts: [
+    {
+      order: [
+        'Documentation',
+        ['README', 'CHANGELOG', 'Theme', ['Schema', 'Playground', 'CSS Variables', 'Color Palette', '*'], '*'],
+        '*',
+      ],
+    },
+  ],
 };
 
 export default config;
