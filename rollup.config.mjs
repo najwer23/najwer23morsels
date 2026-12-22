@@ -1,6 +1,7 @@
 import resolve from '@rollup/plugin-node-resolve';
 import swc from '@rollup/plugin-swc';
 import terser from '@rollup/plugin-terser';
+import { execSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 import postcss from 'rollup-plugin-postcss';
@@ -18,9 +19,11 @@ const Input = Object.fromEntries(
 
 const progress = () => {
   const kb = (bytes) => `${(bytes / 1024).toFixed(2)} kB`;
+  const seconds = (from) => `${((Date.now() - from) / 1000).toFixed(1)}s`;
 
   let count = 0;
   let startedAt = 0;
+  let transformStartedAt = 0;
   const isTTY = process.stdout.isTTY;
 
   const line = (msg) => {
@@ -32,6 +35,12 @@ const progress = () => {
     buildStart() {
       count = 0;
       startedAt = Date.now();
+
+      console.log('▶ Type-checking...');
+      execSync('yarn tsc --emitDeclarationOnly', { stdio: 'inherit' });
+      console.log(`✓ Types done in ${seconds(startedAt)}`);
+
+      transformStartedAt = Date.now();
       console.log('▶ Building...');
     },
     transform(_code, id) {
@@ -41,7 +50,7 @@ const progress = () => {
     },
     buildEnd() {
       line('');
-      console.log(`✓ ${count} modules transformed in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`);
+      console.log(`✓ ${count} modules transformed in ${seconds(transformStartedAt)}`);
     },
     renderStart() {
       console.log('▶ Rendering chunks...');
@@ -65,7 +74,7 @@ const progress = () => {
       }
 
       console.log(`  ${'TOTAL'.padEnd(32)} ${kb(totalRaw).padStart(11)}  gzip ${kb(totalGzip).padStart(10)}`);
-      console.log(`\n✓ Done in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`);
+      console.log(`\n✓ Done in ${seconds(startedAt)}`);
     },
   };
 };
