@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Masonry } from '.';
 
 const meta: Meta<typeof Masonry> = {
-  title: 'grid/Masonry',
+  title: 'Grid/Masonry',
   component: Masonry,
   parameters: {
     layout: 'fullscreen',
