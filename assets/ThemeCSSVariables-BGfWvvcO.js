@@ -1,7 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{D as t,E as n,T as r,w as i,x as a}from"./iframe-zFGsF8RI.js";import{N as o,P as s,c,d as l,l as u}from"./blocks-CGQ8-vQ1.js";var d,f;function p(){return(p=e((()=>{l(),n(),d=i(),f=({theme:e})=>{let t=`:root {
-${Object.entries(r(e)).filter(([e])=>e!==`--n23m-name`).map(([e,t])=>`  ${e}: ${t};`).join(`
-`)}
-}`;return d.jsx(u,{language:`css`,code:t})}})))()}function m(e){let n={code:`code`,h1:`h1`,p:`p`,...s(),...e.components};return g.jsxs(g.Fragment,{children:[g.jsx(c,{title:`Documentation/Theme/CSS Variables`}),`
-`,g.jsx(n.h1,{id:`css-variables`,children:`CSS Variables`}),`
-`,g.jsxs(n.p,{children:[`Every theme is applied as CSS variables on the `,g.jsx(n.code,{children:`Theme`}),` wrapper element. Copy the block for your theme and use the variables in your own CSS with `,g.jsx(n.code,{children:`var(--name)`}),`.`]}),`
-`,Object.entries(t).map(([e,t])=>g.jsxs(`section`,{style:{marginTop:48},children:[g.jsxs(`h2`,{children:[`Theme name: `,t.name]}),g.jsx(f,{theme:t})]},e))]})}function h(e={}){let{wrapper:t}={...s(),...e.components};return t?g.jsx(t,{...e,children:g.jsx(m,{...e})}):m(e)}var g;function _(){return(_=e((()=>{g=i(),o(),l(),a(),p()})))()}_();export{h as default};
