@@ -12,8 +12,6 @@ A comprehensive collection of React components for building consistent, scalable
 [![npm downloads](https://img.shields.io/npm/dm/najwer23morsels?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/najwer23morsels)
 [![storybook](https://img.shields.io/badge/Storybook-Live-ff4785?style=for-the-badge&logo=storybook&logoColor=white)](https://najwer23.github.io/najwer23morsels)
 
-
-
 **Storybook:** https://najwer23.github.io/najwer23morsels  
 **Github:** https://github.com/najwer23/najwer23morsels  
 **NPM:** https://www.npmjs.com/search?q=najwer23morsels
@@ -34,7 +32,6 @@ export const Example = () => {
 
 👉 Browse all components in the **[live Storybook](https://najwer23.github.io/najwer23morsels)**.
 
-
 ## Features
 
 - Reusable, customizable UI components
@@ -48,11 +45,9 @@ export const Example = () => {
 
 Issues and pull requests are welcome on [GitHub](https://github.com/najwer23/najwer23morsels). To run the project locally, follow the setup steps in the repository README.
 
-
 ## Changelog
 
 See [CHANGELOG.md](https://github.com/najwer23/najwer23morsels/blob/main/CHANGELOG.md) for release notes.
-
 
 # Let's connect!
 
@@ -65,3 +60,10 @@ See [CHANGELOG.md](https://github.com/najwer23/najwer23morsels/blob/main/CHANGEL
 **Gitfut:** https://gitfut.com/najwer23  
 **Nook:** https://najwer23.github.io/nook  
 **Blog** https://najwer23.github.io/#/blog
+
+## License
+
+Copyright (C) 2026 Mariusz Najwer (najwer23)
+
+The code is licensed under GPL-3.0-or-later. See [LICENSE](LICENSE).
+This library comes with no warranty.

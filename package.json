@@ -1,6 +1,7 @@
 {
   "name": "najwer23morsels",
   "version": "2.1.1",
+  "license": "GPL-3.0-or-later",
   "exports": {
     "./lib/*": {
       "types": "./lib/*/index.d.ts",
@@ -72,6 +73,5 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/najwer23/najwer23morsels.git"
-  },
-  "license": "MIT"
+  }
 }
